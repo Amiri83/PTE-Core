@@ -1,0 +1,113 @@
+{
+ "id": "s16",
+ "type": "s",
+ "title": "Volunteering and finding work",
+ "kind": "Newcomer workshop",
+ "lines": [
+  "When I first came to this country, I sent out more than a hundred applications, and I didn't get a single interview.",
+  "I had ten years of experience, but none of it was local, and nobody knew what to make of it.",
+  "A friend suggested volunteering, and to be honest, I was a little insulted.",
+  "I thought, why would I work for free?",
+  "But I was bored at home, so I started helping at a food bank two mornings a week.",
+  "Three things happened.",
+  "My English got better, because I was talking to real people and not to an app.",
+  "I learned small things about how people work here, such as how to disagree politely.",
+  "And I met Diane, who ran the place.",
+  "Four months later, her cousin's company was looking for an accountant, and she gave them my name.",
+  "So don't think of volunteering as working for free.",
+  "Think of it as being paid in another way."
+ ],
+ "points": [
+  {
+   "t": "The speaker could not find work without local experience",
+   "k": [
+    "job",
+    "work",
+    "interview",
+    "local",
+    "experience",
+    "newcomer",
+    "immigrant"
+   ]
+  },
+  {
+   "t": "Volunteering improved language and local knowledge",
+   "k": [
+    "english",
+    "language",
+    "culture",
+    "learn"
+   ]
+  },
+  {
+   "t": "A contact led to a job",
+   "k": [
+    "contact",
+    "connection",
+    "network",
+    "met",
+    "people",
+    "recommend"
+   ]
+  }
+ ],
+ "keys": [
+  "100+ applications, 0 interviews",
+  "no local exp",
+  "volunteered food bank",
+  "1 English ↑ 2 work culture 3 met Diane → job",
+  "'paid another way'"
+ ],
+ "model": "Volunteering helped a newcomer without local experience improve her English, understand workplace culture, and meet a contact who eventually led her to an accounting job.",
+ "t": [
+  [
+   0.4,
+   6.67
+  ],
+  [
+   7.11,
+   12.21
+  ],
+  [
+   12.6,
+   16.93
+  ],
+  [
+   17.19,
+   19.13
+  ],
+  [
+   19.4,
+   23.54
+  ],
+  [
+   23.99,
+   25.27
+  ],
+  [
+   25.68,
+   29.93
+  ],
+  [
+   30.3,
+   34.95
+  ],
+  [
+   35.23,
+   37.34
+  ],
+  [
+   37.72,
+   42.91
+  ],
+  [
+   43.23,
+   45.94
+  ],
+  [
+   46.37,
+   48.59
+  ]
+ ],
+ "dur": 49.0
+}

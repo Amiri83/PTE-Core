@@ -1,0 +1,124 @@
+{
+ "id": "s19",
+ "type": "s",
+ "title": "The four-day week trial",
+ "kind": "Business news",
+ "lines": [
+  "Last year, sixty companies took part in an experiment that many bosses said could never work.",
+  "Their employees worked four days a week instead of five, for exactly the same pay.",
+  "The idea was simple.",
+  "People would get one hundred percent of their salary for eighty percent of the time, as long as they produced the same amount of work.",
+  "So, did they manage it?",
+  "For the most part, yes.",
+  "Sales stayed about the same, and sick days fell by more than half.",
+  "Workers said they were less tired, and saw more of their families.",
+  "It wasn't perfect, though.",
+  "In shops and call centres, where someone always has to be there, managers had to hire extra staff, and a few companies gave up after three months.",
+  "Still, when the trial ended, fifty-four of the sixty decided to continue.",
+  "It seems that in many offices, the fifth day was mostly meetings."
+ ],
+ "points": [
+  {
+   "t": "Companies tried a four-day week for the same pay",
+   "k": [
+    "four-day",
+    "four day",
+    "shorter",
+    "same pay",
+    "same salary"
+   ]
+  },
+  {
+   "t": "Results stayed the same and workers were healthier",
+   "k": [
+    "sick",
+    "health",
+    "tired",
+    "productiv",
+    "sales",
+    "happ",
+    "same"
+   ]
+  },
+  {
+   "t": "It was harder for shops and call centres",
+   "k": [
+    "shop",
+    "call cent",
+    "store",
+    "extra",
+    "difficult",
+    "harder",
+    "service"
+   ]
+  },
+  {
+   "t": "Most companies kept it",
+   "k": [
+    "most",
+    "continu",
+    "kept",
+    "keep"
+   ]
+  }
+ ],
+ "keys": [
+  "60 co.",
+  "4 days, same pay, same output",
+  "sales = ; sick days ↓ ½",
+  "shops, call ctrs: extra staff, some quit",
+  "54 of 60 continue"
+ ],
+ "model": "In a trial, most companies kept the four-day week because sales stayed steady and workers were healthier, although shops and call centres found it difficult.",
+ "t": [
+  [
+   0.4,
+   6.25
+  ],
+  [
+   6.55,
+   11.82
+  ],
+  [
+   12.31,
+   13.85
+  ],
+  [
+   14.21,
+   21.95
+  ],
+  [
+   22.36,
+   23.83
+  ],
+  [
+   24.28,
+   25.88
+  ],
+  [
+   26.32,
+   30.22
+  ],
+  [
+   30.5,
+   34.23
+  ],
+  [
+   34.55,
+   36.1
+  ],
+  [
+   36.52,
+   46.25
+  ],
+  [
+   46.69,
+   51.47
+  ],
+  [
+   51.96,
+   56.36
+  ]
+ ],
+ "dur": 56.6
+}

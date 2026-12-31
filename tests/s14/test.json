@@ -1,0 +1,111 @@
+{
+ "id": "s14",
+ "type": "s",
+ "title": "Walking school buses",
+ "kind": "Community news",
+ "lines": [
+  "Thirty years ago, most children in this neighbourhood walked to school.",
+  "Today, it's about one in five.",
+  "And because so many parents drive, the street in front of the school has become so busy that other parents feel it isn't safe to let their children walk.",
+  "So they drive, too.",
+  "It's a circle.",
+  "To break it, a group of parents has started what they call a walking school bus.",
+  "There's no actual bus.",
+  "Two adults walk along a fixed route every morning, stopping at certain corners at certain times, and the children join the line as it passes.",
+  "They began with six children in September, and now there are forty-one.",
+  "Teachers say the kids who walk arrive more awake and ready to learn.",
+  "And there's been a bonus for the parents.",
+  "Each one only has to walk one morning every two weeks, so they've got more time than they did when they were driving."
+ ],
+ "points": [
+  {
+   "t": "Too many parents drive, so the street is unsafe or busy",
+   "k": [
+    "driv",
+    "car",
+    "traffic",
+    "busy",
+    "unsafe",
+    "safe"
+   ]
+  },
+  {
+   "t": "Adults walk groups of children along a fixed route",
+   "k": [
+    "walk",
+    "group",
+    "route"
+   ]
+  },
+  {
+   "t": "Children arrive ready to learn and parents save time",
+   "k": [
+    "awake",
+    "ready",
+    "learn",
+    "time",
+    "alert",
+    "benefit"
+   ]
+  }
+ ],
+ "keys": [
+  "30 yrs ago walk; now 1 in 5",
+  "cars → unsafe → more cars (circle)",
+  "walking bus: 2 adults, fixed route",
+  "6 → 41 kids",
+  "awake; parents + time"
+ ],
+ "model": "To reduce traffic near a school, parents take turns walking groups of children along a fixed route, so pupils arrive alert and families save time.",
+ "t": [
+  [
+   0.4,
+   3.9
+  ],
+  [
+   4.36,
+   6.28
+  ],
+  [
+   6.6,
+   15.13
+  ],
+  [
+   15.61,
+   16.83
+  ],
+  [
+   17.32,
+   18.22
+  ],
+  [
+   18.57,
+   22.77
+  ],
+  [
+   23.13,
+   24.41
+  ],
+  [
+   24.87,
+   33.06
+  ],
+  [
+   33.46,
+   37.3
+  ],
+  [
+   37.59,
+   41.43
+  ],
+  [
+   41.77,
+   43.41
+  ],
+  [
+   43.8,
+   50.24
+  ]
+ ],
+ "dur": 50.6
+}

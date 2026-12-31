@@ -1,0 +1,116 @@
+{
+ "id": "s2",
+ "type": "s",
+ "title": "Working from home, two years later",
+ "kind": "Workplace talk",
+ "lines": [
+  "Two years ago, our company let everyone work from home full time, and I'd like to share what we learned.",
+  "At first, the results looked wonderful.",
+  "People saved an hour or more of travel every day, and the amount of work we finished actually went up.",
+  "But after about eight months, we noticed something else.",
+  "New employees were struggling.",
+  "They didn't know who to ask for help, and they felt uncomfortable sending a message about every small question.",
+  "Several of them left before their first year was over, and when we asked why, they said they had felt alone.",
+  "So last spring we tried a different plan.",
+  "Everyone now comes in on Tuesdays and Wednesdays, and works wherever they like on the other days.",
+  "New staff also sit beside an experienced colleague for their first month.",
+  "Since then, hardly anyone has left, and people still get most of the benefits of working at home.",
+  "For us, the mix has worked better than either extreme."
+ ],
+ "points": [
+  {
+   "t": "Working from home raised productivity or saved time",
+   "k": [
+    "productiv",
+    "saved time",
+    "travel",
+    "more work",
+    "efficien",
+    "benefit"
+   ]
+  },
+  {
+   "t": "New employees felt alone and left",
+   "k": [
+    "new employee",
+    "new staff",
+    "new worker",
+    "newcomer",
+    "alone",
+    "lonely",
+    "isolated",
+    "lonel"
+   ]
+  },
+  {
+   "t": "A mix of home and office days works best",
+   "k": [
+    "mix",
+    "hybrid",
+    "two days",
+    "office",
+    "combin",
+    "both"
+   ]
+  }
+ ],
+ "keys": [
+  "WFH 2 yrs",
+  "+ travel, work ↑",
+  "8 mo: new staff alone → left",
+  "now Tue–Wed office + buddy",
+  "mix = best"
+ ],
+ "model": "Although working from home saved time, new employees felt alone and some left, so the company now uses a mix of office and home days, which works better.",
+ "t": [
+  [
+   0.4,
+   6.67
+  ],
+  [
+   7.07,
+   9.31
+  ],
+  [
+   9.67,
+   15.99
+  ],
+  [
+   16.4,
+   19.57
+  ],
+  [
+   19.87,
+   21.64
+  ],
+  [
+   21.96,
+   28.27
+  ],
+  [
+   28.68,
+   35.14
+  ],
+  [
+   35.45,
+   38.01
+  ],
+  [
+   38.39,
+   44.41
+  ],
+  [
+   44.86,
+   49.4
+  ],
+  [
+   49.72,
+   55.82
+  ],
+  [
+   56.15,
+   59.29
+  ]
+ ],
+ "dur": 59.6
+}

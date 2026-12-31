@@ -1,0 +1,29 @@
+{
+ "id": "d7",
+ "type": "d",
+ "title": "Travel and transport",
+ "lines": [
+  "Heavy traffic is expected on the highway this evening.",
+  "Passengers should have their passports ready before boarding.",
+  "The train was delayed because of a problem with the signals.",
+  "It is usually cheaper to book your hotel in advance.",
+  "You must wear a helmet when you ride a bicycle.",
+  "The last ferry leaves the island at a quarter to eleven.",
+  "Parking is not permitted here between four and six.",
+  "We missed our connection and had to stay overnight.",
+  "The airline lost my suitcase on the way to Montreal.",
+  "Drivers should slow down when they approach the school."
+ ],
+ "dur": [
+  3.3,
+  3.0,
+  3.3,
+  3.1,
+  3.1,
+  3.1,
+  3.0,
+  2.9,
+  3.4,
+  3.0
+ ]
+}

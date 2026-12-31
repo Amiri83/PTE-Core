@@ -1,0 +1,70 @@
+{
+ "id": "e8",
+ "type": "e",
+ "title": "The quiet colleague",
+ "kind": "Leadership talk",
+ "lines": [
+  "There's somebody like this on every team.",
+  "In meetings, he hardly says a word, and it's easy to think that he isn't interested.",
+  "I made that mistake with a man called Peter.",
+  "Then one evening I got an email from him with four clear ideas, and every one of them was better than what we'd agreed on that afternoon.",
+  "He told me that by the time he'd thought something through, the conversation had already moved on.",
+  "So now I send the questions out a day early, and I ask for written answers as well.",
+  "We hear from everybody.",
+  "Being quiet doesn't mean that a person has nothing to say."
+ ],
+ "end": "to say",
+ "o": [
+  "to write",
+  "to do",
+  "to learn",
+  "to say",
+  "to lose"
+ ],
+ "w": [
+  "He wrote the email. The contrast is with being quiet, not with writing.",
+  "He is not lazy. The talk is about speaking.",
+  "Learning is not the subject.",
+  "",
+  "\"Nothing to lose\" is a common phrase, but it has a different meaning."
+ ],
+ "a": 3,
+ "why": "Quiet is about speaking. The email proved that he had good ideas, so silence does not mean having nothing to say.",
+ "cut": 37.29,
+ "beep": 38.0,
+ "t": [
+  [
+   0.4,
+   2.9
+  ],
+  [
+   3.34,
+   8.38
+  ],
+  [
+   8.69,
+   11.25
+  ],
+  [
+   11.75,
+   20.34
+  ],
+  [
+   20.77,
+   26.32
+  ],
+  [
+   26.58,
+   31.81
+  ],
+  [
+   32.06,
+   33.83
+  ],
+  [
+   34.28,
+   37.85
+  ]
+ ],
+ "dur": 38.3
+}

@@ -1,0 +1,78 @@
+{
+ "id": "e17",
+ "type": "e",
+ "title": "The empty inbox",
+ "kind": "Productivity talk",
+ "lines": [
+  "I used to answer every email within five minutes, and I was proud of it.",
+  "I thought it showed that I was a good employee.",
+  "Then one week I counted, and I was stopping my real work more than seventy times a day.",
+  "After each stop, it took me several minutes to remember where I was.",
+  "So I tried something that scared me.",
+  "I closed my email, and I opened it only three times a day, at nine, at noon, and at four.",
+  "I expected people to be angry.",
+  "Do you know how many complained?",
+  "Not one.",
+  "It turned out that almost nothing was as urgent as I'd thought."
+ ],
+ "end": "as urgent as I'd thought",
+ "o": [
+  "finished on time",
+  "sent before nine",
+  "worth reading",
+  "as urgent as I'd thought"
+ ],
+ "w": [
+  "He got more work done, so this is the opposite.",
+  "The times are when he checks, not when people write.",
+  "He still reads his email. He only reads it later.",
+  ""
+ ],
+ "a": 3,
+ "why": "Nobody complained about waiting, so the emails were not really urgent.",
+ "cut": 34.04,
+ "beep": 34.8,
+ "t": [
+  [
+   0.4,
+   4.71
+  ],
+  [
+   5.04,
+   7.22
+  ],
+  [
+   7.53,
+   12.88
+  ],
+  [
+   13.35,
+   17.38
+  ],
+  [
+   17.75,
+   19.61
+  ],
+  [
+   20.1,
+   26.01
+  ],
+  [
+   26.51,
+   28.41
+  ],
+  [
+   28.83,
+   30.47
+  ],
+  [
+   30.95,
+   31.71
+  ],
+  [
+   32.14,
+   35.68
+  ]
+ ],
+ "dur": 36.0
+}

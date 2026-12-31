@@ -1,0 +1,108 @@
+{
+ "id": "s3",
+ "type": "s",
+ "title": "Why bees are moving to rooftops",
+ "kind": "Radio talk",
+ "lines": [
+  "If you look up in many large cities today, you might be surprised to find thousands of bees living on the roof.",
+  "Hotels, offices, and even libraries have started keeping them.",
+  "You'd think the countryside would be a better home, but that isn't always true.",
+  "On many farms, only one crop is grown for miles, so bees have plenty of food for a few weeks and then almost nothing.",
+  "Farm chemicals can also harm them.",
+  "A city is different.",
+  "Between the parks, the gardens, and the flowers on people's balconies, something is in bloom from early spring until late fall.",
+  "As a result, city bees often produce more honey than their country cousins.",
+  "There is a problem, though.",
+  "Honeybees are very hungry, and when there are too many of them, wild bees can't find enough to eat.",
+  "So experts say that if you'd really like to help, don't buy a hive.",
+  "Plant flowers instead."
+ ],
+ "points": [
+  {
+   "t": "Bees do well in cities or on rooftops",
+   "k": [
+    "cit",
+    "urban",
+    "roof"
+   ]
+  },
+  {
+   "t": "Cities offer more varied flowers than farms",
+   "k": [
+    "flower",
+    "plant",
+    "bloom",
+    "food",
+    "variety",
+    "garden"
+   ]
+  },
+  {
+   "t": "Too many honeybees hurt wild bees",
+   "k": [
+    "wild",
+    "too many",
+    "compet"
+   ]
+  }
+ ],
+ "keys": [
+  "bees on city roofs",
+  "farms: 1 crop, chemicals ✗",
+  "city: flowers spring–fall → more honey",
+  "BUT too many → wild bees hungry",
+  "plant flowers, not hive"
+ ],
+ "model": "Honeybees often do better in cities than on farms because flowers bloom longer, but too many hives harm wild bees, so planting flowers helps more.",
+ "t": [
+  [
+   0.4,
+   6.05
+  ],
+  [
+   6.49,
+   10.03
+  ],
+  [
+   10.43,
+   14.16
+  ],
+  [
+   14.44,
+   20.75
+  ],
+  [
+   21.0,
+   23.07
+  ],
+  [
+   23.46,
+   24.89
+  ],
+  [
+   25.32,
+   31.79
+  ],
+  [
+   32.29,
+   36.15
+  ],
+  [
+   36.48,
+   37.87
+  ],
+  [
+   38.14,
+   43.31
+  ],
+  [
+   43.58,
+   47.03
+  ],
+  [
+   47.51,
+   49.07
+  ]
+ ],
+ "dur": 49.4
+}

@@ -1,0 +1,75 @@
+{
+ "id": "e6",
+ "type": "e",
+ "title": "Museum audio guides",
+ "kind": "Tour introduction",
+ "lines": [
+  "Welcome to the Maritime Museum, and thank you for coming out in the rain.",
+  "Before you go in, let me say a word about the audio guide.",
+  "It's included in your ticket, and there are two versions.",
+  "The full one describes every object in the building, and it takes about three hours.",
+  "The short one covers the twenty most important pieces in forty-five minutes.",
+  "Now, most visitors choose the long one because they feel they should get everything they've paid for.",
+  "Then, around the second floor, I see them sitting on a bench, looking exhausted.",
+  "So here's my advice, after eleven years in this job.",
+  "Unless you've got the whole afternoon, and very comfortable shoes, go for the short one."
+ ],
+ "end": "the short one",
+ "o": [
+  "a longer ticket",
+  "a guided walk",
+  "the second floor",
+  "the full one",
+  "the short one"
+ ],
+ "w": [
+  "There is only one ticket, and the guide is included.",
+  "Only two audio versions are offered.",
+  "That is where people get tired.",
+  "He has just explained why this is a bad choice for most people.",
+  ""
+ ],
+ "a": 4,
+ "why": "\"Unless you've got the whole afternoon\" is the exception for the long version. Everyone else gets the other choice.",
+ "cut": 44.45,
+ "beep": 45.2,
+ "t": [
+  [
+   0.4,
+   5.01
+  ],
+  [
+   5.42,
+   9.02
+  ],
+  [
+   9.46,
+   12.93
+  ],
+  [
+   13.37,
+   18.6
+  ],
+  [
+   18.89,
+   24.14
+  ],
+  [
+   24.51,
+   30.49
+  ],
+  [
+   30.83,
+   35.61
+  ],
+  [
+   36.07,
+   39.91
+  ],
+  [
+   40.27,
+   45.39
+  ]
+ ],
+ "dur": 45.8
+}

@@ -1,0 +1,70 @@
+{
+ "id": "e2",
+ "type": "e",
+ "title": "A change of recipe",
+ "kind": "Cooking show",
+ "lines": [
+  "Now, a lot of people tell me that their bread comes out heavy, and they always blame the oven.",
+  "Usually, the oven is fine.",
+  "What's happened is that they were in a hurry.",
+  "The recipe says to let the dough rest for an hour, but that depends on your kitchen.",
+  "In July it might take forty minutes, while in January, in a cold house, it could easily take two hours.",
+  "So don't look at the clock.",
+  "Look at the dough.",
+  "When it's twice the size it was, it's ready, and if it isn't, then all it needs is more time."
+ ],
+ "end": "more time",
+ "o": [
+  "less water",
+  "more flour",
+  "a new recipe",
+  "a hotter oven",
+  "more time"
+ ],
+ "w": [
+  "Water is never mentioned.",
+  "Flour is never mentioned.",
+  "The recipe is fine. The waiting time changes.",
+  "She says the oven is usually fine.",
+  ""
+ ],
+ "a": 4,
+ "why": "The whole talk is about waiting long enough. Not ready yet means wait longer.",
+ "cut": 27.97,
+ "beep": 28.7,
+ "t": [
+  [
+   0.4,
+   5.05
+  ],
+  [
+   5.52,
+   7.18
+  ],
+  [
+   7.57,
+   9.64
+  ],
+  [
+   9.92,
+   14.23
+  ],
+  [
+   14.71,
+   20.26
+  ],
+  [
+   20.52,
+   21.97
+  ],
+  [
+   22.31,
+   23.44
+  ],
+  [
+   23.94,
+   28.63
+  ]
+ ],
+ "dur": 29.1
+}

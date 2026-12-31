@@ -1,0 +1,29 @@
+{
+ "id": "d11",
+ "type": "d",
+ "title": "Difficult spelling",
+ "lines": [
+  "The committee will definitely make a decision tomorrow.",
+  "It is necessary to receive written permission from your supervisor.",
+  "The restaurant received an excellent review in the newspaper.",
+  "Unfortunately, the government building is temporarily closed.",
+  "We recommend separate accommodation for families with children.",
+  "The colleague who usually handles this is unavailable.",
+  "Her knowledge of foreign languages was a real advantage.",
+  "The neighbourhood has changed beyond recognition recently.",
+  "An experienced engineer explained the schedule to the audience.",
+  "Maintenance of the equipment occurs at the beginning of the month."
+ ],
+ "dur": [
+  3.6,
+  3.8,
+  3.4,
+  3.3,
+  3.7,
+  3.1,
+  3.8,
+  3.1,
+  3.9,
+  3.2
+ ]
+}

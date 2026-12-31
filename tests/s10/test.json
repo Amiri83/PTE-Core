@@ -1,0 +1,103 @@
+{
+ "id": "s10",
+ "type": "s",
+ "title": "Repair cafes",
+ "kind": "Radio report",
+ "lines": [
+  "On the first Sunday of every month, the hall behind Saint Mark's Church fills up with broken toasters.",
+  "This is a repair cafe, where volunteers fix things for free while the owners sit beside them and watch.",
+  "And that second part is important.",
+  "The organizers don't want to be a free repair shop.",
+  "They'd like people to learn that a machine with one broken part is not garbage.",
+  "Last year, they repaired more than nine hundred objects, from lamps to laptops.",
+  "About one in three couldn't be saved, usually because the company had glued the case shut, or no longer sold the parts.",
+  "That's why the group has now started writing to the government.",
+  "They're asking for a law that would force companies to sell spare parts for at least ten years.",
+  "Until then, they'll keep doing it one toaster at a time.",
+  "And they're looking for volunteers, especially anyone who knows how to sew."
+ ],
+ "points": [
+  {
+   "t": "Volunteers repair things for free",
+   "k": [
+    "volunteer",
+    "repair",
+    "fix"
+   ]
+  },
+  {
+   "t": "Owners learn that broken things are not garbage",
+   "k": [
+    "learn",
+    "teach",
+    "waste",
+    "garbage",
+    "throw",
+    "show"
+   ]
+  },
+  {
+   "t": "They want a law about spare parts",
+   "k": [
+    "law",
+    "parts",
+    "government",
+    "compan"
+   ]
+  }
+ ],
+ "keys": [
+  "repair cafe, 1st Sun",
+  "volunteers fix free, owners watch + learn",
+  "900 fixed; 1/3 no: glued, no parts",
+  "want law: parts 10 yrs"
+ ],
+ "model": "At monthly repair cafes, volunteers teach people to fix broken items instead of throwing them away, and they want a law making companies sell spare parts.",
+ "t": [
+  [
+   0.4,
+   5.9
+  ],
+  [
+   6.23,
+   12.33
+  ],
+  [
+   12.71,
+   14.5
+  ],
+  [
+   14.87,
+   17.64
+  ],
+  [
+   18.08,
+   22.54
+  ],
+  [
+   22.81,
+   27.12
+  ],
+  [
+   27.47,
+   34.47
+  ],
+  [
+   34.89,
+   38.07
+  ],
+  [
+   38.55,
+   43.52
+  ],
+  [
+   43.87,
+   46.79
+  ],
+  [
+   47.12,
+   51.17
+  ]
+ ],
+ "dur": 51.6
+}

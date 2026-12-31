@@ -1,0 +1,63 @@
+{
+ "id": "e9",
+ "type": "e",
+ "title": "Planting trees on a hot street",
+ "kind": "City planning talk",
+ "lines": [
+  "On a summer afternoon, two streets in the same city can feel completely different.",
+  "Last August, we measured the temperature on Alder Street, which has large old trees on both sides, and on Mill Street, which has none.",
+  "The difference was nine degrees.",
+  "Trees give shade, of course, but they also release water through their leaves, and that cools the air around them.",
+  "Mill Street has more apartments, and more elderly residents, and very few of them have air conditioning.",
+  "So when people ask me where we should plant the next five hundred trees, I don't think it's a difficult question.",
+  "We should start with the streets that need them most."
+ ],
+ "end": "need them most",
+ "o": [
+  "use the most water",
+  "need them most",
+  "have the oldest trees",
+  "are easiest to reach"
+ ],
+ "w": [
+  "Water comes from leaves in the talk. It is not a reason to choose a street.",
+  "",
+  "Those streets are already cool.",
+  "Being easy to reach is never mentioned."
+ ],
+ "a": 1,
+ "why": "Mill Street is hot, has no trees and has older residents. The logical choice is where the need is greatest.",
+ "cut": 33.6,
+ "beep": 34.3,
+ "t": [
+  [
+   0.4,
+   4.79
+  ],
+  [
+   5.24,
+   12.25
+  ],
+  [
+   12.56,
+   14.28
+  ],
+  [
+   14.58,
+   20.13
+  ],
+  [
+   20.51,
+   25.87
+  ],
+  [
+   26.35,
+   31.81
+  ],
+  [
+   32.18,
+   34.52
+  ]
+ ],
+ "dur": 34.8
+}

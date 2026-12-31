@@ -1,0 +1,63 @@
+{
+ "id": "e13",
+ "type": "e",
+ "title": "A phone call to the clinic",
+ "kind": "Voicemail",
+ "lines": [
+  "Hello, this message is for Mr. Alvarez.",
+  "It's Karen, calling from Dr. Singh's office.",
+  "You have an appointment with us this Friday at two fifteen, but I'm afraid the doctor has been called to the hospital that afternoon.",
+  "We can see you at the same time next Tuesday, or if you'd rather not wait, Dr. Park has an opening on Friday morning at ten.",
+  "She's new here, but she has your file.",
+  "We do need to know by tomorrow, because there are other patients on the waiting list.",
+  "So please give us a call back, and let us know which one works for you."
+ ],
+ "end": "works for you",
+ "o": [
+  "has your file",
+  "is on the list",
+  "works for you",
+  "you called first"
+ ],
+ "w": [
+  "Dr. Park has it already, so there is nothing to ask.",
+  "Other patients are on the list.",
+  "",
+  "He did not call. She is calling him."
+ ],
+ "a": 2,
+ "why": "She offers two times and asks him to choose. \"Which one works for you\" is the natural way to say it.",
+ "cut": 32.24,
+ "beep": 33.0,
+ "t": [
+  [
+   0.4,
+   2.96
+  ],
+  [
+   3.41,
+   6.1
+  ],
+  [
+   6.46,
+   13.65
+  ],
+  [
+   14.05,
+   22.05
+  ],
+  [
+   22.36,
+   24.3
+  ],
+  [
+   24.7,
+   29.01
+  ],
+  [
+   29.34,
+   32.98
+  ]
+ ],
+ "dur": 33.4
+}

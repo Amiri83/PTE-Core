@@ -1,0 +1,29 @@
+{
+ "id": "d2",
+ "type": "d",
+ "title": "Dates and numbers",
+ "lines": [
+  "The course begins on September fifteenth and lasts eight weeks.",
+  "Tickets cost twelve dollars for adults and seven for children.",
+  "Our flight leaves from gate thirty-two at half past nine.",
+  "More than four hundred people applied for the position.",
+  "The library is open until six thirty on Saturdays.",
+  "Please pay the full amount by the thirtieth of June.",
+  "About sixty percent of residents supported the new plan.",
+  "The apartment is on the fourteenth floor of the building.",
+  "Her appointment was changed from Tuesday to Wednesday morning.",
+  "The store sold nineteen bicycles in the first two hours."
+ ],
+ "dur": [
+  3.2,
+  3.7,
+  3.0,
+  3.5,
+  3.2,
+  3.1,
+  3.1,
+  3.1,
+  3.2,
+  3.9
+ ]
+}

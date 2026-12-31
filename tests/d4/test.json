@@ -1,0 +1,29 @@
+{
+ "id": "d4",
+ "type": "d",
+ "title": "Health and fitness",
+ "lines": [
+  "Regular exercise can reduce stress and improve your sleep.",
+  "Take this medicine twice a day with plenty of water.",
+  "The doctor recommended walking for thirty minutes every morning.",
+  "Please arrive ten minutes early to fill out the forms.",
+  "Eating more vegetables is an easy way to stay healthy.",
+  "The clinic does not accept patients without an appointment.",
+  "Washing your hands often helps prevent the spread of illness.",
+  "She has been feeling much better since the operation.",
+  "Too much time in front of a screen can cause headaches.",
+  "The swimming pool offers free lessons for older adults."
+ ],
+ "dur": [
+  3.4,
+  3.6,
+  3.6,
+  3.3,
+  3.0,
+  3.1,
+  3.1,
+  3.2,
+  2.9,
+  3.5
+ ]
+}

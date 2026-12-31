@@ -1,0 +1,70 @@
+{
+ "id": "e18",
+ "type": "e",
+ "title": "Moving day advice",
+ "kind": "Moving company video",
+ "lines": [
+  "After fifteen years in the moving business, I can tell you that the furniture is the easy part.",
+  "It's the small things that go wrong.",
+  "People pack for three weeks, they're careful with everything, and then on the first night they can't find a towel, or the coffee, or the charger for their phone.",
+  "It's all there, somewhere, in one of sixty brown boxes.",
+  "So take one box, and make it a different colour.",
+  "Put in whatever you'll need for the first twenty-four hours.",
+  "And don't let us load it on the truck with the rest.",
+  "Keep that box with you."
+ ],
+ "end": "with you",
+ "o": [
+  "empty",
+  "in the truck",
+  "with you",
+  "for next time",
+  "in the garage"
+ ],
+ "w": [
+  "She has told you what to put in it.",
+  "She has just said not to put it on the truck.",
+  "",
+  "It is for the first day, not for another move.",
+  "A garage is never mentioned, and you need these things on the first night."
+ ],
+ "a": 2,
+ "why": "\"Don't let us load it on the truck\" leaves one place for it: in your own hands.",
+ "cut": 29.71,
+ "beep": 30.5,
+ "t": [
+  [
+   0.4,
+   5.48
+  ],
+  [
+   5.81,
+   7.56
+  ],
+  [
+   8.0,
+   16.36
+  ],
+  [
+   16.68,
+   19.6
+  ],
+  [
+   20.1,
+   22.68
+  ],
+  [
+   22.93,
+   25.94
+  ],
+  [
+   26.32,
+   28.52
+  ],
+  [
+   28.87,
+   30.22
+  ]
+ ],
+ "dur": 30.6
+}

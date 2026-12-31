@@ -1,0 +1,29 @@
+{
+ "id": "d6",
+ "type": "d",
+ "title": "Shopping and services",
+ "lines": [
+  "You can return the jacket within thirty days with a receipt.",
+  "The bank has introduced a new account for students.",
+  "Customers are asked to bring their own shopping bags.",
+  "I would like to change the address on my account.",
+  "The restaurant does not take reservations on weekends.",
+  "Delivery is free if you spend more than fifty dollars.",
+  "Your order should arrive in three to five business days.",
+  "The manager apologized for the mistake and offered a refund.",
+  "Prices have risen sharply since the beginning of the year.",
+  "This coupon cannot be used with any other discount."
+ ],
+ "dur": [
+  3.1,
+  3.1,
+  2.9,
+  3.1,
+  3.0,
+  3.6,
+  3.0,
+  3.9,
+  3.1,
+  3.1
+ ]
+}

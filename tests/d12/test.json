@@ -1,0 +1,29 @@
+{
+ "id": "d12",
+ "type": "d",
+ "title": "Longer sentences",
+ "lines": [
+  "Although the job was difficult, she enjoyed working with her new colleagues.",
+  "If you have any questions about the bill, please call our office.",
+  "The company has decided to hire more staff before the busy season.",
+  "People who live near a park tend to get more exercise.",
+  "Before signing the contract, make sure that you understand every section.",
+  "The number of visitors has doubled since the museum was renovated.",
+  "Neither the driver nor the passengers were hurt in the accident.",
+  "He apologized for being late and explained that his car had broken down.",
+  "Scientists believe that a short nap can improve your memory.",
+  "The city is building a new bridge to reduce traffic downtown."
+ ],
+ "dur": [
+  4.0,
+  3.8,
+  3.4,
+  3.1,
+  4.1,
+  4.5,
+  3.5,
+  4.8,
+  3.1,
+  3.6
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "d10",
+ "type": "d",
+ "title": "School and learning",
+ "lines": [
+  "Students may borrow up to five books at a time.",
+  "The final exam will cover everything we have studied.",
+  "Reading aloud is a simple way to improve your pronunciation.",
+  "The deadline for applications is the end of January.",
+  "She received an award for her research on childhood learning.",
+  "Most of the lectures are available on the college website.",
+  "Taking notes by hand can help you remember information.",
+  "The science building is directly across from the cafeteria.",
+  "You are allowed to use a dictionary during the test.",
+  "He decided to continue his education after a long break."
+ ],
+ "dur": [
+  3.0,
+  3.5,
+  3.5,
+  3.6,
+  3.1,
+  3.3,
+  3.3,
+  4.1,
+  2.9,
+  4.0
+ ]
+}

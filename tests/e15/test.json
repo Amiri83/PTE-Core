@@ -1,0 +1,68 @@
+{
+ "id": "e15",
+ "type": "e",
+ "title": "Taking better photos",
+ "kind": "Hobby class",
+ "lines": [
+  "Students often come to my first class with a very expensive camera and very ordinary pictures.",
+  "They think that the next camera, or the next lens, will fix it.",
+  "So for the first month, I take the cameras away.",
+  "Everyone uses a phone.",
+  "We go out at seven in the morning, and again an hour before sunset, and we photograph the same boring street.",
+  "At noon it looks flat and grey, but early or late in the day, there are long shadows, and the walls turn gold.",
+  "By the end of the month, they've stopped talking about equipment.",
+  "They've finally understood that what makes a good photograph is the light."
+ ],
+ "end": "the light",
+ "o": [
+  "the lens",
+  "the street",
+  "the camera",
+  "the light"
+ ],
+ "w": [
+  "Students believe this at the beginning.",
+  "The street is the same all day and it is boring.",
+  "He takes the cameras away to show that this is not the answer.",
+  ""
+ ],
+ "a": 3,
+ "why": "Same street, same phone, different time of day. Only the light changes.",
+ "cut": 38.89,
+ "beep": 39.6,
+ "t": [
+  [
+   0.4,
+   6.78
+  ],
+  [
+   7.07,
+   10.8
+  ],
+  [
+   11.14,
+   14.28
+  ],
+  [
+   14.59,
+   16.55
+  ],
+  [
+   16.85,
+   23.63
+  ],
+  [
+   24.07,
+   30.98
+  ],
+  [
+   31.38,
+   34.73
+  ],
+  [
+   35.1,
+   39.56
+  ]
+ ],
+ "dur": 39.9
+}

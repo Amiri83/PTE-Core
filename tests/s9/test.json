@@ -1,0 +1,115 @@
+{
+ "id": "s9",
+ "type": "s",
+ "title": "Preparing for an earthquake",
+ "kind": "Public safety talk",
+ "lines": [
+  "We live in a region where a strong earthquake is a question of when, and not if.",
+  "And after a big one, it may take emergency teams three days or longer to reach you.",
+  "So the goal is simple.",
+  "Your family should be able to look after itself for at least seventy-two hours.",
+  "Start with water, because that's what people forget.",
+  "You need four litres per person per day.",
+  "Add food that doesn't need cooking, a flashlight, a radio, and any medicine you take regularly.",
+  "Now, the second part costs nothing, and most families skip it.",
+  "Make a plan.",
+  "Phone lines will be busy, so decide today where you'll meet, and choose a relative in another city that everyone can contact.",
+  "It's often easier to reach someone far away than someone across town.",
+  "Finally, take a look at your bedroom.",
+  "If there's a heavy bookshelf beside the bed, attach it to the wall tonight."
+ ],
+ "points": [
+  {
+   "t": "Families should be ready to manage for three days",
+   "k": [
+    "three day",
+    "72",
+    "seventy-two",
+    "themselves",
+    "itself",
+    "prepar"
+   ]
+  },
+  {
+   "t": "Store water, food and supplies",
+   "k": [
+    "water",
+    "food",
+    "suppl",
+    "kit"
+   ]
+  },
+  {
+   "t": "Agree on a meeting place and contact",
+   "k": [
+    "plan",
+    "meet",
+    "contact",
+    "relative"
+   ]
+  }
+ ],
+ "keys": [
+  "earthquake: when, not if",
+  "help 3 days+",
+  "72 hrs: 4 L water pp/day, food, light, radio, meds",
+  "plan: meet place + relative far away",
+  "shelves → wall"
+ ],
+ "model": "Because help may take three days after an earthquake, families should store water, food and supplies, agree on a meeting place, and secure heavy furniture.",
+ "t": [
+  [
+   0.4,
+   4.88
+  ],
+  [
+   5.37,
+   10.15
+  ],
+  [
+   10.64,
+   11.87
+  ],
+  [
+   12.28,
+   16.42
+  ],
+  [
+   16.89,
+   19.72
+  ],
+  [
+   20.04,
+   22.13
+  ],
+  [
+   22.46,
+   28.41
+  ],
+  [
+   28.77,
+   32.4
+  ],
+  [
+   32.79,
+   33.58
+  ],
+  [
+   33.97,
+   41.24
+  ],
+  [
+   41.61,
+   45.58
+  ],
+  [
+   45.9,
+   48.01
+  ],
+  [
+   48.44,
+   52.35
+  ]
+ ],
+ "dur": 52.7
+}

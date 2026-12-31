@@ -1,0 +1,70 @@
+{
+ "id": "e16",
+ "type": "e",
+ "title": "Community pool closing",
+ "kind": "Public meeting",
+ "lines": [
+  "I'd like to say something about the plan to close the Hillcrest pool.",
+  "The report says that repairs would cost two million dollars, and that only two hundred people swim there each day.",
+  "Those numbers are correct.",
+  "But the report doesn't mention that it's the only pool on this side of the river.",
+  "Every child in our three schools learns to swim there.",
+  "The next closest one is fifty minutes away by bus, and most families simply won't make that trip.",
+  "We've already had two accidents on the river this year.",
+  "So when you add up what the pool costs, please also consider what it might cost us to lose it."
+ ],
+ "end": "to lose it",
+ "o": [
+  "to swim there",
+  "to repair it",
+  "to lose it",
+  "to take the bus",
+  "to build it"
+ ],
+ "w": [
+  "The price of swimming is never mentioned.",
+  "The report already gives this number. She wants them to think about another cost.",
+  "",
+  "The bus ride is a detail. The main point is safety.",
+  "The pool exists already."
+ ],
+ "a": 2,
+ "why": "She compares the cost of the pool with the other cost, the danger if it closes.",
+ "cut": 32.18,
+ "beep": 32.9,
+ "t": [
+  [
+   0.4,
+   3.6
+  ],
+  [
+   3.99,
+   9.86
+  ],
+  [
+   10.29,
+   11.87
+  ],
+  [
+   12.13,
+   15.91
+  ],
+  [
+   16.18,
+   18.87
+  ],
+  [
+   19.36,
+   24.67
+  ],
+  [
+   25.02,
+   27.64
+  ],
+  [
+   28.09,
+   32.84
+  ]
+ ],
+ "dur": 33.1
+}

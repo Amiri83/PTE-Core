@@ -1,0 +1,110 @@
+{
+ "id": "s17",
+ "type": "s",
+ "title": "Tap water or bottled water",
+ "kind": "Public lecture",
+ "lines": [
+  "Every year, people in this country spend billions of dollars on something that they already have at home for almost nothing, and that is water.",
+  "When you ask them why, the most common answer is that bottled water is safer.",
+  "In most cities, that just isn't the case.",
+  "Tap water here is tested many times a day, and the results are public.",
+  "Bottled water is usually checked far less often, and about a quarter of it is, in fact, ordinary city water that has been filtered.",
+  "The second reason people give is taste.",
+  "That's fair, but the difference comes mostly from temperature.",
+  "When we chilled both and covered the labels, seven people out of ten couldn't tell which was which.",
+  "And then, of course, there's the plastic.",
+  "Most of those bottles are never recycled.",
+  "So put a jug in your refrigerator, buy one good bottle, and fill it yourself."
+ ],
+ "points": [
+  {
+   "t": "Tap water is as safe as bottled",
+   "k": [
+    "safe",
+    "tested"
+   ]
+  },
+  {
+   "t": "It tastes similar when cold",
+   "k": [
+    "taste",
+    "flavo"
+   ]
+  },
+  {
+   "t": "Bottled water costs more",
+   "k": [
+    "money",
+    "cost",
+    "expensive",
+    "cheap",
+    "spend"
+   ]
+  },
+  {
+   "t": "Plastic bottles create waste",
+   "k": [
+    "plastic",
+    "recycl",
+    "waste",
+    "environment"
+   ]
+  }
+ ],
+ "keys": [
+  "$ billions on bottled",
+  "safer? ✗ tap tested many ×/day",
+  "¼ = city water",
+  "taste = temp; 7 of 10 can't tell",
+  "plastic ✗",
+  "jug in fridge"
+ ],
+ "model": "Tap water is safe, tested often, and tastes the same when chilled, so buying bottled water wastes money and creates plastic that is rarely recycled.",
+ "t": [
+  [
+   0.4,
+   8.78
+  ],
+  [
+   9.06,
+   13.92
+  ],
+  [
+   14.41,
+   17.33
+  ],
+  [
+   17.78,
+   22.82
+  ],
+  [
+   23.22,
+   32.05
+  ],
+  [
+   32.39,
+   35.16
+  ],
+  [
+   35.45,
+   38.99
+  ],
+  [
+   39.46,
+   45.44
+  ],
+  [
+   45.9,
+   48.39
+  ],
+  [
+   48.85,
+   51.79
+  ],
+  [
+   52.04,
+   57.29
+  ]
+ ],
+ "dur": 57.7
+}

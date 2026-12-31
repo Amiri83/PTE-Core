@@ -1,0 +1,73 @@
+{
+ "id": "e11",
+ "type": "e",
+ "title": "Why we forget names",
+ "kind": "Psychology talk",
+ "lines": [
+  "You're at a party, someone tells you her name, and four seconds later it's gone.",
+  "Don't worry, your memory is fine.",
+  "The real problem is that you never put the name in there in the first place.",
+  "While she was saying it, you were thinking about your own name, or your handshake, or what you'd say next.",
+  "You heard it, but you weren't listening.",
+  "So here's a trick.",
+  "Use the name right away.",
+  "Say, nice to meet you, Hannah, and then ask Hannah a question.",
+  "It feels a little strange, but it forces you to do the one thing you weren't doing before, which is to pay attention."
+ ],
+ "end": "pay attention",
+ "o": [
+  "tell her your name",
+  "pay attention",
+  "shake hands",
+  "go to parties"
+ ],
+ "w": [
+  "You were already thinking about your own name.",
+  "",
+  "The handshake was one of the things that distracted you.",
+  "The party is only the example."
+ ],
+ "a": 1,
+ "why": "\"You heard it, but you weren't listening\" names the problem. The one thing you weren't doing is listening carefully.",
+ "cut": 31.27,
+ "beep": 32.0,
+ "t": [
+  [
+   0.4,
+   4.43
+  ],
+  [
+   4.85,
+   6.75
+  ],
+  [
+   7.13,
+   10.93
+  ],
+  [
+   11.32,
+   16.39
+  ],
+  [
+   16.88,
+   18.58
+  ],
+  [
+   19.04,
+   20.15
+  ],
+  [
+   20.51,
+   21.94
+  ],
+  [
+   22.44,
+   25.68
+  ],
+  [
+   26.08,
+   32.18
+  ]
+ ],
+ "dur": 32.5
+}

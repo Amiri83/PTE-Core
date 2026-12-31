@@ -1,0 +1,70 @@
+{
+ "id": "e12",
+ "type": "e",
+ "title": "Opening a second shop",
+ "kind": "Business interview",
+ "lines": [
+  "Our first coffee shop was full every day, so after two years we thought, why not open another one?",
+  "We found a place downtown, we borrowed the money, and we were certain it would work.",
+  "What we hadn't understood was that customers came to the first shop because of us.",
+  "My wife knew everyone's order.",
+  "I knew the names of their dogs.",
+  "We couldn't be in two places at once, so the new shop had the same coffee and the same chairs, but it didn't have the same feeling.",
+  "We closed it after eleven months.",
+  "It was an expensive lesson, but I learned that bigger isn't always better."
+ ],
+ "end": "better",
+ "o": [
+  "possible",
+  "cheaper",
+  "downtown",
+  "better",
+  "busier"
+ ],
+ "w": [
+  "It was possible. They did it, but it failed.",
+  "The cost was a problem, but the phrase is about whether growing is good.",
+  "This is only the location of the second shop.",
+  "",
+  "How busy the shop was is not the lesson."
+ ],
+ "a": 3,
+ "why": "\"Bigger isn't always better\" is a common saying, and it sums up a story about growing and failing.",
+ "cut": 34.44,
+ "beep": 35.2,
+ "t": [
+  [
+   0.4,
+   6.25
+  ],
+  [
+   6.55,
+   11.08
+  ],
+  [
+   11.39,
+   15.93
+  ],
+  [
+   16.41,
+   18.05
+  ],
+  [
+   18.51,
+   20.06
+  ],
+  [
+   20.47,
+   28.0
+  ],
+  [
+   28.37,
+   30.29
+  ],
+  [
+   30.6,
+   34.97
+  ]
+ ],
+ "dur": 35.2
+}

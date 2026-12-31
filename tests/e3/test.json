@@ -1,0 +1,68 @@
+{
+ "id": "e3",
+ "type": "e",
+ "title": "The night bus",
+ "kind": "City council report",
+ "lines": [
+  "Three years ago, when we started the night bus, a lot of people said it would be a waste of money.",
+  "Nobody would use it, they told us, apart from a few students on the weekend.",
+  "Well, here are last year's numbers.",
+  "Sixty percent of the passengers were travelling on weeknights, and when we asked where they were going, the most common answer was not a party.",
+  "It was work.",
+  "They were nurses, cleaners, bakers, and airport staff.",
+  "These are people who start or finish at three in the morning, and many of them don't own a car.",
+  "So before anyone suggests cancelling this service again, I'd like them to think about who depends on it."
+ ],
+ "end": "depends on it",
+ "o": [
+  "drives the bus",
+  "pays for the parties",
+  "owns a car",
+  "depends on it"
+ ],
+ "w": [
+  "The drivers are not the subject. The passengers are.",
+  "He says it was not about parties.",
+  "Many of them do not own one, so this is the opposite of his point.",
+  ""
+ ],
+ "a": 3,
+ "why": "\"Before anyone suggests cancelling\" is followed by a reason to keep it: these workers need the bus.",
+ "cut": 39.11,
+ "beep": 39.9,
+ "t": [
+  [
+   0.4,
+   6.01
+  ],
+  [
+   6.44,
+   11.09
+  ],
+  [
+   11.38,
+   13.28
+  ],
+  [
+   13.65,
+   22.22
+  ],
+  [
+   22.64,
+   23.7
+  ],
+  [
+   24.13,
+   27.31
+  ],
+  [
+   27.73,
+   33.36
+  ],
+  [
+   33.75,
+   39.98
+  ]
+ ],
+ "dur": 40.3
+}

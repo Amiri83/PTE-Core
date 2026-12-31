@@ -1,0 +1,68 @@
+{
+ "id": "e7",
+ "type": "e",
+ "title": "Late fees disappear",
+ "kind": "Library news",
+ "lines": [
+  "Starting this fall, our library will no longer charge late fees.",
+  "Some people have asked whether that means books will never come back.",
+  "We worried about that, too, so we looked at other cities that have done it.",
+  "What they found was the opposite.",
+  "When people owed money, even just a few dollars, they were embarrassed, and they stayed away.",
+  "The book stayed at home, and so did the reader.",
+  "Once the fees were gone, thousands of old books were returned within weeks, some of them more than twenty years late.",
+  "More importantly, the people who'd been avoiding the library came back."
+ ],
+ "end": "came back",
+ "o": [
+  "came back",
+  "paid their fees",
+  "stayed at home",
+  "bought the books"
+ ],
+ "w": [
+  "",
+  "The fees were gone, so there was nothing to pay.",
+  "That is what they did before the change.",
+  "Nobody buys books here. They return them."
+ ],
+ "a": 0,
+ "why": "The people had \"stayed away\". \"More importantly\" adds a second good result: the readers return, just like the books.",
+ "cut": 31.28,
+ "beep": 32.0,
+ "t": [
+  [
+   0.4,
+   4.05
+  ],
+  [
+   4.39,
+   7.74
+  ],
+  [
+   8.19,
+   11.62
+  ],
+  [
+   11.94,
+   13.58
+  ],
+  [
+   13.88,
+   18.75
+  ],
+  [
+   19.08,
+   21.43
+  ],
+  [
+   21.73,
+   27.74
+  ],
+  [
+   28.12,
+   31.96
+  ]
+ ],
+ "dur": 32.2
+}

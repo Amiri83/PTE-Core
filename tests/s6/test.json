@@ -1,0 +1,95 @@
+{
+ "id": "s6",
+ "type": "s",
+ "title": "Sleep and shift work",
+ "kind": "Health and safety talk",
+ "lines": [
+  "Today I want to talk about something that affects many of you on the night shift, and that's sleep.",
+  "Your body has a kind of clock, and it's set mostly by light.",
+  "When you drive home at seven in the morning with the sun in your eyes, that clock gets a clear message that it's time to wake up.",
+  "Then you go to bed, and you wonder why you're staring at the ceiling.",
+  "So try wearing dark glasses on the way home, and keep your bedroom as dark as you can.",
+  "The next thing is routine.",
+  "Going to bed at the same time matters even on your days off, although I understand that's hard if you have a family.",
+  "Lastly, be careful with coffee.",
+  "It stays in your body for hours, so have it at the beginning of your shift, and not at the end.",
+  "None of this is complicated, but workers who are well rested make far fewer mistakes, and they get home safely."
+ ],
+ "points": [
+  {
+   "t": "Light affects sleep, so avoid it or keep it dark",
+   "k": [
+    "light",
+    "dark",
+    "sun"
+   ]
+  },
+  {
+   "t": "Keep a regular routine",
+   "k": [
+    "routine",
+    "regular",
+    "same time",
+    "schedule"
+   ]
+  },
+  {
+   "t": "Avoid coffee late in the shift",
+   "k": [
+    "coffee",
+    "caffeine"
+   ]
+  }
+ ],
+ "keys": [
+  "night shift sleep",
+  "body clock = light → dark glasses, dark room",
+  "same bedtime, days off too",
+  "coffee: start of shift only",
+  "rest → fewer mistakes"
+ ],
+ "model": "Night workers can sleep better and work more safely if they avoid morning light, keep a regular bedtime, and drink coffee only early in their shift.",
+ "t": [
+  [
+   0.4,
+   5.8
+  ],
+  [
+   6.23,
+   9.88
+  ],
+  [
+   10.17,
+   17.45
+  ],
+  [
+   17.88,
+   21.49
+  ],
+  [
+   21.85,
+   27.54
+  ],
+  [
+   27.94,
+   29.45
+  ],
+  [
+   29.75,
+   36.64
+  ],
+  [
+   36.95,
+   38.98
+  ],
+  [
+   39.34,
+   44.89
+  ],
+  [
+   45.33,
+   52.54
+  ]
+ ],
+ "dur": 52.9
+}

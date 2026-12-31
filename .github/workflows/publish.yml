@@ -1,0 +1,24 @@
+name: Publish
+# After a change in tests/ or the page, rebuilds the `packs` branch (updates for the app) and the `gh-pages` branch (the website).
+on:
+  push:
+    branches: [main]
+    paths: ['tests/**', 'assets/index.html', 'words.txt', 'pack.py', '.github/workflows/publish.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pack.py
+      - name: Push both branches
+        run: |
+          for x in "dist packs" "site gh-pages"; do
+            set -- $x
+            (cd $1 && git init -qb $2 && git add -A
+             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Publish ${GITHUB_SHA::7}"
+             git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" $2)
+          done

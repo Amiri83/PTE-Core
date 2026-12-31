@@ -1,0 +1,99 @@
+{
+ "id": "s13",
+ "type": "s",
+ "title": "Hiring for attitude",
+ "kind": "Business talk",
+ "lines": [
+  "I've been hiring people for restaurants for twenty years, and for the first ten I did it badly.",
+  "I used to look at experience, and nothing else.",
+  "If somebody had worked in a famous kitchen, I gave them the job on the spot.",
+  "Some of them were excellent cooks, but they shouted at the servers, they came in late, and good people quit because of them.",
+  "One day I was desperate, and I hired a young man who'd never worked in a restaurant in his life.",
+  "What he did have was good manners, and he asked questions about everything.",
+  "Within six months, he was the best person on the team.",
+  "That's when I understood that I can teach someone to cut an onion, but I can't teach them to be kind.",
+  "So now I invite people for a trial shift, and I don't watch their hands.",
+  "I watch how they treat the person washing the dishes."
+ ],
+ "points": [
+  {
+   "t": "Hiring only for experience caused problems",
+   "k": [
+    "experience",
+    "skill"
+   ]
+  },
+  {
+   "t": "Attitude or kindness matters more",
+   "k": [
+    "attitude",
+    "kind",
+    "manner",
+    "character",
+    "personalit",
+    "behav",
+    "treat"
+   ]
+  },
+  {
+   "t": "Skills can be taught",
+   "k": [
+    "teach",
+    "taught",
+    "train",
+    "learn"
+   ]
+  }
+ ],
+ "keys": [
+  "20 yrs hiring",
+  "before: experience only → rude, late, others quit",
+  "young man, 0 exp, polite, curious → best",
+  "teach skills ✓ kindness ✗",
+  "trial shift: how they treat dishwasher"
+ ],
+ "model": "After years of hiring for experience, a restaurant manager learned that attitude matters more, because cooking skills can be taught but kindness cannot.",
+ "t": [
+  [
+   0.4,
+   6.2
+  ],
+  [
+   6.6,
+   9.63
+  ],
+  [
+   9.94,
+   14.65
+  ],
+  [
+   15.08,
+   22.27
+  ],
+  [
+   22.66,
+   28.44
+  ],
+  [
+   28.78,
+   33.0
+  ],
+  [
+   33.26,
+   36.52
+  ],
+  [
+   37.01,
+   42.96
+  ],
+  [
+   43.39,
+   48.06
+  ],
+  [
+   48.33,
+   51.28
+  ]
+ ],
+ "dur": 51.7
+}

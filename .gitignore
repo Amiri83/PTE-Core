@@ -1,0 +1,9 @@
+build/
+dist/
+site/
+__pycache__/
+*.jks
+*.apk
+assets/a/
+assets/data.js
+assets/words.js

@@ -1,0 +1,29 @@
+{
+ "id": "d9",
+ "type": "d",
+ "title": "Weather and environment",
+ "lines": [
+  "Strong winds knocked down several trees during the night.",
+  "The government plans to protect more land for wildlife.",
+  "Temperatures will drop below zero by the end of the week.",
+  "Recycling one bottle saves enough energy to light a room.",
+  "The forest has slowly recovered since the terrible fire.",
+  "Farmers are worried about the lack of rain this spring.",
+  "Many people now cycle to work to reduce pollution.",
+  "The river usually floods when the snow melts quickly.",
+  "Solar panels have become much cheaper over the past decade.",
+  "Warmer winters are changing the way that birds travel."
+ ],
+ "dur": [
+  3.3,
+  3.0,
+  3.9,
+  3.5,
+  3.4,
+  3.0,
+  3.2,
+  3.0,
+  4.1,
+  3.1
+ ]
+}

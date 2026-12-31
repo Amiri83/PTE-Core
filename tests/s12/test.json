@@ -1,0 +1,106 @@
+{
+ "id": "s12",
+ "type": "s",
+ "title": "Why the lake turned green",
+ "kind": "Environment talk",
+ "lines": [
+  "People who've had cottages on this lake for fifty years will tell you that you used to be able to see the bottom.",
+  "Now, by the middle of August, the water looks like pea soup.",
+  "What you're seeing is algae, which are tiny plants, and they're growing because we're feeding them.",
+  "When it rains, fertilizer from lawns and farms washes down into the lake, and it does for the algae just what it does for the grass.",
+  "The trouble begins when the algae die.",
+  "As they break down, they use up the oxygen in the water, and the fish can't breathe.",
+  "The good news is that lakes can recover.",
+  "On the north shore, twelve families stopped using fertilizer, and let bushes and tall grass grow along the water, where the roots catch what the rain carries.",
+  "Within four summers, the water there was noticeably clearer.",
+  "So we're asking every owner to leave five metres along the shore alone."
+ ],
+ "points": [
+  {
+   "t": "Algae have made the lake green",
+   "k": [
+    "algae",
+    "green"
+   ]
+  },
+  {
+   "t": "Fertilizer washing in is the cause",
+   "k": [
+    "fertili",
+    "chemical",
+    "lawn",
+    "farm"
+   ]
+  },
+  {
+   "t": "Fish are harmed by lack of oxygen",
+   "k": [
+    "fish",
+    "oxygen",
+    "harm"
+   ]
+  },
+  {
+   "t": "Plants on the shore can help it recover",
+   "k": [
+    "plant",
+    "bush",
+    "grass",
+    "shore",
+    "recover",
+    "natural"
+   ]
+  }
+ ],
+ "keys": [
+  "lake green = algae",
+  "rain: fertilizer → lake",
+  "algae die → O2 ↓ → fish ✗",
+  "fix: no fert. + bushes on shore, 4 yrs clearer",
+  "leave 5 m"
+ ],
+ "model": "Fertilizer washing into the lake feeds algae, which harm fish by using oxygen, but letting plants grow naturally along the shore can make the water clear again.",
+ "t": [
+  [
+   0.4,
+   5.88
+  ],
+  [
+   6.2,
+   9.18
+  ],
+  [
+   9.45,
+   14.01
+  ],
+  [
+   14.28,
+   21.09
+  ],
+  [
+   21.48,
+   23.55
+  ],
+  [
+   23.82,
+   28.0
+  ],
+  [
+   28.26,
+   30.37
+  ],
+  [
+   30.85,
+   39.15
+  ],
+  [
+   39.53,
+   42.58
+  ],
+  [
+   42.99,
+   46.59
+  ]
+ ],
+ "dur": 47.0
+}

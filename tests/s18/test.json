@@ -1,0 +1,110 @@
+{
+ "id": "s18",
+ "type": "s",
+ "title": "Community gardens at the hospital",
+ "kind": "News feature",
+ "lines": [
+  "Behind Riverside Hospital, where there used to be a parking lot, patients are now growing tomatoes.",
+  "The garden opened three years ago as an experiment.",
+  "A nurse named Olivia Grant had noticed that people recovering from surgery spent nearly all day in bed, even though moving would help them heal.",
+  "They didn't want to walk up and down a hallway, and who can blame them?",
+  "But they were happy to go outside to see whether their beans had come up.",
+  "The hospital compared two groups of patients, and those who used the garden went home, on average, a day and a half earlier.",
+  "They also asked for less pain medicine.",
+  "The staff use it as well, and many say that ten quiet minutes among the plants gets them through a long shift.",
+  "The project costs very little, since local gardeners give their time.",
+  "Two other hospitals are now planning gardens of their own."
+ ],
+ "points": [
+  {
+   "t": "A hospital made a garden for patients",
+   "k": [
+    "garden",
+    "plant"
+   ]
+  },
+  {
+   "t": "It gets patients moving",
+   "k": [
+    "mov",
+    "active",
+    "activit",
+    "exercis",
+    "outside",
+    "outdoor",
+    "walk"
+   ]
+  },
+  {
+   "t": "Patients recover faster",
+   "k": [
+    "recover",
+    "faster",
+    "earlier",
+    "sooner",
+    "heal",
+    "pain"
+   ]
+  },
+  {
+   "t": "Staff benefit or other hospitals copy it",
+   "k": [
+    "staff",
+    "nurse",
+    "other hospital",
+    "worker"
+   ]
+  }
+ ],
+ "keys": [
+  "hospital garden, was parking lot",
+  "nurse: patients in bed all day",
+  "garden → move → home 1.5 days earlier, less pain meds",
+  "staff relax",
+  "cheap, 2 more hospitals"
+ ],
+ "model": "A hospital garden encourages patients to move, so they recover faster and need less pain medicine, while staff relax there and other hospitals plan to copy it.",
+ "t": [
+  [
+   0.4,
+   5.75
+  ],
+  [
+   6.06,
+   8.83
+  ],
+  [
+   9.22,
+   16.97
+  ],
+  [
+   17.46,
+   20.49
+  ],
+  [
+   20.78,
+   24.0
+  ],
+  [
+   24.47,
+   30.99
+  ],
+  [
+   31.43,
+   33.54
+  ],
+  [
+   33.94,
+   39.26
+  ],
+  [
+   39.53,
+   43.43
+  ],
+  [
+   43.75,
+   46.82
+  ]
+ ],
+ "dur": 47.1
+}

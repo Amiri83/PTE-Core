@@ -1,0 +1,58 @@
+{
+ "id": "e1",
+ "type": "e",
+ "title": "The broken elevator",
+ "kind": "Building notice",
+ "lines": [
+  "Good morning, everyone, this is a message from the building manager.",
+  "As you've probably noticed, the elevator on the north side has stopped working again.",
+  "The company came yesterday and found that one part has to be ordered from Germany, and it won't be here until next Thursday.",
+  "I realize that's a long time for people on the upper floors, especially if you have groceries or small children.",
+  "The south elevator is running normally, but it's going to be busy in the mornings.",
+  "So if you live on one of the lower floors, and you're able to, we'd really appreciate it if you could take the stairs."
+ ],
+ "end": "take the stairs",
+ "o": [
+  "use the north side",
+  "leave after Thursday",
+  "take the stairs",
+  "order the part"
+ ],
+ "w": [
+  "That is the elevator that is broken.",
+  "Nobody asks people to leave. Thursday is when the part comes.",
+  "",
+  "The company does that. It is not a request for tenants."
+ ],
+ "a": 2,
+ "why": "The speaker wants fewer people in the busy elevator and speaks to the lower floors only. The way to help is the stairs.",
+ "cut": 33.45,
+ "beep": 34.2,
+ "t": [
+  [
+   0.4,
+   4.13
+  ],
+  [
+   4.4,
+   8.86
+  ],
+  [
+   9.21,
+   16.28
+  ],
+  [
+   16.72,
+   23.33
+  ],
+  [
+   23.66,
+   27.91
+  ],
+  [
+   28.31,
+   34.34
+  ]
+ ],
+ "dur": 34.7
+}

@@ -1,0 +1,65 @@
+{
+ "id": "e20",
+ "type": "e",
+ "title": "Testing a new crossing",
+ "kind": "Local news",
+ "lines": [
+  "The city has painted a new crossing at the corner of Fifth and Maple, and it's not like any other.",
+  "The white lines have been drawn so that, from a distance, they look like blocks floating above the road.",
+  "Drivers see something that seems solid, and without thinking, they slow down.",
+  "In the first month, average speeds fell from forty-six kilometres an hour to thirty-one.",
+  "City staff are pleased, but they're also being careful.",
+  "They point out that people who drive there every day will soon get used to it.",
+  "So the speed will be measured again in six months, to find out if the effect has lasted."
+ ],
+ "end": "has lasted",
+ "o": [
+  "was painted",
+  "has lasted",
+  "was too expensive",
+  "has slowed the city down",
+  "is solid"
+ ],
+ "w": [
+  "The lines were painted. An effect is not painted.",
+  "",
+  "Cost is never mentioned.",
+  "It is the cars that slow down, and only at one corner.",
+  "The lines only look solid. This is another detail."
+ ],
+ "a": 1,
+ "why": "Drivers may \"get used to it\", so the second test checks whether the lower speed continues.",
+ "cut": 35.99,
+ "beep": 36.7,
+ "t": [
+  [
+   0.4,
+   5.88
+  ],
+  [
+   6.18,
+   12.2
+  ],
+  [
+   12.54,
+   17.14
+  ],
+  [
+   17.64,
+   23.04
+  ],
+  [
+   23.3,
+   26.62
+  ],
+  [
+   26.99,
+   31.4
+  ],
+  [
+   31.77,
+   36.8
+  ]
+ ],
+ "dur": 37.1
+}

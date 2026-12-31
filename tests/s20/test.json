@@ -1,0 +1,120 @@
+{
+ "id": "s20",
+ "type": "s",
+ "title": "Phone calls from your bank",
+ "kind": "Crime prevention talk",
+ "lines": [
+  "Imagine that your phone rings, and the screen shows the name of your bank.",
+  "A polite voice says that someone is stealing from your account right now, and that you need to act quickly.",
+  "Most people would believe it, and that's why this trick works.",
+  "It's surprisingly easy for criminals to make any name they like appear on your screen.",
+  "What they're really using is fear, because when we're frightened, we stop thinking.",
+  "So here's what I tell everyone, including my own parents.",
+  "A real bank will never ask for your password or for the code that arrives by text.",
+  "And it'll never ask you to move your money to a so-called safe account.",
+  "If you get a call like that, hang up.",
+  "You won't offend anybody.",
+  "Then find the number on the back of your card and call it yourself.",
+  "If there really is a problem, they'll be able to see it."
+ ],
+ "points": [
+  {
+   "t": "Criminals pretend to be your bank",
+   "k": [
+    "criminal",
+    "scam",
+    "fraud",
+    "pretend",
+    "fake",
+    "thie"
+   ]
+  },
+  {
+   "t": "They use fear and urgency",
+   "k": [
+    "fear",
+    "scare",
+    "quick",
+    "urgent",
+    "frighten",
+    "pressur",
+    "panic"
+   ]
+  },
+  {
+   "t": "Never share a password or code",
+   "k": [
+    "password",
+    "code",
+    "information",
+    "detail"
+   ]
+  },
+  {
+   "t": "Hang up and call the bank yourself",
+   "k": [
+    "hang up",
+    "call",
+    "number"
+   ]
+  }
+ ],
+ "keys": [
+  "call shows bank name = fake",
+  "fear → stop thinking",
+  "bank never asks: password, text code, move $",
+  "hang up → call # on card"
+ ],
+ "model": "Criminals pretend to be your bank and use fear, so never share passwords or codes; instead, hang up and call the number on your card.",
+ "t": [
+  [
+   0.4,
+   4.26
+  ],
+  [
+   4.72,
+   10.2
+  ],
+  [
+   10.56,
+   13.63
+  ],
+  [
+   14.11,
+   19.0
+  ],
+  [
+   19.25,
+   23.5
+  ],
+  [
+   23.93,
+   27.22
+  ],
+  [
+   27.68,
+   32.76
+  ],
+  [
+   33.12,
+   36.75
+  ],
+  [
+   37.1,
+   39.06
+  ],
+  [
+   39.43,
+   40.8
+  ],
+  [
+   41.15,
+   44.6
+  ],
+  [
+   45.05,
+   47.87
+  ]
+ ],
+ "dur": 48.2
+}

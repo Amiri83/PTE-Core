@@ -1,0 +1,68 @@
+{
+ "id": "e19",
+ "type": "e",
+ "title": "Learning to say no",
+ "kind": "Career podcast",
+ "lines": [
+  "Early in my career, I said yes to everything.",
+  "Extra reports, weekend shifts, planning the office party, all of it.",
+  "I thought people would respect me for it, and that one day I'd be promoted.",
+  "What happened instead was that my own work became careless, because I never had enough time to do it properly.",
+  "And at my review, that's what my manager talked about.",
+  "She didn't mention the party.",
+  "She said something that I've never forgotten.",
+  "She told me that each time you say yes to something that doesn't matter, you're saying no to something that does."
+ ],
+ "end": "that does",
+ "o": [
+  "that does",
+  "that doesn't",
+  "you've forgotten",
+  "at the office"
+ ],
+ "w": [
+  "",
+  "The sentence needs a contrast, not a repetition.",
+  "She remembers the words. Forgetting is not the point.",
+  "The place is not the contrast."
+ ],
+ "a": 0,
+ "why": "The sentence balances yes and no, so it also balances \"doesn't matter\" with \"does (matter)\".",
+ "cut": 31.71,
+ "beep": 32.5,
+ "t": [
+  [
+   0.4,
+   3.09
+  ],
+  [
+   3.46,
+   7.47
+  ],
+  [
+   7.84,
+   11.68
+  ],
+  [
+   12.06,
+   18.29
+  ],
+  [
+   18.7,
+   21.73
+  ],
+  [
+   22.05,
+   23.52
+  ],
+  [
+   23.88,
+   26.14
+  ],
+  [
+   26.54,
+   32.32
+  ]
+ ],
+ "dur": 32.7
+}

@@ -1,0 +1,108 @@
+{
+ "id": "s5",
+ "type": "s",
+ "title": "The library of things",
+ "kind": "Community talk",
+ "lines": [
+  "Think about the last time you used a drill.",
+  "On average, a person who owns one uses it for less than fifteen minutes in its whole life.",
+  "That idea is what started our library of things.",
+  "We're not a normal library.",
+  "We don't have a single book.",
+  "What we have is about six hundred objects that people need now and then but don't really need to own: tools, tents, cake pans, sewing machines, even a karaoke system.",
+  "Members pay forty dollars a year and can borrow up to five items a week.",
+  "Almost everything was donated by neighbours who were clearing out their garages.",
+  "We expected people to join in order to save money, and they do.",
+  "But when we asked our members last fall, many said the best part was something else.",
+  "Every Saturday, volunteers show people how to use the tools or repair things at home, and that's where neighbours who had never spoken become friends."
+ ],
+ "points": [
+  {
+   "t": "People borrow objects or tools instead of owning them",
+   "k": [
+    "borrow",
+    "lend",
+    "loan",
+    "share",
+    "sharing"
+   ]
+  },
+  {
+   "t": "It saves money",
+   "k": [
+    "money",
+    "cheap",
+    "cost",
+    "afford",
+    "sav",
+    "fee",
+    "$"
+   ]
+  },
+  {
+   "t": "It brings neighbours together",
+   "k": [
+    "neighbo",
+    "communit",
+    "friend",
+    "social",
+    "connect"
+   ]
+  }
+ ],
+ "keys": [
+  "library, no books",
+  "600 things: tools, tents",
+  "$40/yr, 5 per wk",
+  "donated",
+  "save $ + Sat. workshops → friends"
+ ],
+ "model": "A community library lends donated tools and household items instead of books, which helps members save money and, more importantly, brings neighbours together at weekly workshops.",
+ "t": [
+  [
+   0.4,
+   2.43
+  ],
+  [
+   2.87,
+   8.1
+  ],
+  [
+   8.38,
+   11.05
+  ],
+  [
+   11.45,
+   12.88
+  ],
+  [
+   13.28,
+   14.62
+  ],
+  [
+   14.99,
+   25.29
+  ],
+  [
+   25.58,
+   30.01
+  ],
+  [
+   30.28,
+   34.68
+  ],
+  [
+   35.13,
+   39.06
+  ],
+  [
+   39.55,
+   43.79
+  ],
+  [
+   44.1,
+   52.81
+  ]
+ ],
+ "dur": 53.2
+}

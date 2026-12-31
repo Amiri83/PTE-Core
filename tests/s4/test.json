@@ -1,0 +1,101 @@
+{
+ "id": "s4",
+ "type": "s",
+ "title": "A first-time tenant's rights",
+ "kind": "Advice talk",
+ "lines": [
+  "If you're renting an apartment for the first time, there are a few things you should do before you unpack a single box.",
+  "First, walk through every room with the landlord and write down any damage you see.",
+  "Take photos, too, and make sure the date shows.",
+  "It feels a bit awkward, I know, but it takes ten minutes, and it's the best protection you have.",
+  "When you move out, the landlord may want to keep part of your deposit to pay for repairs.",
+  "If you can prove that the scratch on the floor was there on the first day, that conversation will be very short.",
+  "Second, put every request in writing.",
+  "If the heater breaks and you only mention it in the hallway, there's no record that you ever asked.",
+  "A short email is enough.",
+  "And finally, read the part of your lease about ending it early.",
+  "Most of the disputes I see come from people who never looked at that page."
+ ],
+ "points": [
+  {
+   "t": "Record damage with notes or photos before moving in",
+   "k": [
+    "damage",
+    "photo",
+    "picture",
+    "record",
+    "inspect"
+   ]
+  },
+  {
+   "t": "Put requests in writing",
+   "k": [
+    "writing",
+    "written",
+    "email"
+   ]
+  },
+  {
+   "t": "Read the lease rules, especially about ending it",
+   "k": [
+    "lease",
+    "contract",
+    "agreement"
+   ]
+  }
+ ],
+ "keys": [
+  "1st rental",
+  "walk through + photos + date → deposit",
+  "requests: in writing, email",
+  "read lease: ending early"
+ ],
+ "model": "New tenants should photograph any damage before moving in, put all requests in writing, and read the lease carefully to protect their deposit and avoid disputes.",
+ "t": [
+  [
+   0.4,
+   6.61
+  ],
+  [
+   7.09,
+   11.84
+  ],
+  [
+   12.16,
+   14.77
+  ],
+  [
+   15.19,
+   20.5
+  ],
+  [
+   20.78,
+   25.55
+  ],
+  [
+   25.93,
+   31.84
+  ],
+  [
+   32.12,
+   34.36
+  ],
+  [
+   34.68,
+   39.95
+  ],
+  [
+   40.22,
+   41.43
+  ],
+  [
+   41.84,
+   45.34
+  ],
+  [
+   45.71,
+   49.66
+  ]
+ ],
+ "dur": 50.0
+}

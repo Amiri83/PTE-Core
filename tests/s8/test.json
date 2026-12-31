@@ -1,0 +1,104 @@
+{
+ "id": "s8",
+ "type": "s",
+ "title": "Learning a language as an adult",
+ "kind": "Lecture for the public",
+ "lines": [
+  "Many adults believe that they're simply too old to learn a new language, but the research tells a more interesting story.",
+  "It's true that young children usually end up with a better accent.",
+  "Their ears are open to new sounds in a way that ours are not.",
+  "But in the first year or two, adults actually learn faster.",
+  "They already know how grammar works, they can read, and they can plan their own study.",
+  "So why do so many of them give up?",
+  "The answer seems to be fear.",
+  "Children don't mind making mistakes, while adults hate looking foolish, so they stay quiet, and they lose the practice they need most.",
+  "In one study, adults who spoke for only ten minutes a day with a partner improved twice as much as those who studied alone with a book.",
+  "So if you're learning a language, don't worry about your age.",
+  "Worry about how often you open your mouth."
+ ],
+ "points": [
+  {
+   "t": "Adults can learn well or quickly",
+   "k": [
+    "adult",
+    "age",
+    "old"
+   ]
+  },
+  {
+   "t": "Fear of mistakes holds them back",
+   "k": [
+    "fear",
+    "afraid",
+    "mistake",
+    "embarrass",
+    "shy",
+    "scared"
+   ]
+  },
+  {
+   "t": "Regular speaking practice matters most",
+   "k": [
+    "speak",
+    "practi",
+    "talk",
+    "convers"
+   ]
+  }
+ ],
+ "keys": [
+  "adults too old? ✗",
+  "kids: accent; adults: faster at first",
+  "give up b/c fear of mistakes",
+  "10 min/day speaking = 2×",
+  "speak often"
+ ],
+ "model": "Adults can learn languages quickly at first, but fear of making mistakes keeps them silent, so regular speaking practice matters much more than age.",
+ "t": [
+  [
+   0.4,
+   7.76
+  ],
+  [
+   8.06,
+   12.15
+  ],
+  [
+   12.54,
+   16.55
+  ],
+  [
+   17.02,
+   20.59
+  ],
+  [
+   20.91,
+   25.99
+  ],
+  [
+   26.31,
+   28.51
+  ],
+  [
+   28.83,
+   30.92
+  ],
+  [
+   31.35,
+   39.62
+  ],
+  [
+   39.89,
+   48.87
+  ],
+  [
+   49.15,
+   52.73
+  ],
+  [
+   53.2,
+   55.91
+  ]
+ ],
+ "dur": 56.3
+}

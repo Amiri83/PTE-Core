@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Core Practice</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--top:#dcebe6;--topink:#14352f;--blue:#14695a;--bg:#fff;--page:#f2f6f4;--ink:#1a2725;--mut:#536661;--line:#bfcec9;--sel:#dff1ec;--ok:#0b7550;--okb:#dff3e9;--no:#b3261e;--nob:#fbe6e4;--trap:#fff3d1}
+*,*::before{box-sizing:border-box}*{min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:var(--page);color:var(--ink);font:17px/1.5 Arial,Roboto,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+#app{min-height:100%;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;min-height:48px;border:1px solid var(--line);border-radius:4px;background:var(--bg);cursor:pointer;padding:0 14px}
+button:focus-visible{outline:3px solid #57b39f}
+.top{background:var(--top);color:var(--topink);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:12px}
+.top b{flex:1;font-size:16px;line-height:1.3}
+.next{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700;flex:none}
+.time{background:var(--bg);border-bottom:1px solid var(--line);padding:9px 14px;display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mut)}
+.time strong{color:var(--ink)}.time .low{color:var(--no)}
+main{flex:1;background:var(--bg);padding:20px 16px;width:100%;max-width:680px;margin:0 auto}
+main.menu{background:none}
+h1{font-size:28px;line-height:1.15;margin:0 0 6px}h2{font-size:20px;line-height:1.25;margin:22px 0 8px}h2:first-child{margin-top:0}
+p{margin:0 0 12px}.mut,small{color:var(--mut);font-size:14px}
+.play{border:1px solid var(--line);background:var(--page);padding:16px;margin:0 0 16px;text-align:center}
+.track{height:10px;background:var(--line);margin:12px 0 8px;overflow:hidden}.track i{display:block;height:100%;width:0;background:var(--blue)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;padding:13px 14px;margin:0 0 8px;min-height:56px;line-height:1.35}
+.opt::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--mut);background:var(--bg)}
+.opt.on{background:var(--sel);border-color:var(--blue)}.opt.on::before{border:6px solid var(--blue)}
+.card{display:flex;width:100%;text-align:left;align-items:center;gap:14px;padding:14px;margin-bottom:10px}
+.card>span{flex:1}.card small{display:block}.card b.sc{font-size:19px;white-space:nowrap}
+.big{display:block;width:100%;text-align:left;padding:18px;margin-bottom:12px;font-size:20px;font-weight:700}
+.big small{display:block;font-weight:400;margin-top:4px}.big.next small{color:#d8efe8}
+.warn{color:var(--no);font-weight:700;min-height:26px;margin:8px 0 0}
+.a{padding:9px 12px;border-radius:4px;margin:0 0 6px;border:1px solid var(--line)}.a.r{background:var(--okb);border-color:var(--ok)}.a.w{background:var(--nob);border-color:var(--no)}
+.a em{font-style:normal;font-weight:700;font-size:14px;float:right;margin-left:8px}.r em{color:var(--ok)}.w em{color:var(--no)}
+.fa{background:var(--page);padding:10px 13px;border-radius:4px;margin:8px 0;font-size:16px;line-height:1.45}.fa.trap{background:var(--trap)}
+.ln{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 10px;margin:0;min-height:0}.ln.on{background:var(--sel)}.ln mark{background:var(--trap);color:inherit;font-weight:700}
+summary{min-height:48px;padding:12px 0;font-weight:700;cursor:pointer}
+.score{font-size:52px;line-height:1;font-weight:700;margin:0 0 8px}
+input[type=text],input[type=password],textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:4px;width:100%;padding:11px 12px;margin:0 0 8px;display:block}textarea{resize:vertical;line-height:1.5}
+textarea:focus,input:focus{outline:2px solid var(--blue);outline-offset:-1px}
+label{display:block;font-weight:700;margin:0 0 6px}a{color:var(--blue)}
+.chk{display:flex;gap:12px;align-items:center;min-height:48px;font-weight:400}.chk input{width:22px;height:22px;flex:none;accent-color:var(--blue)}
+.pt{width:100%;border-collapse:collapse;margin:0 0 8px}.pt th{text-align:left;font-size:14px;color:var(--mut)}.pt td,.pt th{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}.pt td+td,.pt th+th{text-align:right;white-space:nowrap}
+.row{display:flex;gap:8px;margin-bottom:8px}.row button{flex:1;padding:0 8px}
+.stick{position:sticky;bottom:0;background:var(--bg);padding:10px 0;border-top:1px solid var(--line);margin:16px 0 0}
+.dif{font-size:20px;line-height:2;margin:0 0 10px}.dif span{padding:2px 5px;border-radius:3px;margin-right:3px;white-space:nowrap}
+.dif .o{padding:2px 1px}.dif .m{background:var(--trap);border-bottom:2px solid #c78a00}.dif .s{background:var(--nob)}.dif .s s{color:var(--no)}.dif .x{color:var(--mut);text-decoration:line-through}
+.wc{text-align:right;font-size:15px;margin:0 0 8px;color:var(--mut)}.wc.good{color:var(--ok);font-weight:700}.wc.bad{color:var(--no);font-weight:700}
+.inst{padding-left:22px;margin:0 0 12px}.inst li{margin-bottom:8px}
+#dlg{position:fixed;inset:0;background:#000a;display:grid;place-items:center;padding:20px;z-index:9}#dlg>div{background:var(--bg);padding:20px;border-radius:6px;width:100%;max-width:360px}
+@media(prefers-color-scheme:dark){:root{--top:#1c332e;--topink:#e8f3f0;--bg:#131e1b;--page:#0c1412;--ink:#e6efec;--mut:#a0b3ad;--line:#365049;--sel:#174438;--ok:#5fd6a6;--okb:#12382c;--no:#ff9b92;--nob:#46201e;--trap:#40350f;--blue:#1f7f6c}a{color:#7ad0bd}}
+</style></head><body><div id="app"></div>
+<script src="data.js"></script><script src="words.js"></script>
+<script>
+{
+const VER='1.0',APP=1,N=window.Native,app=document.getElementById('app'),au=new Audio(),KEY='pc1';
+const $=i=>document.getElementById(i),on=(sel,f)=>app.querySelectorAll(sel).forEach(b=>b.onclick=()=>f(b));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'),plural=(n,w)=>n+' '+w+(n==1?'':'s');
+
+/* content: the bundled tests, or newer ones once all their recordings are on the phone */
+let BOOK=BUNDLED,update=null,upMsg='';
+const inApk=new Set(BUNDLED.packs.map(p=>p.f)),got=()=>new Set(N?N.installed().split(','):[]);
+function load(){update=null;BOOK=BUNDLED;try{const d=N&&JSON.parse(N.data()||'null');if(d&&d.v>BUNDLED.v&&Array.isArray(d.sets)&&!(d.min>APP)){const h=got(),need=d.packs.filter(p=>!inApk.has(p.f)&&!h.has(p.f));if(need.length)update=need;else BOOK=d}}catch(e){}
+  SETS=BOOK.sets;byId={};SETS.forEach(s=>byId[s.id]=s)}
+let SETS,byId;load();
+const src=n=>{const p=BOOK.packs.find(p=>p.ids.includes(n.split('_')[0]));return(p&&!inApk.has(p.f)&&N?N.media():'a/')+n+'.mp3'};
+window.onNative=(job,state,val)=>{
+  if(job=='data'){if(state=='done'&&!run&&$('home')){load();home()}return}
+  if(state=='at'){if($('up'))$('up').textContent='Downloading, '+(val/1e6).toFixed(1)+' MB';return}
+  upMsg=state=='failed'?'The download did not finish. Try again on Wi-Fi.':'';if(!run&&$('home')){load();home()}};
+
+/* results. Items: s1, e1 and d1_0 (sentence 0 of set d1) */
+let db={hist:{},live:0};try{Object.assign(db,JSON.parse(localStorage[KEY]||'{}'))}catch(e){}
+const save=()=>{try{localStorage[KEY]=JSON.stringify(db)}catch(e){}},hist=id=>db.hist[id]||[],last=id=>hist(id)[hist(id).length-1];
+const add=(id,r)=>{(db.hist[id]=db.hist[id]||[]).push({t:Date.now(),...r});save()};
+const of=t=>SETS.filter(s=>s.type==t),sents=()=>of('d').flatMap(s=>s.lines.map((_,i)=>s.id+'_'+i)),line=id=>{const[a,b]=id.split('_');return byId[a].lines[b]};
+const NAME={s:'Summarize Spoken Text',e:'Select Missing Word',d:'Write from Dictation'};
+
+/* comparing a typed sentence with the recording */
+const ONES='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '),TENS='_ _ twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+const ORD='zeroth first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth'.split(' ');
+const num={},ord={};ONES.forEach((w,i)=>num[w]=i);TENS.forEach((w,i)=>{if(i>1){num[w]=i*10;ord[w.replace(/y$/,'ieth')]=i*10}});ORD.forEach((w,i)=>{if(i)ord[w]=i});
+const SAME={center:'centre',centers:'centres',neighbor:'neighbour',neighbors:'neighbours',neighborhood:'neighbourhood',harbor:'harbour',color:'colour',canceled:'cancelled',apologised:'apologized',program:'programme',recognise:'recognize',dr:'doctor',mister:'mr',cafe:'café'};
+function tokens(t){const raw=t.replace(/[’‘`]/g,"'").replace(/\$ ?(\d+)/g,'$1 dollars').replace(/%/g,' percent').replace(/\bcan not\b/gi,'cannot').replace(/\b([1-9])00\b/g,'$1 hundred').replace(/(\d)[:.](\d)/g,'$1 $2').replace(/[-–—\/]/g,' ').split(/\s+/),out=[];
+  for(const r of raw){const show=r.replace(/^[^\wÀ-ɏ]+|[^\wÀ-ɏ]+$/g,'');if(!show)continue;let k=show.toLowerCase();k=SAME[k]||k;let v=null;
+    if(k in num)v=[num[k],''];else if(k in ord)v=[ord[k],'th'];else{const m=/^(\d+)(st|nd|rd|th)?$/.exec(k);if(m)v=[+m[1],m[2]?'th':'']}
+    const p=out[out.length-1];if(v&&p&&p.ten&&v[0]>0&&v[0]<10){p.show+='-'+show;p.k='#'+(p.n+v[0])+v[1];p.ten=false;continue}
+    out.push(v?{show,k:'#'+v[0]+v[1],n:v[0],ten:!v[1]&&k in num&&v[0]>=20}:{show,k})}
+  return out}
+function dist(a,b){const d=[...Array(a.length+1)].map((_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]!=b[j-1]));if(i>1&&j>1&&a[i-1]==b[j-2]&&a[i-2]==b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[a.length][b.length]}
+const near=(a,b)=>a[0]!='#'&&b[0]!='#'&&dist(a,b)<=Math.max(1,Math.floor(Math.max(a.length,b.length)/3));
+const SMALL=new Set("a an the of to in on at by for from with and or but is are was were be been has have had it its this that these those there their our your her his you we they he she will would can must should not do does as if up out".split(' '));
+/** Every word of the sentence as ok, spell (typed almost right), wrong or miss, plus extra words. */
+function compare(want,typed){const A=tokens(want),B=tokens(typed),n=A.length,m=B.length,D=[...Array(n+1)].map(()=>Array(m+1).fill(0));
+  const c=(a,b)=>a.k==b.k?0:near(a.k,b.k)?1:1.9;
+  for(let i=n;i>=0;i--)for(let j=m;j>=0;j--){if(i==n&&j==m)continue;D[i][j]=Math.min(i<n?D[i+1][j]+1:1e9,j<m?D[i][j+1]+1:1e9,i<n&&j<m?D[i+1][j+1]+c(A[i],B[j]):1e9)}
+  const w=[];let i=0,j=0;while(i<n||j<m){if(i<n&&j<m&&D[i][j]==D[i+1][j+1]+c(A[i],B[j])){const k=c(A[i],B[j]);w.push({w:A[i].show,g:B[j].show,k:k==0?'ok':k==1?'spell':'wrong',t:A[i]});i++;j++}else if(i<n&&D[i][j]==D[i+1][j]+1){w.push({w:A[i].show,k:'miss',t:A[i]});i++}else{w.push({g:B[j].show,k:'extra'});j++}}
+  let first=true;w.forEach(x=>{if(!x.t)return;x.c=x.t.k[0]=='#'||/^(hundred|half|quarter|percent|o'clock)$/.test(x.t.k)?'Numbers':!first&&/^[A-Z]/.test(x.w)&&x.w!='I'?'Names and dates':SMALL.has(x.t.k)?'Small words':x.k=='spell'?'Spelling':'Words not heard';first=false});
+  return{w,s:w.filter(x=>x.k=='ok').length,m:n}}
+const diffHtml=r=>`<p class="dif">${r.w.map(x=>x.k=='ok'?`<span class="o">${esc(x.w)}</span>`:x.k=='miss'?`<span class="m">${esc(x.w)}</span>`:x.k=='extra'?`<span class="x">${esc(x.g)}</span>`:`<span class="s"><s>${esc(x.g)}</s> <b>${esc(x.w)}</b></span>`).join(' ')}</p>`;
+
+/* checking a summary */
+const DICT=new Set(),COMMON=[];WORDS.split('\n\n').forEach((part,i)=>part.split('\n').forEach(w=>{DICT.add(w);if(!i)COMMON.push(w)}));
+const words=t=>t.replace(/[’‘]/g,"'").match(/[A-Za-z0-9À-ɏ$][\wÀ-ɏ'-]*/g)||[];
+const covers=(text,keys)=>{const t=' '+text.toLowerCase().replace(/[^a-z0-9$']+/g,' ');return keys.some(k=>t.includes(' '+k.replace(/-/g,' ')))};
+function misspelt(text,s){const own=new Set(s.lines.join(' ').toLowerCase().match(/[a-z']+/g)),bad=new Map();
+  text.replace(/[’‘]/g,"'").split(/(?<=[.!?])\s+/).forEach(x=>(x.match(/[A-Za-z']+/g)||[]).forEach((w,i)=>{w=w.replace(/^'+|'+$/g,'');const l=w.toLowerCase();if(!l||i&&/^[A-Z]/.test(w)&&w!=w.toUpperCase()||DICT.has(l)||own.has(l)||DICT.has(l.replace(/'s$/,'')))return;
+    let best='',d0=3;for(const c of[...own,...COMMON]){if(Math.abs(c.length-l.length)>2||c.length<2)continue;const d=dist(l,c)+(c[0]!=l[0]?.5:0);if(d<d0){d0=d;best=c}}bad.set(w,best)}));return[...bad]}
+function judge(s,text){const n=words(text).length,bad=misspelt(text,s),pts=s.points.map(p=>({t:p.t,ok:covers(text,p.k)})),c=pts.filter(p=>p.ok).length,caps=n>0&&text==text.toUpperCase(),punct=/[.,;!?]/.test(text);
+  const form=n<5||n>40||caps||!punct?0:n>=20&&n<=30?2:1,content=c==pts.length?2:c?1:0,spell=bad.length<2?2:bad.length<4?1:0;
+  const tips=[];if(n&&!punct)tips.push('No punctuation. The exam gives 0 for the whole answer.');else if(n&&!/[.!?]\s*$/.test(text))tips.push('End with a full stop.');if(n&&!/^\s*["(]?[A-Z0-9$]/.test(text))tips.push('Start with a capital letter.');if(/(^|\s)i(\s|')/.test(text))tips.push('Write “I” as a capital.');const dbl=/\b(\w+)\s+\1\b/i.exec(text);if(dbl&&!/^(had|that)$/i.test(dbl[1]))tips.push(`“${dbl[1]}” is there twice.`);
+  return{n,bad,pts,form,content,spell,tips,s:form&&content?form+content+spell:0,m:6}}
+
+/* screens */
+let run=null,back=null,tick=null,speed=1,held=false;
+function quiet(){au.pause();au.onended=au.ontimeupdate=au.onerror=au.onloadedmetadata=null;au.playbackRate=1;clearInterval(tick);tick=null;held=false}
+function show(html,b){back=b||null;app.innerHTML=html;scrollTo(0,0)}
+const menuTop=(t,l='Menu')=>`<div class="top"><b>${esc(t)}</b><button id="hm">${l}</button></div>`;
+const today=()=>{const d=new Date().toDateString();return Object.keys(db.hist).filter(k=>k[0]=='d').reduce((a,k)=>a+hist(k).filter(x=>new Date(x.t).toDateString()==d).length,0)};
+const missed=()=>sents().filter(id=>last(id)&&last(id).s<last(id).m);
+function home(){quiet();run=null;const d=t=>of(t).filter(s=>last(s.id)).length,ds=sents(),dd=ds.filter(last).length,n=today(),w=missed().length;
+  show(`<main class="menu" id="home"><h1>Core Listening</h1><p class="mut" style="margin:0 0 18px">Version ${VER}${N?'. Works offline.':''}</p>
+  <button class="big next" id="daily">Daily dictation<small>20 sentences, about 15 minutes. Sentences you missed come first.${n?` ${n} done today.`:''}</small></button>
+  <button class="card" data-g="s"><span><b>Write a summary</b><small>60-second recordings, 20 to 30 words. ${d('s')} of ${of('s').length} done</small></span></button>
+  <button class="card" data-g="e"><span><b>Guess the ending</b><small>The last words are a beep. ${d('e')} of ${of('e').length} done</small></span></button>
+  <button class="card" data-g="d"><span><b>Dictation by topic</b><small>Names, numbers, spelling and more. ${dd} of ${ds.length} sentences done</small></span></button>
+  <button class="card" id="exam"><span><b>Mini exam</b><small>2 summaries, 2 endings, 4 dictations. No help until the end, 12 to 20 minutes</small></span></button>
+  <button class="card" id="miss"><span><b>My mistakes</b><small>${w?plural(w,'sentence')+' to fix':'Nothing here yet'}</small></span></button>
+  <button class="card" id="pg"><span><b>Progress</b><small id="ss">${syncText()}</small></span></button>
+  ${update?`<button class="card" id="get"><span><b>New tests are ready</b><small id="up">Tap to download ${(update.reduce((a,p)=>a+p.size,0)/1e6).toFixed(1)} MB</small></span></button>`:''}<p class="warn">${esc(upMsg)}</p></main>`);
+  $('daily').onclick=daily;$('exam').onclick=exam;$('miss').onclick=mistakes;$('pg').onclick=progress;on('[data-g]',b=>list(b.dataset.g));
+  if($('get'))$('get').onclick=()=>{const u=update;$('get').disabled=true;$('up').textContent='Downloading';u.forEach(p=>N.install(p.f,p.sha))}}
+const few=(ids,n)=>{const r=new Map(ids.map(x=>[x,Math.random()]));return[...ids].sort((a,b)=>hist(a).length-hist(b).length||r.get(a)-r.get(b)).slice(0,n)};
+function daily(){const m=missed().sort((a,b)=>last(a).t-last(b).t).slice(0,10);begin([...m,...few(sents().filter(x=>!m.includes(x)),20-m.length)],{back:home,label:'Daily dictation'})}
+function exam(){begin([...few(of('s').map(s=>s.id),2),...few(of('e').map(s=>s.id),2),...few(sents(),4)],{exam:true,back:home,label:'Mini exam'})}
+const HOW={s:'You hear the recording once. Note 4 or 5 keywords, then write 20 to 30 words in 8 minutes.',e:'You hear the recording once. The last word or words are replaced by a beep. Choose what the speaker says there.',d:'Each sentence plays once. Type every word. Each correctly spelled word is one point.'};
+function list(t){quiet();run=null;const bk=()=>list(t);
+  const rows=t=='d'?of('d').map((s,i)=>{const ids=s.lines.map((_,k)=>s.id+'_'+k),d=ids.filter(last),p=d.length?Math.round(100*d.reduce((a,x)=>a+last(x).s,0)/d.reduce((a,x)=>a+last(x).m,0)):0;return`<button class="card" data-i="${s.id}"><span><b>${i+1}. ${esc(s.title)}</b><small>${d.length?d.length+' of 10 sentences done':'10 sentences'}</small></span>${d.length?`<b class="sc">${p}%</b>`:''}</button>`})
+    :of(t).map((s,i)=>{const l=last(s.id);return`<button class="card" data-i="${s.id}"><span><b>${i+1}. ${esc(s.title)}</b><small>${esc(s.kind)}, ${t=='e'?Math.round(s.beep):Math.round(s.dur)} seconds${l?', tried '+plural(hist(s.id).length,'time'):''}</small></span>${l?`<b class="sc">${t=='s'?l.s+'/6':l.s?'Right':'Wrong'}</b>`:''}</button>`});
+  show(menuTop(NAME[t])+`<main class="menu"><p>${HOW[t]}</p>${t=='e'?`<label class="chk"><input type="checkbox" id="live" ${db.live?'checked':''}><span>Show the choices from the start, like the exam. Off: guess first, then see them.</span></label>`:''}${rows.join('')}</main>`,home);
+  $('hm').onclick=home;if($('live'))$('live').onchange=e=>{db.live=e.target.checked?1:0;save()};
+  on('[data-i]',b=>{const s=byId[b.dataset.i];begin(t=='d'?s.lines.map((_,k)=>s.id+'_'+k):[s.id],{back:bk,label:s.title})})}
+
+/* a session: one item after another */
+function begin(ids,o){run={ids,k:0,res:[],...o};item()}
+const cur=()=>run.ids[run.k];
+const top=(b)=>`<div class="top"><b>${run.exam||run.ids.length>1?`${run.k+1} of ${run.ids.length}. `:''}${NAME[cur()[0]]}</b>${b||''}<button id="quit">Exit</button></div>`;
+function item(){const t=cur()[0];(t=='s'?doSummary:t=='e'?doEnding:doDictation)()}
+function screen(h){show(h,leave);$('quit').onclick=leave}
+function advance(){if(run.k+1<run.ids.length){run.k++;item()}else finish()}
+/** Stores the answer, then shows the review (practice) or the next item (exam). */
+function answer(r){const id=cur();quiet();add(id,r);run.res.push({id,r:last(id)});if(run.exam)return advance();review(id,last(id),{next:advance,label:run.k+1<run.ids.length?'Next':run.ids.length>1?'Finish':'Done'})}
+function leave(){if($('dlg')){$('stay').click();return}const was=!au.paused&&!au.ended;if(was)au.pause();held=true;const d=document.createElement('div');d.id='dlg';
+  d.innerHTML=`<div><p>Leave now?${run.res.length&&!run.exam?' Finished items are saved.':''}</p><div class="row"><button id="stay">Keep going</button><button id="out">Leave</button></div></div>`;document.body.append(d);
+  $('stay').onclick=()=>{d.remove();held=false;if(was)au.play().catch(()=>{})};$('out').onclick=()=>{d.remove();const b=run.back;if(run.res.length)sync();run=null;b()}}
+/** Countdown, then the recording once. */
+function once(name,wait,end){let n=wait;const b=$('pb');const go=()=>{b.innerHTML='<b id="pl">Playing</b><div class="track"><i id="bar"></i></div><span id="tm" class="mut"></span>';
+    au.src=src(name);au.playbackRate=1;au.onerror=()=>{b.innerHTML='<b>This recording could not be played.</b>'};
+    au.ontimeupdate=()=>{const d=au.duration||1;if($('bar')){$('bar').style.width=100*au.currentTime/d+'%';$('tm').textContent=mmss(au.currentTime)+' / '+mmss(d)}};
+    au.onended=()=>{b.innerHTML='<b>Finished</b>';end()};au.play().catch(()=>{if($('cont'))return;stopped()})};
+  b.innerHTML=`<b>Starts in <span id="cd">${n}</span></b>`;tick=setInterval(()=>{if(held)return;n--;if(n<=0){clearInterval(tick);tick=null;go()}else $('cd').textContent=n},1000)}
+function stopped(){const p=$('pl');if(!p||$('cont'))return;p.innerHTML='<button class="next" id="cont">Continue the recording</button>';$('cont').onclick=()=>{p.textContent='Playing';au.play()}}
+const box='<div class="play" id="pb" aria-live="polite"></div>',PLAIN='spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"';
+
+function doSummary(){quiet();const s=byId[cur()];let left=480;
+  screen(top()+`<div class="time" id="tb" hidden><span>Time to write</span><strong id="tl">8:00</strong></div><main>${box}<label for="no">Notes</label><textarea id="no" rows="3" placeholder="4 or 5 keywords" ${PLAIN}></textarea><div id="wr" hidden><label for="su">Summary, 20 to 30 words</label><textarea id="su" rows="5" ${PLAIN}></textarea><p class="wc" id="wc">0 words</p><button class="next" id="ck" style="width:100%">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></div></main>`);
+  let asked=false;const send=()=>{const x=$('su').value.trim(),j=judge(s,x);answer({s:j.s,m:6,x:x.slice(0,600)})};
+  once(s.id+'_0',3,()=>{$('wr').hidden=$('tb').hidden=false;$('su').focus();tick=setInterval(()=>{if(held)return;left--;$('tl').textContent=mmss(left);if(left<=60)$('tl').className='low';if(left<=0)send()},1000)});
+  $('su').oninput=()=>{const n=words($('su').value).length;$('wc').textContent=plural(n,'word');$('wc').className='wc '+(n>=20&&n<=30?'good':n>30?'bad':'')};
+  $('ck').onclick=()=>{const n=words($('su').value).length;if((n<20||n>30)&&!asked){asked=true;$('er').textContent=`${plural(n,'word')}. Aim for 20 to 30, or tap again to go on.`;return}send()}}
+function doEnding(){quiet();const s=byId[cur()],live=run.exam||db.live;let pick=null,asked=false;
+  screen(top()+`<main>${box}<div id="gu" hidden><label for="gs">How does it end?</label><input type="text" id="gs" placeholder="Your guess" ${PLAIN}><button class="next" id="sh" style="width:100%">Show the choices</button></div><div id="op" ${live?'':'hidden'}><p>Choose the ending that fits.</p>${s.o.map((o,i)=>`<button class="opt" data-o="${i}">${esc(o)}</button>`).join('')}<button class="next" id="ck" style="width:100%;margin-top:8px">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></div></main>`);
+  once(s.id+'_0',live?7:3,()=>{if(!live){$('gu').hidden=false;$('gs').focus()}});
+  $('sh').onclick=()=>{$('op').hidden=false;$('sh').hidden=true;$('gs').readOnly=true;$('gs').blur()};$('gs').onkeydown=e=>{if(e.key=='Enter'&&!$('sh').hidden)$('sh').click()};
+  on('.opt',b=>{pick=+b.dataset.o;$('er').textContent='';app.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x==b))});
+  $('ck').onclick=()=>{if(pick==null&&!asked){asked=true;$('er').textContent='Choose one. A wrong answer costs nothing.';return}answer({s:pick===s.a?1:0,m:1,a:pick,x:$('gs').value.trim().slice(0,100)})}}
+function doDictation(){quiet();const id=cur();let asked=false;
+  screen(top()+`<main>${box}<label for="dt">Type the sentence</label><textarea id="dt" rows="3" ${PLAIN}></textarea><button class="next" id="ck" style="width:100%">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></main>`);
+  $('dt').focus();let done=false;once(id,2,()=>{done=true;$('er').textContent=''});
+  const go=()=>{const x=$('dt').value.trim();if(!done&&!au.error){$('er').textContent='Wait for the end of the sentence.';return}if(!x&&!asked){asked=true;$('er').textContent='Type what you heard, even one word. Tap again to skip.';return}const r=compare(line(id),x);answer({s:r.s,m:r.m,x:x.slice(0,300)})};
+  $('ck').onclick=go;$('dt').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();go()}}}
+
+/* reviews */
+function from(name,a,b,rate=speed){quiet();au.src=src(name);const st=()=>{au.currentTime=a||0;au.playbackRate=rate;au.play().catch(()=>{})};au.onloadedmetadata=()=>{au.onloadedmetadata=null;st()};au.load();
+  au.ontimeupdate=()=>{if(b&&au.currentTime>=b){au.pause();return}const t=au.currentTime;app.querySelectorAll('.ln').forEach(e=>e.classList.toggle('on',t>=+e.dataset.a-.1&&t<+e.dataset.b))}}
+const text=(s,n)=>`<h2>Text</h2><p class="mut">Tap a sentence to hear it again from there.</p>${s.lines.map((l,i)=>{let h=esc(l);if(s.end&&i==s.lines.length-1){const k=h.lastIndexOf(esc(s.end));h=h.slice(0,k)+'<mark>'+esc(s.end)+'</mark>'+h.slice(k+esc(s.end).length)}return`<button class="ln" data-a="${s.t[i][0]}" data-b="${s.t[i][1]+.25}">${h}</button>`}).join('')}`;
+const bar=(o,n)=>`<div class="stick row"><button id="sp">Speed ${speed}×</button><button id="st">Stop</button><button class="next" id="nx">${o.label}</button></div>`;
+function wire(o,name){$('nx').onclick=o.next;$('st').onclick=()=>au.pause();$('sp').onclick=()=>{speed=speed==1?.8:speed==.8?1.2:1;au.playbackRate=speed;$('sp').textContent='Speed '+speed+'×'};on('.ln',b=>from(name,Math.max(0,+b.dataset.a-.05)))}
+function review(id,r,o){quiet();const t=id[0];(t=='s'?revSummary:t=='e'?revEnding:revDictation)(id,r,o)}
+function revSummary(id,r,o){const s=byId[id],x=r.x||'',j=judge(s,x),row=(n,p,d)=>`<tr><td><b>${n}</b><br><span class="mut">${d}</span></td><td><b>${p}/2</b></td></tr>`;
+  show(menuTop(s.title,o.label)+`<main><p class="score">${j.s}/6</p><p class="mut">An estimate of three of the five exam scores. Grammar and vocabulary are not checked here.</p>
+  <table class="pt">${row('Content',j.content,`${j.pts.filter(p=>p.ok).length} of ${j.pts.length} main points found`)}${row('Length',j.form,plural(j.n,'word')+(j.form==2?', good':j.form?'. 20 to 30 is best':'. This gives 0 for the whole answer'))}${row('Spelling',j.spell,j.bad.length?plural(j.bad.length,'word')+' to check':'No mistakes found')}</table>
+  <h2>Your summary</h2><div class="a">${esc(x)||'<span class="mut">Nothing written</span>'}</div>${j.bad.map(([w,b])=>`<div class="fa trap"><b>${esc(w)}</b>${b?` → <b>${esc(b)}</b>?`:' is not in the dictionary.'}</div>`).join('')}${j.tips.map(p=>`<div class="fa trap">${esc(p)}</div>`).join('')}
+  <h2>Main points</h2>${j.pts.map(p=>`<div class="a ${p.ok?'r':'w'}"><em>${p.ok?'Found':'Not found'}</em>${esc(p.t)}</div>`).join('')}<p class="mut">Found by keywords. If you said it in other words, count it yourself.</p>
+  <h2>Sample notes</h2><div class="fa">${s.keys.map(esc).join('<br>')}</div><h2>Sample summary</h2><div class="a r">${esc(s.model)}<br><span class="mut">${words(s.model).length} words</span></div>
+  <button id="ai" style="width:100%;margin-top:8px">Copy for grammar feedback from an AI</button><p class="mut" id="am"></p>${text(s)}${bar(o)}</main>`,o.back||o.next);
+  $('hm').onclick=o.next;wire(o,id+'_0');
+  $('ai').onclick=()=>{const e=document.createElement('textarea');e.value=`I am practising PTE Core "Summarize Spoken Text" (20 to 30 words). Score my summary for grammar and vocabulary (0 to 2 each), explain each mistake in one line, and give a corrected version that stays close to mine.\n\nRecording:\n${s.lines.join(' ')}\n\nMy summary:\n${x}`;document.body.append(e);e.select();document.execCommand('copy');e.remove();$('am').textContent='Copied. Paste it into Claude or ChatGPT.'}}
+function revEnding(id,r,o){const s=byId[id],ok=r.a===s.a;
+  show(menuTop(s.title,o.label)+`<main><p class="score" style="font-size:36px">${ok?'Correct':r.a==null?'No answer':'Not this time'}</p>${r.x?`<p>Your guess before the choices: <b>${esc(r.x)}</b></p>`:''}
+  ${s.o.map((x,i)=>`<div class="a ${i==s.a?'r':i===r.a?'w':''}">${i==s.a?`<em>${ok?'Your answer':'Correct'}</em>`:i===r.a?'<em>Your answer</em>':''}${esc(x)}${s.w[i]?`<div class="fa trap">${esc(s.w[i])}</div>`:''}</div>`).join('')}
+  <h2>How to predict it</h2><div class="fa">${esc(s.why)}</div>${text(s)}${bar(o)}</main>`,o.back||o.next);$('hm').onclick=o.next;wire(o,id+'_1')}
+function revDictation(id,r,o){const c=compare(line(id),r.x||''),bad=c.w.filter(x=>x.k!='ok');
+  show((run?top():menuTop(byId[id.split('_')[0]].title,o.label))+`<main><p class="score">${c.s}/${c.m}</p>${diffHtml(c)}${bad.length?`<p class="mut">Yellow: missed. Red: typed differently. Crossed out in grey: not in the sentence.</p>`:'<p>Every word is right.</p>'}
+  <div class="row"><button id="ha">Hear it again</button><button id="hs">Slowly</button></div>
+  ${bad.length?`<label for="re" style="margin-top:14px">Now type it correctly</label><textarea id="re" rows="2" ${PLAIN}></textarea><p id="rr" class="mut">Practice only. It does not change the score.</p>`:''}
+  <div class="stick"><button class="next" id="nx" style="width:100%">${o.label}</button></div></main>`,run?leave:o.next);
+  if(run)$('quit').onclick=leave;else $('hm').onclick=o.next;$('nx').onclick=o.next;$('ha').onclick=()=>from(id,0,0,1);$('hs').onclick=()=>from(id,0,0,.75);
+  if($('re'))$('re').oninput=()=>{const q=compare(line(id),$('re').value);$('rr').textContent=q.s==q.m&&!q.w.some(x=>x.k=='extra')?'Correct.':`${q.s} of ${q.m} words`};
+  if(!bad.length)$('nx').focus()}
+const nameOf=id=>id[0]=='d'?line(id):byId[id].title;
+function finish(){quiet();const r=run;run=null;sync();if(r.ids.length==1)return r.back();results(r)}
+function results(r){quiet();const g=t=>r.res.filter(x=>x.id[0]==t),pc=t=>{const a=g(t);return Math.round(100*a.reduce((n,x)=>n+x.r.s,0)/a.reduce((n,x)=>n+x.r.m,0))+'%'},ts=['s','e','d'].filter(t=>g(t).length);
+  show(menuTop(r.label)+`<main>${ts.length==1?`<p class="score">${pc(ts[0])}</p><p>${g('d').filter(x=>x.r.s==x.r.m).length} of ${plural(g('d').length,'sentence')} without a mistake.</p>`:`<table class="pt">${ts.map(t=>`<tr><td>${NAME[t]}</td><td><b>${pc(t)}</b></td></tr>`).join('')}</table><p class="mut">These are practice percentages, not exam scores.</p>`}
+  ${g('d').length?kinds(g('d').map(x=>x.id)):''}<h2>Your answers</h2>${r.res.map((x,i)=>`<button class="card" data-r="${i}"><span>${esc(nameOf(x.id))}<small>${NAME[x.id[0]]}</small></span><b class="sc">${x.id[0]=='e'?(x.r.s?'Right':'Wrong'):x.r.s+'/'+x.r.m}</b></button>`).join('')}</main>`,r.back);
+  $('hm').onclick=home;on('[data-r]',b=>{const x=r.res[+b.dataset.r];review(x.id,x.r,{next:()=>results(r),label:'Back'})})}
+/** What the mistakes in these sentences are about. */
+function kinds(ids){const n={};ids.forEach(id=>{const l=last(id);if(l)compare(line(id),l.x||'').w.forEach(x=>{if(x.c&&x.k!='ok')n[x.c]=(n[x.c]||0)+1})});const e=Object.entries(n).sort((a,b)=>b[1]-a[1]);return e.length?`<h2>What you missed</h2><table class="pt">${e.map(([k,v])=>`<tr><td>${k}</td><td>${plural(v,'word')}</td></tr>`).join('')}</table>`:''}
+function mistakes(){quiet();run=null;const ids=missed().sort((a,b)=>last(b).t-last(a).t);
+  show(menuTop('My mistakes')+`<main>${ids.length?`<p>From your last try of each sentence. A sentence leaves this list when you type it perfectly.</p><button class="next" id="go" style="width:100%">Practise ${ids.length>20?'20 of '+ids.length+' sentences':plural(ids.length,'sentence')}</button>${kinds(ids)}<h2>Sentences</h2>${ids.map(id=>`<div style="border-top:1px solid var(--line);padding:8px 0">${diffHtml(compare(line(id),last(id).x||''))}<button data-h="${id}">Hear it</button></div>`).join('')}`:'<p>When you miss a word in a dictation, the sentence comes here.</p>'}</main>`,home);
+  $('hm').onclick=home;if($('go'))$('go').onclick=()=>begin(ids.slice(-20).reverse(),{back:mistakes,label:'My mistakes'});on('[data-h]',b=>from(b.dataset.h,0,0,1))}
+
+/* progress, shared between devices through a secret gist of the user */
+const FILE='pte-core-progress.json',GH='https://api.github.com/gists',tok=()=>localStorage.pc1tok||'';let syncing=null,sErr='';
+const count=h=>Object.values(h).reduce((a,x)=>a+x.length,0);
+function syncText(){const n=count(db.hist);return!tok()?`${plural(n,'answer')} on this device. Not shared yet.`:syncing?'Syncing…':sErr||(localStorage.pc1at?'Synced '+new Date(+localStorage.pc1at).toLocaleString('en-CA',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'Not synced yet')}
+function merge(o){let n=0;if(!o||typeof o.hist!='object'||!o.hist)return 0;for(const id in o.hist){if(!/^([se]\d{1,3}|d\d{1,3}_\d)$/.test(id)||!Array.isArray(o.hist[id]))continue;const h=db.hist[id]=db.hist[id]||[];
+  for(const x of o.hist[id]){if(!x||!Number.isFinite(x.t)||!Number.isFinite(x.s)||!Number.isFinite(x.m)||h.some(y=>y.t==x.t))continue;const y={t:x.t,s:x.s,m:x.m};if(typeof x.x=='string')y.x=x.x.slice(0,600);if(id[0]=='e')y.a=Number.isInteger(x.a)?x.a:null;h.push(y);n++}
+  h.sort((a,b)=>a.t-b.t);if(!h.length)delete db.hist[id]}if(n)save();return n}
+async function api(path,o={}){const r=await fetch(GH+path,{...o,cache:'no-store',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+tok()}});if(!r.ok)throw Error(r.status==401?'GitHub did not accept the token. Make a new one.':r.status==403||r.status==404?'The token needs the gist permission.':'GitHub answered '+r.status+'.');return r.json()}
+const body=()=>({files:{[FILE]:{content:JSON.stringify({hist:db.hist})}}});
+function sync(){if(!tok())return Promise.resolve(0);if(syncing)return syncing.then(sync);sErr='';syncing=(async()=>{let n=0;try{
+    let id=localStorage.pc1gist;if(!id){const a=(await api('?per_page=100')).filter(g=>g.files[FILE]).sort((x,y)=>x.created_at<y.created_at?-1:1);id=a.length?a[0].id:(await api('',{method:'POST',body:JSON.stringify({description:'Core practice progress',public:false,...body()})})).id;localStorage.pc1gist=id}
+    const f=(await api('/'+id)).files[FILE];let o=null;if(f){const c=f.truncated?await(await fetch(f.raw_url,{cache:'no-store'})).text():f.content;try{o=JSON.parse(c)}catch(e){}}
+    const had=o&&o.hist?count(o.hist):-1;n=merge(o);if(count(db.hist)!=had)await api('/'+id,{method:'PATCH',body:JSON.stringify(body())});localStorage.pc1at=Date.now()
+  }catch(e){sErr=e instanceof TypeError?'Offline. It will sync next time.':e.message;if(/permission/.test(sErr))delete localStorage.pc1gist}syncing=null;if($('ss')){if(n&&$('home')&&!run)home();else if(n&&$('st0'))progress();else $('ss').textContent=syncText()}return n})();if($('ss'))$('ss').textContent=syncText();return syncing}
+function progress(){quiet();run=null;const url='https://github.com/settings/tokens/new?scopes=gist&description=Core%20practice%20progress';
+  const pc=(ids,f)=>{const d=ids.filter(last);return d.length?Math.round(100*d.reduce((a,x)=>a+f(x).s,0)/d.reduce((a,x)=>a+f(x).m,0))+'%':'–'};
+  const rows=[['s',of('s').map(s=>s.id)],['e',of('e').map(s=>s.id)],['d',sents()]].map(([t,ids])=>`<tr><td>${NAME[t]}</td><td>${ids.filter(last).length} of ${ids.length}</td><td>${pc(ids,x=>hist(x)[0])}</td><td>${pc(ids,last)}</td></tr>`).join('');
+  show(menuTop('Progress')+`<main><table class="pt" id="st0"><tr><th>Task</th><th>Done</th><th>First</th><th>Last</th></tr>${rows}</table>${kinds(sents())}
+  <h2>Same progress on phone and computer</h2><p id="ss" style="font-weight:700">${syncText()}</p>
+  ${tok()?'<div class="row"><button class="next" id="sn">Sync now</button><button id="un">Disconnect</button></div><p class="mut">It syncs by itself when you open the app and after each session.</p>':`<p>Your answers are kept in a secret gist in your own GitHub account. It is not listed publicly, but anyone who has its link can open it. The token from the CELPIP app works here too. Do this once on each device:</p><ol class="inst"><li>${N?'<button id="gt">Open GitHub to make a token</button>':`<a href="${url}" target="_blank" rel="noopener">Open GitHub to make a token</a>`}. Only “gist” is ticked. Choose an expiry date and tap Generate token.</li><li>Copy the token and paste it here. It stays on this device.</li></ol><label for="tk">Token</label><input id="tk" type="password" autocomplete="off"><button class="next" id="cn" style="width:100%">Connect</button>`}
+  <details style="margin-top:20px"><summary>Without GitHub: copy it by hand</summary><p>Copy this text, send it to your other device, paste it there and tap Add.</p><label for="cp">Progress text</label><textarea id="cp" rows="4" ${PLAIN}></textarea><div class="row"><button id="cy">Copy mine</button><button id="ad">Add</button></div></details><p class="warn" id="pm"></p></main>`,home);
+  $('hm').onclick=home;if($('gt'))$('gt').onclick=()=>N.open(url);if($('sn'))$('sn').onclick=()=>sync();if($('un'))$('un').onclick=()=>{['pc1tok','pc1gist','pc1at'].forEach(k=>delete localStorage[k]);sErr='';progress()};
+  if($('cn'))$('cn').onclick=async()=>{const v=$('tk').value.trim();if(!v){$('pm').textContent='Paste the token first.';return}localStorage.pc1tok=v;$('cn').disabled=true;await sync();if(!$('cn'))return;if(sErr&&!/Offline/.test(sErr)){const m=sErr;delete localStorage.pc1tok;sErr='';progress();$('pm').textContent=m}else progress()};
+  $('cy').onclick=()=>{const e=$('cp');e.value=JSON.stringify({hist:db.hist});e.select();document.execCommand('copy');$('pm').textContent='Copied.'};
+  $('ad').onclick=()=>{let o;try{o=JSON.parse($('cp').value)}catch(e){}if(!o||!o.hist){$('pm').textContent='This is not progress text.';return}const n=merge(o);sync();progress();$('pm').textContent=n?plural(n,'answer')+' added.':'Nothing new in it.'}}
+
+window.appBack=()=>{if(back){back();return true}return false};
+window.appPause=()=>{if(!au.paused&&!au.ended){au.pause();if(run)stopped()}};
+window.T={tokens,compare,judge};
+home();sync();if(N)N.refresh();
+}
+</script></body></html>

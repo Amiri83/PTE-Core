@@ -1,0 +1,65 @@
+{
+ "id": "e10",
+ "type": "e",
+ "title": "Lost luggage",
+ "kind": "Airport information",
+ "lines": [
+  "If your bag doesn't appear on the belt, please don't leave the airport.",
+  "I know you're tired, and you'd like to deal with it tomorrow from your hotel.",
+  "But the airline needs a report before you go through those doors, and without one, it's much harder to get any money back.",
+  "The desk is beside belt number six.",
+  "Bring your boarding pass, because the little sticker on the back of it has the number of your bag.",
+  "Most bags arrive on the next flight, and they'll be delivered to your address for free.",
+  "So in nine cases out of ten, you'll have your things by the next day."
+ ],
+ "end": "by the next day",
+ "o": [
+  "in another airport",
+  "before your flight",
+  "without any money",
+  "by the next day",
+  "at belt number six"
+ ],
+ "w": [
+  "The bag is delivered to your address.",
+  "The flight is already over.",
+  "Money back is for bags that are lost.",
+  "",
+  "That is where the desk is, not the bag."
+ ],
+ "a": 3,
+ "why": "\"Most bags arrive on the next flight\" tells you it will be soon, and \"you'll have your things\" needs a time.",
+ "cut": 30.46,
+ "beep": 31.2,
+ "t": [
+  [
+   0.4,
+   3.94
+  ],
+  [
+   4.2,
+   8.02
+  ],
+  [
+   8.35,
+   14.98
+  ],
+  [
+   15.4,
+   17.41
+  ],
+  [
+   17.67,
+   22.28
+  ],
+  [
+   22.64,
+   27.16
+  ],
+  [
+   27.61,
+   31.39
+  ]
+ ],
+ "dur": 31.8
+}

@@ -1,0 +1,102 @@
+{
+ "id": "s1",
+ "type": "s",
+ "title": "Changes to garbage pickup",
+ "kind": "City announcement",
+ "lines": [
+  "Hello, this is a message from the city about changes to your garbage collection.",
+  "Starting on Monday, March third, regular garbage will be picked up every two weeks instead of every week.",
+  "Food scraps and recycling will still be collected weekly, so please don't change what you do with those.",
+  "Now, I know some of you are worried about the smell, especially in summer.",
+  "The best thing you can do is put all your food waste, including meat and bones, in the green bin.",
+  "That's really the reason for this change.",
+  "When we looked inside people's garbage last year, almost half of it was food that could have been turned into compost.",
+  "In cities that have already made this switch, the amount of garbage going to the landfill dropped by about a third.",
+  "Families with young children, or with medical needs, can ask for a larger garbage bin at no charge.",
+  "You can do that on our website, or by calling city hall before the end of February."
+ ],
+ "points": [
+  {
+   "t": "Garbage pickup moves to every two weeks",
+   "k": [
+    "two week",
+    "every two",
+    "every second",
+    "biweekly",
+    "bi-weekly",
+    "less often",
+    "less frequent"
+   ]
+  },
+  {
+   "t": "Food waste goes in the green bin or compost",
+   "k": [
+    "food",
+    "compost",
+    "green bin",
+    "organic"
+   ]
+  },
+  {
+   "t": "The aim is to cut landfill waste",
+   "k": [
+    "landfill",
+    "reduc",
+    "cut",
+    "less waste",
+    "less garbage"
+   ]
+  }
+ ],
+ "keys": [
+  "garbage: every 2 wks, Mar 3",
+  "food + recycling: still weekly",
+  "half = food → compost",
+  "landfill ↓ 1/3",
+  "big bin free: kids, medical"
+ ],
+ "model": "Garbage will be collected every two weeks because the city wants residents to put food waste in the green bin and reduce the amount going to landfill.",
+ "t": [
+  [
+   0.4,
+   4.79
+  ],
+  [
+   5.19,
+   10.97
+  ],
+  [
+   11.36,
+   16.97
+  ],
+  [
+   17.29,
+   21.0
+  ],
+  [
+   21.42,
+   26.77
+  ],
+  [
+   27.18,
+   29.1
+  ],
+  [
+   29.39,
+   35.53
+  ],
+  [
+   36.0,
+   42.25
+  ],
+  [
+   42.55,
+   48.52
+  ],
+  [
+   48.87,
+   53.27
+  ]
+ ],
+ "dur": 53.6
+}

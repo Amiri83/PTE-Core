@@ -1,0 +1,70 @@
+{
+ "id": "e4",
+ "type": "e",
+ "title": "Your first performance review",
+ "kind": "Workplace advice",
+ "lines": [
+  "Most people walk into their yearly review with nothing in their hands, and then they wonder why it didn't go well.",
+  "Your manager might look after fifteen people.",
+  "She remembers what you did last month, but I promise you, she's forgotten what you did in February.",
+  "So start a simple list, today.",
+  "Each time you finish a project, or a customer thanks you, write one line with the date.",
+  "It takes thirty seconds.",
+  "Then, when the review comes, you're not trying to remember a whole year, and you're not just saying that you worked hard.",
+  "You can actually prove it."
+ ],
+ "end": "prove it",
+ "o": [
+  "thank her",
+  "ask for less",
+  "forget it",
+  "finish it",
+  "prove it"
+ ],
+ "w": [
+  "Customers thank you. That is a different detail.",
+  "Nothing suggests asking for less work or money.",
+  "The list is there so that nothing is forgotten.",
+  "The projects are already finished.",
+  ""
+ ],
+ "a": 4,
+ "why": "\"Not just saying\" is a contrast. The opposite of only saying something is showing evidence.",
+ "cut": 32.32,
+ "beep": 33.1,
+ "t": [
+  [
+   0.4,
+   6.27
+  ],
+  [
+   6.76,
+   9.32
+  ],
+  [
+   9.77,
+   15.47
+  ],
+  [
+   15.87,
+   17.72
+  ],
+  [
+   17.98,
+   23.04
+  ],
+  [
+   23.4,
+   24.79
+  ],
+  [
+   25.22,
+   31.25
+  ],
+  [
+   31.59,
+   32.83
+  ]
+ ],
+ "dur": 33.2
+}

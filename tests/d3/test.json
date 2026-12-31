@@ -1,0 +1,29 @@
+{
+ "id": "d3",
+ "type": "d",
+ "title": "Names and places",
+ "lines": [
+  "Doctor Wilson will see you on the third floor.",
+  "The bus to Kingston leaves every hour from platform four.",
+  "Angela Murray has worked at the museum since April.",
+  "You should turn left on Cedar Street after the bridge.",
+  "Mr. Henderson lives near the train station in Hamilton.",
+  "The conference will be held in Calgary next February.",
+  "Please leave the package with Michelle at the front desk.",
+  "Our new teacher, Mrs. Campbell, comes from Scotland.",
+  "The Rosewood Hotel is a short walk from the harbour.",
+  "Daniel and Sophie are moving to Victoria in October."
+ ],
+ "dur": [
+  2.7,
+  3.1,
+  3.5,
+  3.0,
+  3.9,
+  3.0,
+  3.1,
+  3.0,
+  3.3,
+  3.3
+ ]
+}

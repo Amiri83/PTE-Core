@@ -1,0 +1,118 @@
+{
+ "id": "s11",
+ "type": "s",
+ "title": "A better way to run meetings",
+ "kind": "Workplace training",
+ "lines": [
+  "Let me ask you something.",
+  "How many hours did you spend in meetings last week, and how many of those hours were useful?",
+  "When we asked our staff that question, they said less than half.",
+  "So we made three small rules, and I'd like you to try them.",
+  "Rule number one, no agenda, no meeting.",
+  "If the person inviting you can't write down what needs to be decided, then an email is probably enough.",
+  "Rule number two, invite fewer people.",
+  "Once there are more than eight of you in a room, two or three will do all the talking, and everyone else will be checking their phones.",
+  "And rule number three, stop five minutes early, and use that time to say who's going to do what, and by when.",
+  "That last one made the biggest difference for us.",
+  "We now have a third fewer meetings than we did in January, and nobody has asked to bring the old ones back."
+ ],
+ "points": [
+  {
+   "t": "Many meetings waste time",
+   "k": [
+    "waste",
+    "useful",
+    "useless",
+    "time",
+    "effective",
+    "efficient",
+    "better",
+    "productive"
+   ]
+  },
+  {
+   "t": "Have an agenda",
+   "k": [
+    "agenda",
+    "purpose",
+    "decid"
+   ]
+  },
+  {
+   "t": "Invite fewer people",
+   "k": [
+    "fewer",
+    "small",
+    "less people",
+    "eight"
+   ]
+  },
+  {
+   "t": "End by agreeing who does what",
+   "k": [
+    "who",
+    "task",
+    "action",
+    "end",
+    "finish",
+    "assign",
+    "responsib"
+   ]
+  }
+ ],
+ "keys": [
+  "mtgs: < ½ useful",
+  "1 no agenda → email",
+  "2 max 8 people",
+  "3 end 5 min early: who, what, when ★",
+  "mtgs ↓ 1/3"
+ ],
+ "model": "Meetings become more useful when they have a clear agenda, include fewer people, and end early so everyone knows who will do each task.",
+ "t": [
+  [
+   0.4,
+   1.7
+  ],
+  [
+   2.05,
+   7.04
+  ],
+  [
+   7.32,
+   10.59
+  ],
+  [
+   11.08,
+   14.32
+  ],
+  [
+   14.76,
+   17.1
+  ],
+  [
+   17.38,
+   23.24
+  ],
+  [
+   23.67,
+   25.95
+  ],
+  [
+   26.27,
+   32.82
+  ],
+  [
+   33.24,
+   39.42
+  ],
+  [
+   39.82,
+   42.21
+  ],
+  [
+   42.5,
+   48.34
+  ]
+ ],
+ "dur": 48.7
+}

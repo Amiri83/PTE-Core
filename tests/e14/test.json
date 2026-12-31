@@ -1,0 +1,65 @@
+{
+ "id": "e14",
+ "type": "e",
+ "title": "Old jeans, new walls",
+ "kind": "Technology news",
+ "lines": [
+  "What happens to your old jeans when you throw them away?",
+  "In most cases, they end up in the ground, where they'll sit for years.",
+  "But a small company in Ontario has found another use for them.",
+  "They tear the cotton into tiny pieces, treat it so that it won't burn, and press it into thick blue sheets.",
+  "Builders put these sheets inside the walls of new houses, where they keep the heat in and the noise out.",
+  "It takes about five hundred pairs of jeans to do one home.",
+  "The sheets cost a little more than the usual material, but workers like them, because they don't need gloves or a mask to handle them."
+ ],
+ "end": "handle them",
+ "o": [
+  "wear them",
+  "sell them",
+  "handle them",
+  "burn them",
+  "wash them"
+ ],
+ "w": [
+  "These are no longer jeans. They are sheets for walls.",
+  "Selling does not require gloves or a mask.",
+  "",
+  "They are treated so that they will not burn.",
+  "Nobody washes building material here."
+ ],
+ "a": 2,
+ "why": "Gloves and a mask are for touching a material safely, so the missing verb means to work with it by hand.",
+ "cut": 37.95,
+ "beep": 38.7,
+ "t": [
+  [
+   0.4,
+   3.69
+  ],
+  [
+   4.08,
+   8.07
+  ],
+  [
+   8.55,
+   12.37
+  ],
+  [
+   12.72,
+   19.35
+  ],
+  [
+   19.8,
+   26.12
+  ],
+  [
+   26.47,
+   30.24
+  ],
+  [
+   30.69,
+   38.75
+  ]
+ ],
+ "dur": 39.1
+}

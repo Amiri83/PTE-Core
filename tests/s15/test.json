@@ -1,0 +1,106 @@
+{
+ "id": "s15",
+ "type": "s",
+ "title": "Buying a used car",
+ "kind": "Consumer advice",
+ "lines": [
+  "Buying a used car makes a lot of sense, because a new one loses about a fifth of its value in the first year.",
+  "But you've got to do a little homework.",
+  "Before you even go to see the car, pay for a history report.",
+  "It costs around fifty dollars, and it'll tell you whether the car has been in an accident, or if the owner still owes money on it.",
+  "That last one catches a lot of people.",
+  "If there's a loan on the car, the bank can come and take it from you, even though you've paid the seller.",
+  "Next, have your own mechanic look at it.",
+  "If the seller says there's no time for that, or that another buyer is coming in an hour, just walk away.",
+  "There'll always be another car.",
+  "And see it in daylight, when it's dry, since rain can hide scratches and bad paint."
+ ],
+ "points": [
+  {
+   "t": "Used cars are good value",
+   "k": [
+    "used",
+    "value",
+    "cheap",
+    "second-hand"
+   ]
+  },
+  {
+   "t": "Get a history report",
+   "k": [
+    "report",
+    "history",
+    "accident",
+    "loan"
+   ]
+  },
+  {
+   "t": "Have your own mechanic check it",
+   "k": [
+    "mechanic",
+    "inspect",
+    "check"
+   ]
+  },
+  {
+   "t": "Do not be rushed",
+   "k": [
+    "rush",
+    "pressur",
+    "walk away",
+    "hurry"
+   ]
+  }
+ ],
+ "keys": [
+  "used car ✓ new −20% yr 1",
+  "history report $50: accident? loan? → bank takes it",
+  "own mechanic",
+  "'no time' → walk away",
+  "see dry, daylight"
+ ],
+ "model": "Before buying a used car, get a history report to check for accidents and loans, have your own mechanic inspect it, and never let sellers rush you.",
+ "t": [
+  [
+   0.4,
+   6.99
+  ],
+  [
+   7.44,
+   9.26
+  ],
+  [
+   9.56,
+   13.23
+  ],
+  [
+   13.5,
+   21.12
+  ],
+  [
+   21.61,
+   23.68
+  ],
+  [
+   24.01,
+   29.66
+  ],
+  [
+   30.14,
+   32.16
+  ],
+  [
+   32.44,
+   38.57
+  ],
+  [
+   38.87,
+   40.51
+  ],
+  [
+   40.87,
+   45.71
+  ]
+ ],
+ "dur": 46.0
+}

@@ -1,0 +1,115 @@
+{
+ "id": "s7",
+ "type": "s",
+ "title": "How a small bakery survived",
+ "kind": "Business story",
+ "lines": [
+  "Five years ago, a big supermarket opened across the street from my bakery, and it sold bread for half my price.",
+  "My first idea was to lower my own prices.",
+  "That was a mistake.",
+  "I worked longer hours, I sold a little more, and at the end of the month I had less money than before.",
+  "So I sat down and asked myself what the supermarket couldn't do.",
+  "Well, it couldn't know its customers.",
+  "I started asking people what they missed, and the answers surprised me.",
+  "Many of them had grown up in other countries, and they wanted the bread their grandmothers used to make.",
+  "So each month we choose one country, and a customer teaches us a family recipe.",
+  "We put that person's name and photo in the window.",
+  "Now people line up on Saturday mornings, and I charge more than I did before.",
+  "I didn't win by being cheaper.",
+  "I won by being different."
+ ],
+ "points": [
+  {
+   "t": "A supermarket with lower prices became a competitor",
+   "k": [
+    "supermarket",
+    "compet",
+    "big store",
+    "large store",
+    "cheap"
+   ]
+  },
+  {
+   "t": "Lowering prices failed",
+   "k": [
+    "lower",
+    "cut",
+    "price"
+   ]
+  },
+  {
+   "t": "Customers' family recipes made it different and successful",
+   "k": [
+    "recipe",
+    "customer",
+    "different",
+    "unique",
+    "international",
+    "countr"
+   ]
+  }
+ ],
+ "keys": [
+  "supermkt opens, ½ price",
+  "lowered prices ✗ less $",
+  "asked customers → bread from home countries",
+  "monthly family recipe",
+  "different > cheaper"
+ ],
+ "model": "When a supermarket opened nearby, lowering prices failed, but the bakery succeeded by offering something different: special breads made from its customers' own family recipes.",
+ "t": [
+  [
+   0.4,
+   6.86
+  ],
+  [
+   7.2,
+   10.02
+  ],
+  [
+   10.3,
+   11.47
+  ],
+  [
+   11.91,
+   17.46
+  ],
+  [
+   17.87,
+   21.47
+  ],
+  [
+   21.83,
+   23.65
+  ],
+  [
+   23.9,
+   27.7
+  ],
+  [
+   28.17,
+   33.57
+  ],
+  [
+   33.95,
+   38.69
+  ],
+  [
+   39.15,
+   41.9
+  ],
+  [
+   42.3,
+   46.71
+  ],
+  [
+   47.05,
+   48.67
+  ],
+  [
+   49.04,
+   50.51
+  ]
+ ],
+ "dur": 50.9
+}

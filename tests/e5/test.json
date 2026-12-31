@@ -1,0 +1,78 @@
+{
+ "id": "e5",
+ "type": "e",
+ "title": "Snow tires",
+ "kind": "Radio advice",
+ "lines": [
+  "Every October, I get the same question at the garage.",
+  "Do I really need winter tires if it hardly ever snows here?",
+  "And I always say that they've got the wrong name.",
+  "They shouldn't be called snow tires.",
+  "They should be called cold tires.",
+  "Ordinary rubber gets hard once the temperature drops below seven degrees, and hard rubber doesn't hold the road, even when the road is completely dry.",
+  "Winter tires stay soft.",
+  "In our tests, a car with winter tires stopped two car lengths sooner on a cold, dry street.",
+  "So don't wait for the first snowfall.",
+  "What you should be watching is the temperature."
+ ],
+ "end": "the temperature",
+ "o": [
+  "the weather in other cities",
+  "the price of rubber",
+  "your speed",
+  "the temperature"
+ ],
+ "w": [
+  "Other cities are never mentioned.",
+  "Price is not discussed.",
+  "It is good advice, but the talk is about when to change tires.",
+  ""
+ ],
+ "a": 3,
+ "why": "He says to call them cold tires and gives seven degrees as the limit. \"Don't wait for snow\" means watch something else: how cold it is.",
+ "cut": 36.62,
+ "beep": 37.4,
+ "t": [
+  [
+   0.4,
+   3.56
+  ],
+  [
+   4.02,
+   7.52
+  ],
+  [
+   7.86,
+   10.27
+  ],
+  [
+   10.75,
+   12.52
+  ],
+  [
+   12.79,
+   14.48
+  ],
+  [
+   14.9,
+   24.47
+  ],
+  [
+   24.86,
+   26.34
+  ],
+  [
+   26.69,
+   32.58
+  ],
+  [
+   32.95,
+   34.81
+  ],
+  [
+   35.26,
+   37.5
+  ]
+ ],
+ "dur": 37.8
+}
