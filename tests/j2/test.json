@@ -1,0 +1,74 @@
+{
+ "id": "j2",
+ "type": "j",
+ "title": "Why the clinic is changing",
+ "kind": "Announcement",
+ "lines": [
+  "Good evening, everyone, and thank you for coming.",
+  "As you may have heard, the Lakeside Clinic is going to change the way it works from the first of April.",
+  "At the moment, you can only see a doctor here if you call at eight in the morning, and we know how frustrating that is, because by ten past eight, all the appointments are usually gone.",
+  "In future, you'll be able to book online, up to two weeks ahead.",
+  "You can still call us, of course, if you don't use a computer.",
+  "We're also going to stay open until eight o'clock on Tuesdays and Thursdays, for people who can't leave work during the day.",
+  "Now, somebody asked me earlier whether we'd be moving to the new building beside the mall.",
+  "That was discussed, but it turned out to be too expensive, so we're staying where we are.",
+  "And unfortunately, we still haven't found another doctor to replace Doctor Shah, who retired in December.",
+  "We're hoping to have some news about that in the summer."
+ ],
+ "q": "Which changes will begin in April?",
+ "o": [
+  "The clinic will move to a new building.",
+  "Patients can book appointments online.",
+  "Patients will no longer be able to call.",
+  "The clinic will be open later on two days.",
+  "A new doctor will start."
+ ],
+ "a": [
+  1,
+  3
+ ],
+ "why": "Online booking and late hours on Tuesdays and Thursdays are new. The move was too expensive, the new doctor has not been found, and calling still works.",
+ "t": [
+  [
+   0.4,
+   3.17
+  ],
+  [
+   3.66,
+   9.48
+  ],
+  [
+   9.95,
+   21.75
+  ],
+  [
+   22.15,
+   26.22
+  ],
+  [
+   26.61,
+   30.32
+  ],
+  [
+   30.62,
+   38.43
+  ],
+  [
+   38.77,
+   43.76
+  ],
+  [
+   44.23,
+   49.27
+  ],
+  [
+   49.57,
+   56.14
+  ],
+  [
+   56.51,
+   59.24
+  ]
+ ],
+ "dur": 59.5
+}

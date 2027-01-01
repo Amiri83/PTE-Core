@@ -1,0 +1,59 @@
+{
+ "id": "b7",
+ "type": "b",
+ "title": "How glass is recycled",
+ "seg": [
+  "Glass can be melted and used again and again ",
+  " losing its quality. First, bottles are ",
+  " by colour, since brown or green pieces would change clear glass. They are then broken into small pieces, washed, and heated ",
+  " about fifteen hundred degrees. Because old glass melts at a lower temperature than sand, factories that use it need ",
+  " energy. A bottle that you recycle today could be ",
+  " on a shelf in only thirty days."
+ ],
+ "o": [
+  [
+   "except",
+   "despite",
+   "without",
+   "instead"
+  ],
+  [
+   "grown",
+   "resulted",
+   "noticed",
+   "sorted"
+  ],
+  [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  [
+   "little",
+   "less",
+   "fewer",
+   "few"
+  ],
+  [
+   "return",
+   "again",
+   "back",
+   "behind"
+  ]
+ ],
+ "ans": [
+  "without",
+  "sorted",
+  "to",
+  "less",
+  "back"
+ ],
+ "why": [
+  "Without + -ing.",
+  "Things are sorted by colour, size, or type.",
+  "You heat something to a temperature.",
+  "Energy cannot be counted: less energy.",
+  "Be back means to have returned."
+ ]
+}

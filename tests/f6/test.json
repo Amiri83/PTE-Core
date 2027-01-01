@@ -1,0 +1,27 @@
+{
+ "id": "f6",
+ "type": "f",
+ "title": "The science of queues",
+ "seg": [
+  "People do not ",
+  " waiting if they know how long it will take. That is why many bus stops now ",
+  " the number of minutes until the next bus. The wait is not any ",
+  ", but passengers feel more ",
+  "."
+ ],
+ "ans": [
+  "mind",
+  "display",
+  "shorter",
+  "relaxed"
+ ],
+ "box": [
+  "shorter",
+  "mind",
+  "display",
+  "look",
+  "boring",
+  "matter",
+  "relaxed"
+ ]
+}

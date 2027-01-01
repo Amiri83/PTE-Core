@@ -1,0 +1,27 @@
+{
+ "id": "f1",
+ "type": "f",
+ "title": "House plants",
+ "seg": [
+  "House plants make a room look more ",
+  ", but many of them die within a few months. The most common ",
+  " is too much water. Before you water a plant, put a finger into the ",
+  ". If it still feels wet, ",
+  " another day or two."
+ ],
+ "ans": [
+  "attractive",
+  "reason",
+  "soil",
+  "wait"
+ ],
+ "box": [
+  "reason",
+  "attractive",
+  "soil",
+  "colour",
+  "wait",
+  "hurry",
+  "leaf"
+ ]
+}

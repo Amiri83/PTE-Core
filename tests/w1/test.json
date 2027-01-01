@@ -1,0 +1,50 @@
+{
+ "id": "w1",
+ "type": "w",
+ "title": "Four-day work week",
+ "lines": [
+  "Several hundred companies around the world have tested a four-day work week, in which employees work fewer hours but receive the same salary. The results have surprised many managers. In most of the companies, the amount of work completed stayed the same or even increased. Employees cut down on long meetings, answered emails in fixed periods, and concentrated better because they were less tired.",
+  "Workers also reported less stress and more time for family, hobbies, and exercise. Fewer people called in sick, and some companies found it easier to hire new staff. However, the model does not suit everyone. Hospitals, restaurants, and shops need people to be present every day, so they would have to hire extra workers, which is expensive. Some employees also said that they felt pressure to finish five days of work in four.",
+  "Experts recommend that companies try the idea for six months before making a final decision, and that they ask their staff regularly how it is going."
+ ],
+ "points": [
+  {
+   "t": "Same pay for four days kept or raised output",
+   "k": [
+    "four-day",
+    "four day",
+    "shorter week",
+    "fewer hours"
+   ]
+  },
+  {
+   "t": "Workers were healthier, less stressed",
+   "k": [
+    "stress",
+    "health",
+    "happi",
+    "family",
+    "sick",
+    "tired",
+    "well-being",
+    "wellbeing"
+   ]
+  },
+  {
+   "t": "It does not suit every business",
+   "k": [
+    "hospital",
+    "restaurant",
+    "shop",
+    "not suit",
+    "not every",
+    "some business",
+    "not all",
+    "extra",
+    "expens",
+    "cost"
+   ]
+  }
+ ],
+ "model": "Companies that tried a four-day work week with the same pay found that employees were less stressed and just as productive, although the model is expensive for businesses such as hospitals and restaurants, so experts suggest a trial first."
+}

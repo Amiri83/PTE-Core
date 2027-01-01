@@ -1,0 +1,18 @@
+{
+ "id": "q23",
+ "type": "q",
+ "title": "Question 23",
+ "lines": [
+  "What do we call the money you pay every month to live in someone else's apartment?"
+ ],
+ "ans": [
+  "rent"
+ ],
+ "t": [
+  [
+   0.4,
+   5.5
+  ]
+ ],
+ "dur": 5.9
+}

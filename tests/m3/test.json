@@ -1,0 +1,50 @@
+{
+ "id": "m3",
+ "type": "m",
+ "title": "A disappointing hotel",
+ "lines": [
+  "You stayed at the Lakeview Hotel last weekend and were not satisfied. Write an email to the hotel manager. In your email, you should:"
+ ],
+ "points": [
+  {
+   "t": "say when you stayed and why",
+   "k": [
+    "weekend",
+    "stay",
+    "friday",
+    "saturday",
+    "anniversary",
+    "visit"
+   ]
+  },
+  {
+   "t": "describe two problems",
+   "k": [
+    "noise",
+    "noisy",
+    "dirty",
+    "cold",
+    "broken",
+    "rude",
+    "wifi",
+    "wi-fi",
+    "breakfast",
+    "shower",
+    "clean"
+   ]
+  },
+  {
+   "t": "say what you want the hotel to do",
+   "k": [
+    "refund",
+    "discount",
+    "compensat",
+    "apolog",
+    "return",
+    "improve",
+    "money"
+   ]
+  }
+ ],
+ "model": "Dear Sir or Madam,\n\nI stayed at your hotel from Friday to Sunday last weekend to celebrate our wedding anniversary. Unfortunately, I was very disappointed.\n\nFirst, our room had not been cleaned properly, and there were used towels on the bathroom floor. Second, there was no hot water on Saturday morning. I reported both problems to the front desk, but nobody came to help.\n\nAs we paid the full price of 420 dollars, I believe a refund for one night would be fair. I would also suggest that you check your rooms more carefully.\n\nI look forward to your reply.\n\nYours faithfully,\nNina Torres"
+}

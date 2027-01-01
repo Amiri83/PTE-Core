@@ -1,0 +1,25 @@
+{
+ "id": "a2",
+ "type": "a",
+ "title": "Sleep and screens",
+ "lines": [
+  "Many people look at their phones just before going to bed.",
+  "The bright light from the screen tells the brain that it is still daytime, which makes it harder to fall asleep.",
+  "Doctors suggest putting all devices away at least one hour before you plan to sleep."
+ ],
+ "t": [
+  [
+   0.4,
+   3.43
+  ],
+  [
+   3.79,
+   9.15
+  ],
+  [
+   9.58,
+   14.08
+  ]
+ ],
+ "dur": 14.4
+}

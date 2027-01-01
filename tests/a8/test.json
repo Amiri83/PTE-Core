@@ -1,0 +1,25 @@
+{
+ "id": "a8",
+ "type": "a",
+ "title": "A quieter office",
+ "lines": [
+  "Open offices were designed to encourage conversation, but many employees find them distracting.",
+  "Some companies have responded by creating quiet rooms where phones are not allowed.",
+  "Others ask their staff to agree on certain hours of the day when meetings and casual chats should be avoided."
+ ],
+ "t": [
+  [
+   0.4,
+   5.82
+  ],
+  [
+   6.11,
+   10.4
+  ],
+  [
+   10.79,
+   16.55
+  ]
+ ],
+ "dur": 16.8
+}

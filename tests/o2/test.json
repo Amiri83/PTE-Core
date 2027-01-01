@@ -1,0 +1,20 @@
+{
+ "id": "o2",
+ "type": "o",
+ "title": "A broken phone",
+ "lines": [
+  "Last month, I dropped my phone in the parking lot, and the screen broke.",
+  "I took it to a large electronics store, where I was told that a repair would cost three hundred dollars.",
+  "Since that was almost the price of a new one, I decided to look for another solution.",
+  "A friend then told me about a small repair shop near the station.",
+  "The owner fixed it in twenty minutes and charged me only sixty."
+ ],
+ "mix": [
+  3,
+  0,
+  2,
+  1,
+  4
+ ],
+ "why": "It is the phone. That was almost the price refers to three hundred dollars. Another solution comes before the friend's tip. The owner belongs to the small shop."
+}

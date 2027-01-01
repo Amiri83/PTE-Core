@@ -1,0 +1,52 @@
+{
+ "id": "i5",
+ "type": "i",
+ "title": "How paper is recycled",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">How paper is recycled</text><defs><marker id=\"m\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#536661\"/></marker></defs><rect x=\"45\" y=\"85\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#dff1ec\" stroke=\"#14695a\"/><text x=\"120\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#14695a\">1</text><text x=\"120\" y=\"136\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Paper is</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">collected</text><rect x=\"245\" y=\"85\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#dff1ec\" stroke=\"#14695a\"/><text x=\"320\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#14695a\">2</text><text x=\"320\" y=\"136\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">It is sorted</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">by type</text><rect x=\"445\" y=\"85\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#dff1ec\" stroke=\"#14695a\"/><text x=\"520\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#14695a\">3</text><text x=\"520\" y=\"136\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">It is mixed</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">with water</text><rect x=\"445\" y=\"255\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#dff1ec\" stroke=\"#14695a\"/><text x=\"520\" y=\"282\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#14695a\">4</text><text x=\"520\" y=\"306\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Ink is</text><text x=\"520\" y=\"326\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">removed</text><rect x=\"245\" y=\"255\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#dff1ec\" stroke=\"#14695a\"/><text x=\"320\" y=\"282\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#14695a\">5</text><text x=\"320\" y=\"306\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">It is pressed</text><text x=\"320\" y=\"326\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">and dried</text><rect x=\"45\" y=\"255\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#dff1ec\" stroke=\"#14695a\"/><text x=\"120\" y=\"282\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#14695a\">6</text><text x=\"120\" y=\"306\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">New paper</text><text x=\"120\" y=\"326\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">is sold</text><line x1=\"198\" y1=\"130\" x2=\"242\" y2=\"130\" stroke=\"#536661\" stroke-width=\"2.5\" marker-end=\"url(#m)\"/><line x1=\"398\" y1=\"130\" x2=\"442\" y2=\"130\" stroke=\"#536661\" stroke-width=\"2.5\" marker-end=\"url(#m)\"/><line x1=\"520\" y1=\"178\" x2=\"520\" y2=\"252\" stroke=\"#536661\" stroke-width=\"2.5\" marker-end=\"url(#m)\"/><line x1=\"442\" y1=\"300\" x2=\"398\" y2=\"300\" stroke=\"#536661\" stroke-width=\"2.5\" marker-end=\"url(#m)\"/><line x1=\"242\" y1=\"300\" x2=\"198\" y2=\"300\" stroke=\"#536661\" stroke-width=\"2.5\" marker-end=\"url(#m)\"/><line x1=\"120\" y1=\"252\" x2=\"120\" y2=\"178\" stroke=\"#536661\" stroke-width=\"2.5\" marker-end=\"url(#m)\"/></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "recycl",
+    "process",
+    "paper"
+   ]
+  },
+  {
+   "t": "The first step: collecting",
+   "k": [
+    "collect"
+   ]
+  },
+  {
+   "t": "The middle: water or ink",
+   "k": [
+    "water",
+    "ink",
+    "mix"
+   ]
+  },
+  {
+   "t": "The end: pressed, dried, sold",
+   "k": [
+    "press",
+    "dri",
+    "sold",
+    "new paper"
+   ]
+  },
+  {
+   "t": "You use order words or say that it repeats",
+   "k": [
+    "first",
+    "then",
+    "next",
+    "after",
+    "finally",
+    "again",
+    "cycle"
+   ]
+  }
+ ],
+ "model": "This diagram shows how paper is recycled in six steps. First, old paper is collected and sorted by type. Next, it is mixed with water, and the ink is removed. After that, the material is pressed and dried. Finally, the new paper is sold, and when it has been used, the process starts again. Overall, the picture shows that paper can be used many times."
+}

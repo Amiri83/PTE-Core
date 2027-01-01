@@ -1,0 +1,63 @@
+{
+ "id": "l4",
+ "type": "l",
+ "title": "Museum tour",
+ "kind": "Guide",
+ "lines": [
+  "Welcome to the city museum, and thank you for joining this morning's tour.",
+  "We'll begin on the second floor, with the history of the harbour.",
+  "Please don't touch any of the objects, even the ones that aren't behind glass.",
+  "You're welcome to take photographs, but without a flash.",
+  "The tour takes about fifty minutes, and there'll be an opportunity to ask questions at the end.",
+  "If you need to leave early, the stairs are on your left.",
+  "Although the café is closed today, you can buy drinks at the entrance."
+ ],
+ "seg": [
+  "Welcome to the city museum, and thank you for joining this morning's tour. We'll begin on the ",
+  " floor, with the history of the harbour. Please don't touch any of the ",
+  ", even the ones that aren't behind glass. You're ",
+  " to take photographs, but without a flash. The tour takes about fifty minutes, and there'll be an ",
+  " to ask questions at the end. If you need to leave early, the ",
+  " are on your left. ",
+  " the café is closed today, you can buy drinks at the entrance."
+ ],
+ "ans": [
+  "second",
+  "objects",
+  "welcome",
+  "opportunity",
+  "stairs",
+  "Although"
+ ],
+ "t": [
+  [
+   0.4,
+   4.84
+  ],
+  [
+   5.23,
+   9.11
+  ],
+  [
+   9.36,
+   14.09
+  ],
+  [
+   14.47,
+   17.76
+  ],
+  [
+   18.11,
+   23.72
+  ],
+  [
+   24.05,
+   27.4
+  ],
+  [
+   27.69,
+   31.96
+  ]
+ ],
+ "dur": 32.3
+}

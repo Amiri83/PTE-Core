@@ -1,0 +1,24 @@
+{
+ "id": "c4",
+ "type": "c",
+ "title": "Handwriting",
+ "lines": [
+  "In many schools, children now learn to type before they can write neatly by hand. Some countries have even removed joined handwriting from the list of required subjects. Typing is faster, teachers say, and it is the skill that pupils will need at work.",
+  "Not everyone is happy about this. Several studies have compared students who took notes on a laptop with students who used a pen. Those with laptops wrote down more, often word for word. But when they were asked to explain the ideas a week later, the students with pens did better. Because they could not write everything, they had to decide what was important, and this helped them to understand.",
+  "For young children, the movement itself seems to matter. Those who practise forming letters by hand recognize them more quickly when they read. Teachers also point out that a pencil never needs charging.",
+  "Still, few people want to return to the long, silent lessons of the past, in which children copied the same line fifty times. Some pupils with learning difficulties can only show what they know if they are allowed to type. A sensible school, many experts conclude, teaches both and explains when each is useful."
+ ],
+ "q": "According to the text, what are the advantages of writing by hand?",
+ "o": [
+  "It is easier for pupils with learning difficulties.",
+  "It is the skill most employers want.",
+  "It helps students understand what they hear.",
+  "It helps children recognize letters.",
+  "It is faster than typing."
+ ],
+ "a": [
+  2,
+  3
+ ],
+ "why": "Pens made students choose what was important, and forming letters helps with reading. Speed, work, and learning difficulties are arguments for typing."
+}

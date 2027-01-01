@@ -1,0 +1,19 @@
+{
+ "id": "g4",
+ "type": "g",
+ "title": "Cold showers",
+ "lines": [
+  "Cold showers are supposed to make us healthier, and some people swear that they have not been ill since they started. One large study in the Netherlands did find that people who finished their shower with cold water took fewer days off work. Interestingly, however, they reported feeling ill just as often as everyone else. It is possible that the cold water did not protect them from illness but made them feel strong enough to go to work anyway."
+ ],
+ "q": "What does the study suggest about people who take cold showers?",
+ "o": [
+  "They dislike warm water.",
+  "They are ill less often.",
+  "They go to work even when they feel ill.",
+  "They work longer hours."
+ ],
+ "a": [
+  2
+ ],
+ "why": "They felt ill just as often but stayed home less."
+}

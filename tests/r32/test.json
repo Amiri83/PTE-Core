@@ -1,0 +1,15 @@
+{
+ "id": "r32",
+ "type": "r",
+ "title": "Sentence 32",
+ "lines": [
+  "The elevator is out of order, so you will have to take the stairs."
+ ],
+ "t": [
+  [
+   0.4,
+   3.71
+  ]
+ ],
+ "dur": 4.2
+}

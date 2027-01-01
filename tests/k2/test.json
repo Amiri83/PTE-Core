@@ -1,0 +1,57 @@
+{
+ "id": "k2",
+ "type": "k",
+ "title": "The price of free delivery",
+ "kind": "Consumer report",
+ "lines": [
+  "Everybody loves free delivery, but of course it isn't really free.",
+  "Somebody has to pay the driver, the fuel, and the box.",
+  "Usually, the cost is simply hidden in the price of the product.",
+  "Online stores know that if something costs forty dollars with free delivery, more people will buy it than if it costs thirty-five plus five for delivery.",
+  "It's exactly the same amount.",
+  "Many stores also set a minimum, let's say fifty dollars, and we add something we don't need in order to reach it.",
+  "So next time, compare the total price, and ask yourself whether you'd have bought that extra pair of socks."
+ ],
+ "q": "Choose the paragraph that best summarizes the recording.",
+ "o": [
+  "Online stores lose money on free delivery, so they have to sell more products such as socks.",
+  "Customers prefer to pay for delivery separately because they can then see the real cost.",
+  "Delivery has become more expensive because of fuel, so stores now ask for at least fifty dollars.",
+  "Free delivery is normally part of the price and makes people spend more, so shoppers should compare totals."
+ ],
+ "a": [
+  3
+ ],
+ "why": "The cost is hidden in the price, and the minimum makes us buy more. The advice is to compare the total.",
+ "t": [
+  [
+   0.4,
+   4.41
+  ],
+  [
+   4.71,
+   8.0
+  ],
+  [
+   8.31,
+   11.89
+  ],
+  [
+   12.28,
+   21.44
+  ],
+  [
+   21.87,
+   23.53
+  ],
+  [
+   23.85,
+   30.19
+  ],
+  [
+   30.68,
+   36.72
+  ]
+ ],
+ "dur": 37.0
+}

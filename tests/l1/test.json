@@ -1,0 +1,63 @@
+{
+ "id": "l1",
+ "type": "l",
+ "title": "What did you think of the film?",
+ "kind": "Conversation retold",
+ "lines": [
+  "Last night, my brother and I finally went to see that powerful new film about the two sisters.",
+  "I liked it from the beginning, mainly because the story moves between the past and the present.",
+  "I have to say, I didn't expect the ending at all.",
+  "My brother thought that some of the scenes were too slow, and that the whole thing could have been half an hour shorter.",
+  "We both agreed that the music was beautiful, and we stayed in our seats until the last name had disappeared from the screen.",
+  "On the way home, we talked about it for almost an hour.",
+  "If you have a free evening tomorrow, I'd definitely recommend it."
+ ],
+ "seg": [
+  "Last night, my brother and I finally went to see that ",
+  " new film about the two sisters. I liked it from the ",
+  ", mainly because the story moves between the past and the present. I have to say, I didn't ",
+  " the ending at all. My brother thought that some of the scenes were too slow, and that the whole thing could have been half an hour ",
+  ". We both agreed that the music was ",
+  ", and we stayed in our seats until the last name had disappeared from the screen. On the way home, we talked about it for almost an hour. If you have a free evening ",
+  ", I'd definitely recommend it."
+ ],
+ "ans": [
+  "powerful",
+  "beginning",
+  "expect",
+  "shorter",
+  "beautiful",
+  "tomorrow"
+ ],
+ "t": [
+  [
+   0.4,
+   5.86
+  ],
+  [
+   6.19,
+   11.22
+  ],
+  [
+   11.53,
+   14.22
+  ],
+  [
+   14.62,
+   20.02
+  ],
+  [
+   20.28,
+   27.04
+  ],
+  [
+   27.53,
+   30.43
+  ],
+  [
+   30.82,
+   34.32
+  ]
+ ],
+ "dur": 34.6
+}

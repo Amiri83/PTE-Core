@@ -1,0 +1,18 @@
+{
+ "id": "q22",
+ "type": "q",
+ "title": "Question 22",
+ "lines": [
+  "If today is Friday, what day will it be the day after tomorrow?"
+ ],
+ "ans": [
+  "sunday"
+ ],
+ "t": [
+  [
+   0.4,
+   4.09
+  ]
+ ],
+ "dur": 4.4
+}

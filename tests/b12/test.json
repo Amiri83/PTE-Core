@@ -1,0 +1,59 @@
+{
+ "id": "b12",
+ "type": "b",
+ "title": "Snow days",
+ "seg": [
+  "When heavy snow falls overnight, schools must decide very early ",
+  " to open. The decision is ",
+  " on the state of the roads, the temperature, and the advice of the bus drivers. Parents are then ",
+  " by text message before six o'clock. Although children are delighted, some families have to arrange care at short ",
+  ". For this reason, a few districts now ",
+  " lessons online on snow days."
+ ],
+ "o": [
+  [
+   "either",
+   "weather",
+   "whether",
+   "that"
+  ],
+  [
+   "relied",
+   "built",
+   "based",
+   "depended"
+  ],
+  [
+   "informed",
+   "explained",
+   "announced",
+   "said"
+  ],
+  [
+   "notice",
+   "advice",
+   "news",
+   "moment"
+  ],
+  [
+   "holds",
+   "holding",
+   "held",
+   "hold"
+  ]
+ ],
+ "ans": [
+  "whether",
+  "based",
+  "informed",
+  "notice",
+  "hold"
+ ],
+ "why": [
+  "Whether to open or not. Weather is rain and sun.",
+  "Based on. Depend and rely are not used with is here.",
+  "You inform a person.",
+  "At short notice is a fixed expression.",
+  "A few districts (plural) + now: hold."
+ ]
+}

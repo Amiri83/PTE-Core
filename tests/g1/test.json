@@ -1,0 +1,19 @@
+{
+ "id": "g1",
+ "type": "g",
+ "title": "A change of hours",
+ "lines": [
+  "Dear members, as many of you know, fewer than five people usually use the gym between ten and eleven at night, while the early morning classes are so full that we have to turn people away. From March 1, we will therefore open at five instead of six and close at ten. Membership fees will stay the same. If the new hours make it impossible for you to train, please speak to us before the end of February, and we will return the rest of your fee."
+ ],
+ "q": "Why is the gym changing its opening hours?",
+ "o": [
+  "To offer more evening classes.",
+  "To increase the membership fees.",
+  "To save money on staff.",
+  "To suit the times when most members come."
+ ],
+ "a": [
+  3
+ ],
+ "why": "Evenings are empty and mornings too full, so the hours follow the members."
+}

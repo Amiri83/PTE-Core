@@ -1,0 +1,25 @@
+{
+ "id": "a4",
+ "type": "a",
+ "title": "The city's trees",
+ "lines": [
+  "Trees do much more than make a street look attractive.",
+  "They cool the air in summer, reduce noise from traffic, and give birds a place to live.",
+  "For these reasons, the city plans to plant two thousand new trees along its busiest roads over the next five years."
+ ],
+ "t": [
+  [
+   0.4,
+   3.39
+  ],
+  [
+   3.73,
+   8.93
+  ],
+  [
+   9.35,
+   16.62
+  ]
+ ],
+ "dur": 17.0
+}

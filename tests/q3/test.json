@@ -1,0 +1,18 @@
+{
+ "id": "q3",
+ "type": "q",
+ "title": "Question 3",
+ "lines": [
+  "What do you use to open a locked door?"
+ ],
+ "ans": [
+  "key"
+ ],
+ "t": [
+  [
+   0.4,
+   2.32
+  ]
+ ],
+ "dur": 2.7
+}

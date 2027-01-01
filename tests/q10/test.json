@@ -1,0 +1,19 @@
+{
+ "id": "q10",
+ "type": "q",
+ "title": "Question 10",
+ "lines": [
+  "If a shop sells bread and cakes, what is it called?"
+ ],
+ "ans": [
+  "bakery",
+  "baker"
+ ],
+ "t": [
+  [
+   0.4,
+   2.98
+  ]
+ ],
+ "dur": 3.3
+}

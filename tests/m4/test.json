@@ -1,0 +1,45 @@
+{
+ "id": "m4",
+ "type": "m",
+ "title": "A community garden",
+ "lines": [
+  "Your city wants to use an empty lot near your home and has asked residents for ideas. You think it should become a community garden. Write an email to the city council. In your email, you should:"
+ ],
+ "points": [
+  {
+   "t": "describe your idea",
+   "k": [
+    "garden",
+    "vegetable",
+    "plant",
+    "grow"
+   ]
+  },
+  {
+   "t": "explain two benefits",
+   "k": [
+    "neighbour",
+    "neighbor",
+    "health",
+    "fresh",
+    "child",
+    "green",
+    "meet",
+    "benefit",
+    "air"
+   ]
+  },
+  {
+   "t": "offer your help",
+   "k": [
+    "volunteer",
+    "help",
+    "organiz",
+    "organis",
+    "join",
+    "willing"
+   ]
+  }
+ ],
+ "model": "Dear Council Members,\n\nI am writing about the empty lot on Maple Street. I would like to suggest turning it into a community garden, where residents could grow vegetables and flowers.\n\nA garden would have several benefits. Families who live in apartments would have access to fresh, inexpensive food, and children could learn where it comes from. In addition, neighbours who rarely speak would have a reason to meet.\n\nI have some experience with gardening, and I would be willing to volunteer two evenings a week. Several people in my building have also offered to help.\n\nThank you for asking for our ideas.\n\nYours sincerely,\nOmar Haddad"
+}

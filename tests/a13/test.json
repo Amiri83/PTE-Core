@@ -1,0 +1,25 @@
+{
+ "id": "a13",
+ "type": "a",
+ "title": "The night sky",
+ "lines": [
+  "On a clear night in the countryside, you can see thousands of stars without a telescope.",
+  "In large cities, however, street lights make the sky so bright that only a few remain visible.",
+  "Some towns now use lamps that point downwards, which saves electricity and brings the stars back."
+ ],
+ "t": [
+  [
+   0.4,
+   5.73
+  ],
+  [
+   6.02,
+   12.12
+  ],
+  [
+   12.41,
+   18.83
+  ]
+ ],
+ "dur": 19.1
+}

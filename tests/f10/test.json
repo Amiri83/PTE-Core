@@ -1,0 +1,27 @@
+{
+ "id": "f10",
+ "type": "f",
+ "title": "City foxes",
+ "seg": [
+  "Foxes have learned to live very ",
+  " to people. In the city, they find food ",
+  " the year and have few natural ",
+  ". They usually sleep during the day and are ",
+  " at night, so many residents never see them."
+ ],
+ "ans": [
+  "close",
+  "throughout",
+  "enemies",
+  "active"
+ ],
+ "box": [
+  "enemies",
+  "close",
+  "activity",
+  "throughout",
+  "closed",
+  "between",
+  "active"
+ ]
+}

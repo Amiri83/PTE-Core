@@ -1,0 +1,45 @@
+{
+ "id": "m7",
+ "type": "m",
+ "title": "Inviting a speaker",
+ "lines": [
+  "Your company is organizing a health day for its employees. Write an email to Dr. Grant, a sleep specialist, to invite her to speak. In your email, you should:"
+ ],
+ "points": [
+  {
+   "t": "describe the event",
+   "k": [
+    "health",
+    "event",
+    "employee",
+    "company"
+   ]
+  },
+  {
+   "t": "say what you would like her to talk about",
+   "k": [
+    "sleep",
+    "talk",
+    "topic",
+    "speak",
+    "presentation"
+   ]
+  },
+  {
+   "t": "give the practical details",
+   "k": [
+    "time",
+    "date",
+    "minute",
+    "o'clock",
+    "pay",
+    "parking",
+    "room",
+    "april",
+    "may",
+    "hour"
+   ]
+  }
+ ],
+ "model": "Dear Dr. Grant,\n\nMy name is Peter Wong, and I work for Northside Foods. On Thursday, April 16, we are organizing a health day for our 150 employees.\n\nMany of our staff work night shifts and have difficulty sleeping. We would therefore be delighted if you could give a talk about healthy sleep habits. Practical advice would be especially welcome.\n\nThe talk would begin at 2 p.m. in our main hall and last about forty minutes, followed by questions. We would, of course, pay your usual fee and reserve a parking space for you.\n\nI look forward to hearing from you.\n\nKind regards,\nPeter Wong"
+}

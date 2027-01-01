@@ -1,0 +1,15 @@
+{
+ "id": "r22",
+ "type": "r",
+ "title": "Sentence 22",
+ "lines": [
+  "The bakery on the corner sells the best bread in town."
+ ],
+ "t": [
+  [
+   0.4,
+   3.32
+  ]
+ ],
+ "dur": 3.8
+}

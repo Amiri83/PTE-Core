@@ -1,0 +1,55 @@
+{
+ "id": "t5",
+ "type": "t",
+ "title": "The gym membership",
+ "lines": [
+  "You joined a gym three months ago. You have hurt your knee, and your doctor told you not to exercise for two months. You do not want to pay for that time. You speak to the person at the front desk. What do you say?"
+ ],
+ "points": [
+  {
+   "t": "You say you are a member",
+   "k": [
+    "member",
+    "joined",
+    "join"
+   ]
+  },
+  {
+   "t": "You explain the injury",
+   "k": [
+    "knee",
+    "hurt",
+    "injur",
+    "doctor"
+   ]
+  },
+  {
+   "t": "You say how long",
+   "k": [
+    "two month",
+    "2 month",
+    "eight week"
+   ]
+  },
+  {
+   "t": "You ask to stop the payments for a while",
+   "k": [
+    "pause",
+    "freeze",
+    "hold",
+    "stop",
+    "suspend",
+    "not pay",
+    "without paying"
+   ]
+  }
+ ],
+ "model": "Hi, I've been a member here for about three months. Unfortunately, I've hurt my knee, and my doctor says I can't exercise for the next two months. I don't want to cancel, because I really like the gym. Would it be possible to pause my membership until March, so that I don't pay while I can't come? I can bring a note from my doctor if you need one.",
+ "t": [
+  [
+   0.4,
+   12.67
+  ]
+ ],
+ "dur": 13.1
+}

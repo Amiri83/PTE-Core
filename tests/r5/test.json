@@ -1,0 +1,15 @@
+{
+ "id": "r5",
+ "type": "r",
+ "title": "Sentence 5",
+ "lines": [
+  "The new restaurant downtown is always full on weekends."
+ ],
+ "t": [
+  [
+   0.4,
+   4.26
+  ]
+ ],
+ "dur": 4.5
+}

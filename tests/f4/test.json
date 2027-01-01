@@ -1,0 +1,27 @@
+{
+ "id": "f4",
+ "type": "f",
+ "title": "Washing your hands",
+ "seg": [
+  "Washing your hands is one of the simplest ways to ",
+  " illness. Use warm water and soap, and rub your hands for at ",
+  " twenty seconds. Do not ",
+  " the area between your fingers. ",
+  " them well, since germs spread more easily on wet skin."
+ ],
+ "ans": [
+  "prevent",
+  "least",
+  "forget",
+  "Dry"
+ ],
+ "box": [
+  "remind",
+  "prevent",
+  "protect",
+  "forget",
+  "dry",
+  "most",
+  "least"
+ ]
+}

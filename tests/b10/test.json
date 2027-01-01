@@ -1,0 +1,59 @@
+{
+ "id": "b10",
+ "type": "b",
+ "title": "Public benches",
+ "seg": [
+  "City planners pay ",
+  " to small details, and one of them is the bench. Older people are far more ",
+  " to go for a walk if they know they can sit down on the way. Benches that ",
+  " each other encourage strangers to talk, ",
+  " long straight ones do not. After one town added forty new benches, local shops ",
+  " a rise in the number of customers."
+ ],
+ "o": [
+  [
+   "look",
+   "attention",
+   "interest",
+   "care"
+  ],
+  [
+   "maybe",
+   "likely",
+   "probable",
+   "possible"
+  ],
+  [
+   "face",
+   "look",
+   "watch",
+   "turn"
+  ],
+  [
+   "as if",
+   "so that",
+   "therefore",
+   "whereas"
+  ],
+  [
+   "informed",
+   "reported",
+   "spoke",
+   "told"
+  ]
+ ],
+ "ans": [
+  "attention",
+  "likely",
+  "face",
+  "whereas",
+  "reported"
+ ],
+ "why": [
+  "Pay attention to.",
+  "People are likely to do something.",
+  "Two things opposite each other face each other.",
+  "Two kinds of bench are contrasted.",
+  "You report a rise. Told and informed need a person."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "b5",
+ "type": "b",
+ "title": "The return of night trains",
+ "seg": [
+  "Ten years ago, night trains seemed to be ",
+  " from Europe. Cheap flights had taken most of their passengers, and several companies ",
+  " their sleeping cars. Now the trains are back. Travellers who are ",
+  " about the climate like the idea of falling asleep in one city and waking up in ",
+  ". Tickets are not always cheaper than a flight, ",
+  " passengers save the price of a hotel room."
+ ],
+ "o": [
+  [
+   "disappeared",
+   "disappearing",
+   "to disappear",
+   "disappear"
+  ],
+  [
+   "bought",
+   "lent",
+   "paid",
+   "sold"
+  ],
+  [
+   "concerned",
+   "interested",
+   "pleased",
+   "familiar"
+  ],
+  [
+   "other",
+   "each",
+   "others",
+   "another"
+  ],
+  [
+   "unless",
+   "because",
+   "but",
+   "so"
+  ]
+ ],
+ "ans": [
+  "disappearing",
+  "sold",
+  "concerned",
+  "another",
+  "but"
+ ],
+ "why": [
+  "Seemed to be + -ing: it was happening then.",
+  "They no longer needed them, so they sold them.",
+  "Concerned about. Interested goes with in.",
+  "One city and another, with a singular noun understood.",
+  "The second part contrasts with the first."
+ ]
+}

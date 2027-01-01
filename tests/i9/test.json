@@ -1,0 +1,55 @@
+{
+ "id": "i9",
+ "type": "i",
+ "title": "Rain and temperature",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">Weather in Port Alden: rain in cm, temperature in °C</text><line x1=\"70\" y1=\"350\" x2=\"610\" y2=\"350\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"355\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">0</text><line x1=\"70\" y1=\"298\" x2=\"610\" y2=\"298\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"303\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">5</text><line x1=\"70\" y1=\"246\" x2=\"610\" y2=\"246\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"251\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">10</text><line x1=\"70\" y1=\"194\" x2=\"610\" y2=\"194\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"199\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">15</text><line x1=\"70\" y1=\"142\" x2=\"610\" y2=\"142\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"147\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">20</text><line x1=\"70\" y1=\"90\" x2=\"610\" y2=\"90\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">25</text><text x=\"90\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Jan</text><text x=\"176\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Mar</text><text x=\"262\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">May</text><text x=\"348\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Jul</text><text x=\"434\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Sep</text><text x=\"520\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Nov</text><polyline fill=\"none\" stroke=\"#14695a\" stroke-width=\"3\" points=\"90,142 176,194 262,267 348,308 434,256 520,121\"/><circle cx=\"90\" cy=\"142\" r=\"5\" fill=\"#14695a\"/><circle cx=\"176\" cy=\"194\" r=\"5\" fill=\"#14695a\"/><circle cx=\"262\" cy=\"267\" r=\"5\" fill=\"#14695a\"/><circle cx=\"348\" cy=\"308\" r=\"5\" fill=\"#14695a\"/><circle cx=\"434\" cy=\"256\" r=\"5\" fill=\"#14695a\"/><circle cx=\"520\" cy=\"121\" r=\"5\" fill=\"#14695a\"/><text x=\"530\" y=\"126\" text-anchor=\"start\" font-size=\"14\" font-weight=\"bold\" fill=\"#14695a\">Rain</text><polyline fill=\"none\" stroke=\"#d98a29\" stroke-width=\"3\" points=\"90,308 176,267 262,204 348,132 434,184 520,277\"/><circle cx=\"90\" cy=\"308\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"176\" cy=\"267\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"262\" cy=\"204\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"348\" cy=\"132\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"434\" cy=\"184\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"520\" cy=\"277\" r=\"5\" fill=\"#d98a29\"/><text x=\"530\" y=\"282\" text-anchor=\"start\" font-size=\"14\" font-weight=\"bold\" fill=\"#d98a29\">Temperature</text></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "weather",
+    "rain",
+    "temperature",
+    "climate"
+   ]
+  },
+  {
+   "t": "The temperature is highest in July",
+   "k": [
+    "july",
+    "summer",
+    "twenty-one",
+    "21"
+   ]
+  },
+  {
+   "t": "Rain is lowest in July",
+   "k": [
+    "least",
+    "lowest",
+    "dry",
+    "four"
+   ]
+  },
+  {
+   "t": "Winter is wet and cold",
+   "k": [
+    "winter",
+    "november",
+    "january",
+    "wet"
+   ]
+  },
+  {
+   "t": "You give a conclusion",
+   "k": [
+    "overall",
+    "opposite",
+    "conclusion",
+    "while",
+    "best time"
+   ]
+  }
+ ],
+ "model": "This graph shows the rain and the temperature in Port Alden during one year. The temperature rises from four degrees in January to twenty-one degrees in July and then falls again. Rain follows the opposite pattern. It is lowest in July, at four centimetres, and highest in November, at twenty-two. Overall, summers are warm and dry, while winters are cold and wet."
+}

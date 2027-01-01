@@ -1,0 +1,44 @@
+{
+ "id": "m1",
+ "type": "m",
+ "title": "Broken heating",
+ "lines": [
+  "You rent an apartment, and the heating stopped working two days ago. Write an email to your landlord, Mr. Peters. In your email, you should:"
+ ],
+ "points": [
+  {
+   "t": "describe the problem",
+   "k": [
+    "heat",
+    "cold",
+    "radiator",
+    "warm"
+   ]
+  },
+  {
+   "t": "explain how it affects you",
+   "k": [
+    "cold",
+    "child",
+    "sleep",
+    "sick",
+    "work from home",
+    "temperature",
+    "family",
+    "blanket"
+   ]
+  },
+  {
+   "t": "ask when it will be repaired",
+   "k": [
+    "when",
+    "repair",
+    "fix",
+    "send someone",
+    "as soon as",
+    "technician"
+   ]
+  }
+ ],
+ "model": "Dear Mr. Peters,\n\nI am writing to let you know that the heating in my apartment, number 12, stopped working on Monday evening. I have checked the switch and the thermostat, but the radiators are still completely cold.\n\nThe temperature inside is now only thirteen degrees. My two children are finding it hard to sleep, and my daughter has already caught a cold.\n\nCould you please tell me when someone can come to repair it? I work from home this week, so any time is convenient for me. If it will take longer than a day, could you lend us an electric heater?\n\nThank you for your help.\n\nKind regards,\nSara Ahmadi"
+}

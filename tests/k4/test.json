@@ -1,0 +1,67 @@
+{
+ "id": "k4",
+ "type": "k",
+ "title": "Asking for directions",
+ "kind": "Opinion",
+ "lines": [
+  "I can't remember the last time somebody stopped me in the street to ask the way.",
+  "We all have a map in our pocket now, and it's wonderful.",
+  "I'd be lost without mine.",
+  "But I do think we've given something up.",
+  "When I was travelling in Portugal as a student, I asked an old man for the train station.",
+  "He didn't just tell me, he walked there with me, and by the time we arrived, he'd invited me to dinner with his family.",
+  "We still write to each other every Christmas.",
+  "A phone will always find you the shortest way.",
+  "It'll never introduce you to anybody."
+ ],
+ "q": "Choose the paragraph that best summarizes the recording.",
+ "o": [
+  "The speaker believes that travelling was easier when people wrote letters.",
+  "The speaker once got lost in Portugal because he did not have a phone.",
+  "The speaker finds phone maps useful but feels that we have lost the chance to meet people.",
+  "The speaker thinks that phone maps are not reliable and prefers to ask older people."
+ ],
+ "a": [
+  2
+ ],
+ "why": "He calls the map wonderful, then tells a story about a friendship that a phone could not create.",
+ "t": [
+  [
+   0.4,
+   4.77
+  ],
+  [
+   5.08,
+   8.11
+  ],
+  [
+   8.36,
+   9.74
+  ],
+  [
+   10.08,
+   12.17
+  ],
+  [
+   12.63,
+   18.2
+  ],
+  [
+   18.63,
+   25.01
+  ],
+  [
+   25.3,
+   27.61
+  ],
+  [
+   27.94,
+   30.39
+  ],
+  [
+   30.83,
+   33.05
+  ]
+ ],
+ "dur": 33.5
+}

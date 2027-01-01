@@ -1,0 +1,27 @@
+{
+ "id": "f9",
+ "type": "f",
+ "title": "Music and shopping",
+ "seg": [
+  "Shops choose their music with great ",
+  ". Slow songs make customers walk more slowly, and as a ",
+  " they see and buy more. Fast music has the ",
+  " effect. Restaurants use it at busy times because they want tables to become ",
+  " quickly."
+ ],
+ "ans": [
+  "care",
+  "result",
+  "opposite",
+  "free"
+ ],
+ "box": [
+  "reason",
+  "different",
+  "free",
+  "result",
+  "opposite",
+  "caring",
+  "care"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "f11",
+ "type": "f",
+ "title": "Saving for a holiday",
+ "seg": [
+  "If you want to save money for a holiday, ",
+  " a clear goal. Decide how much you need and ",
+  " it by the number of weeks you have. Put that ",
+  " into a separate account as soon as you are paid, ",
+  " you can spend it."
+ ],
+ "ans": [
+  "set",
+  "divide",
+  "amount",
+  "before"
+ ],
+ "box": [
+  "number",
+  "before",
+  "multiply",
+  "amount",
+  "after",
+  "set",
+  "divide"
+ ]
+}

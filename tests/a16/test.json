@@ -1,0 +1,25 @@
+{
+ "id": "a16",
+ "type": "a",
+ "title": "Walking meetings",
+ "lines": [
+  "Instead of sitting around a table, some managers now hold their meetings outdoors while walking.",
+  "They say that people feel more relaxed, speak more openly, and come up with better ideas.",
+  "The method works best with two or three people and a clear question to discuss."
+ ],
+ "t": [
+  [
+   0.4,
+   5.97
+  ],
+  [
+   6.41,
+   11.94
+  ],
+  [
+   12.26,
+   16.81
+  ]
+ ],
+ "dur": 17.2
+}

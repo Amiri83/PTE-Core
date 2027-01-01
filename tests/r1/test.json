@@ -1,0 +1,15 @@
+{
+ "id": "r1",
+ "type": "r",
+ "title": "Sentence 1",
+ "lines": [
+  "The pharmacy closes early on Sundays."
+ ],
+ "t": [
+  [
+   0.4,
+   2.9
+  ]
+ ],
+ "dur": 3.3
+}

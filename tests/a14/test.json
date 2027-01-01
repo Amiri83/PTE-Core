@@ -1,0 +1,25 @@
+{
+ "id": "a14",
+ "type": "a",
+ "title": "Library cards",
+ "lines": [
+  "A library card gives you access to far more than books.",
+  "Members can borrow films, musical instruments, and even garden tools, or book a free meeting room.",
+  "If you have recently moved to the area, bring an envelope with your new address and a piece of identification."
+ ],
+ "t": [
+  [
+   0.4,
+   3.24
+  ],
+  [
+   3.65,
+   9.07
+  ],
+  [
+   9.55,
+   15.27
+  ]
+ ],
+ "dur": 15.8
+}

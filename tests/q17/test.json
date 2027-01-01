@@ -1,0 +1,18 @@
+{
+ "id": "q17",
+ "type": "q",
+ "title": "Question 17",
+ "lines": [
+  "What document do you need to travel to another country?"
+ ],
+ "ans": [
+  "passport"
+ ],
+ "t": [
+  [
+   0.4,
+   3.75
+  ]
+ ],
+ "dur": 4.1
+}

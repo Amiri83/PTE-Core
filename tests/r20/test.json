@@ -1,0 +1,15 @@
+{
+ "id": "r20",
+ "type": "r",
+ "title": "Sentence 20",
+ "lines": [
+  "Our flight was delayed because of the thick fog this morning."
+ ],
+ "t": [
+  [
+   0.4,
+   3.34
+  ]
+ ],
+ "dur": 3.7
+}

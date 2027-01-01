@@ -1,0 +1,27 @@
+{
+ "id": "f3",
+ "type": "f",
+ "title": "A job advertisement",
+ "seg": [
+  "We are looking for a friendly person to ",
+  " our team at the front desk. You will ",
+  " the phone, welcome visitors, and ",
+  " meetings. Previous ",
+  " is helpful, but we provide full training."
+ ],
+ "ans": [
+  "join",
+  "answer",
+  "arrange",
+  "experience"
+ ],
+ "box": [
+  "arrange",
+  "experiment",
+  "experience",
+  "join",
+  "reply",
+  "succeed",
+  "answer"
+ ]
+}

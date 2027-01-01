@@ -1,0 +1,25 @@
+{
+ "id": "a9",
+ "type": "a",
+ "title": "The ferry schedule",
+ "lines": [
+  "Starting next month, the ferry will leave every forty minutes instead of once an hour.",
+  "The company hopes that the new schedule will shorten the long lines that form on summer weekends.",
+  "Passengers who already have tickets do not need to change their reservations."
+ ],
+ "t": [
+  [
+   0.4,
+   5.11
+  ],
+  [
+   5.61,
+   10.84
+  ],
+  [
+   11.28,
+   15.94
+  ]
+ ],
+ "dur": 16.3
+}

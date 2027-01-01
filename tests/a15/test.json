@@ -1,0 +1,25 @@
+{
+ "id": "a15",
+ "type": "a",
+ "title": "Coffee prices",
+ "lines": [
+  "The price of coffee has risen sharply this year because of poor weather in several growing regions.",
+  "Small cafés are affected the most, since they cannot buy beans in large quantities.",
+  "Some owners have raised their prices, while others have decided to reduce their opening hours."
+ ],
+ "t": [
+  [
+   0.4,
+   6.03
+  ],
+  [
+   6.29,
+   11.36
+  ],
+  [
+   11.84,
+   17.3
+  ]
+ ],
+ "dur": 17.8
+}

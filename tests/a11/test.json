@@ -1,0 +1,25 @@
+{
+ "id": "a11",
+ "type": "a",
+ "title": "Drinking water",
+ "lines": [
+  "Most of the world's fresh water is frozen in ice or hidden deep underground.",
+  "Only a small amount flows through rivers and lakes, where we can reach it easily.",
+  "That is why protecting these sources from pollution matters to everyone, not only to people who live nearby."
+ ],
+ "t": [
+  [
+   0.4,
+   5.58
+  ],
+  [
+   5.94,
+   10.93
+  ],
+  [
+   11.25,
+   17.99
+  ]
+ ],
+ "dur": 18.4
+}

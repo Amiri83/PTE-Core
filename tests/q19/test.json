@@ -1,0 +1,20 @@
+{
+ "id": "q19",
+ "type": "q",
+ "title": "Question 19",
+ "lines": [
+  "What do you call the person who serves food in a restaurant?"
+ ],
+ "ans": [
+  "waiter",
+  "waitress",
+  "server"
+ ],
+ "t": [
+  [
+   0.4,
+   3.54
+  ]
+ ],
+ "dur": 3.8
+}

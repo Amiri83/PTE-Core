@@ -1,0 +1,63 @@
+{
+ "id": "l8",
+ "type": "l",
+ "title": "Renting a hall",
+ "kind": "Phone call",
+ "lines": [
+  "Yes, good afternoon, I'm calling to ask about renting the community hall for a birthday party.",
+  "It'll be on the fourteenth of June, and we're expecting about sixty guests.",
+  "Is there a kitchen that we could use, or do we have to bring the food ready?",
+  "I'd also like to know whether chairs and tables are included in the price.",
+  "We'd need the hall from two in the afternoon until about ten at night, and we'd clean it ourselves afterwards.",
+  "And one more thing: is there enough parking, because some of my relatives are coming from quite far away?",
+  "I'd be very grateful if you could call me back today."
+ ],
+ "seg": [
+  "Yes, good afternoon, I'm calling to ask about renting the ",
+  " hall for a birthday party. It'll be on the ",
+  " of June, and we're expecting about sixty guests. Is there a ",
+  " that we could use, or do we have to bring the food ready? I'd also like to know whether chairs and tables are ",
+  " in the price. We'd need the hall from two in the afternoon until about ten at night, and we'd clean it ourselves afterwards. And one more thing: is there enough ",
+  ", because some of my relatives are coming from quite far away? I'd be very ",
+  " if you could call me back today."
+ ],
+ "ans": [
+  "community",
+  "fourteenth",
+  "kitchen",
+  "included",
+  "parking",
+  "grateful"
+ ],
+ "t": [
+  [
+   0.4,
+   5.52
+  ],
+  [
+   5.93,
+   9.88
+  ],
+  [
+   10.13,
+   13.84
+  ],
+  [
+   14.28,
+   17.9
+  ],
+  [
+   18.33,
+   23.9
+  ],
+  [
+   24.28,
+   29.48
+  ],
+  [
+   29.8,
+   32.32
+  ]
+ ],
+ "dur": 32.8
+}

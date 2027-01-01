@@ -1,0 +1,63 @@
+{
+ "id": "l7",
+ "type": "l",
+ "title": "Sleep and memory",
+ "kind": "Short lecture",
+ "lines": [
+  "We often think of sleep as a time when nothing happens, but the brain is actually very busy at night.",
+  "While we sleep, it goes through the events of the day and decides what is important enough to keep.",
+  "In one experiment, students who slept after studying remembered far more than those who stayed awake.",
+  "The two groups had spent exactly the same number of hours with their books.",
+  "Even a short nap seemed to have a positive effect.",
+  "So if you have an exam tomorrow, the best thing you can do tonight is to close your books and go to bed.",
+  "You'll probably achieve more that way."
+ ],
+ "seg": [
+  "We often think of sleep as a time when nothing happens, but the brain is actually very ",
+  " at night. While we sleep, it goes through the events of the day and decides what is ",
+  " enough to keep. In one experiment, students who slept after studying remembered far more than those who stayed ",
+  ". The two groups had spent exactly the same number of hours with their books. Even a short nap seemed to have a ",
+  " effect. So if you have an exam ",
+  ", the best thing you can do tonight is to close your books and go to bed. You'll probably ",
+  " more that way."
+ ],
+ "ans": [
+  "busy",
+  "important",
+  "awake",
+  "positive",
+  "tomorrow",
+  "achieve"
+ ],
+ "t": [
+  [
+   0.4,
+   6.1
+  ],
+  [
+   6.4,
+   11.52
+  ],
+  [
+   11.81,
+   17.42
+  ],
+  [
+   17.88,
+   21.53
+  ],
+  [
+   21.91,
+   24.67
+  ],
+  [
+   25.09,
+   30.64
+  ],
+  [
+   31.09,
+   32.9
+  ]
+ ],
+ "dur": 33.2
+}

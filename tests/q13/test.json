@@ -1,0 +1,19 @@
+{
+ "id": "q13",
+ "type": "q",
+ "title": "Question 13",
+ "lines": [
+  "What do you call your mother's sister?"
+ ],
+ "ans": [
+  "aunt",
+  "auntie"
+ ],
+ "t": [
+  [
+   0.4,
+   2.28
+  ]
+ ],
+ "dur": 2.6
+}

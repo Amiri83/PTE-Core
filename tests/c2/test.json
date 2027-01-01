@@ -1,0 +1,25 @@
+{
+ "id": "c2",
+ "type": "c",
+ "title": "Sleeping under the stars",
+ "lines": [
+  "Sleeping outdoors has become fashionable, and not only among young people with little money. Campgrounds near large cities report that the number of visitors over fifty has doubled in six years. Many of them had never slept in a tent before.",
+  "Scientists at a university in Colorado wanted to know what camping does to the body. They sent a group of volunteers into the mountains for a week without phones or flashlights. At home, the participants had gone to bed after midnight on average. In the mountains, they fell asleep more than two hours earlier, and they woke up with the sun. Tests showed that their internal clocks had moved, and the effect was visible after only one weekend.",
+  "Of course, a tent is not a cure for every sleeping problem. The ground is hard, the nights can be cold, and some participants said they were kept awake by unfamiliar sounds. People with back pain may sleep worse than at home.",
+  "The researchers do not suggest that everyone should move into the forest. They believe that what matters is light: plenty of it in the morning and very little in the evening. Someone who eats breakfast beside a sunny window and turns down the lamps after dinner can get some of the same benefits without leaving the house."
+ ],
+ "q": "Which of these statements are supported by the text?",
+ "o": [
+  "Camping helps people with back pain.",
+  "Changing the light at home can also improve sleep.",
+  "Older people are camping more than before.",
+  "The participants slept longer because the mountains were quiet.",
+  "A few days outdoors can change when people fall asleep."
+ ],
+ "a": [
+  1,
+  2,
+  4
+ ],
+ "why": "Visitors over fifty have doubled, one weekend moved the internal clock, and light at home gives some of the benefits. Back pain may get worse, and strange sounds kept some people awake."
+}

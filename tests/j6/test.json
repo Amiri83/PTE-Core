@@ -1,0 +1,79 @@
+{
+ "id": "j6",
+ "type": "j",
+ "title": "Choosing a used car",
+ "kind": "Consumer programme",
+ "lines": [
+  "If you're thinking about buying a used car this spring, here are a few things I've learned the hard way.",
+  "First of all, never look at a car in the rain.",
+  "Water makes the paint shine, and it hides scratches and small repairs.",
+  "Secondly, ask to start the engine when it's cold.",
+  "If the seller has already warmed it up for you, that might be kindness, or it might be because the car doesn't like to start in the morning.",
+  "People often ask me about the number of kilometres, and yes, it matters, but less than you'd think.",
+  "A car that's done two hundred thousand on the highway can be in better condition than one that's done sixty thousand in the city.",
+  "What matters far more is whether the owner has kept the service records.",
+  "If those are missing, I'd walk away, however nice the seller seems.",
+  "And please, take a friend with you.",
+  "Not because your friend knows about cars, but because it's much harder to make a silly decision when someone's watching."
+ ],
+ "q": "What does the speaker tell buyers to do?",
+ "o": [
+  "Bring a mechanic.",
+  "Start the engine before it is warm.",
+  "Check the service records.",
+  "Look at the car in wet weather.",
+  "Choose the car with the fewest kilometres."
+ ],
+ "a": [
+  1,
+  2
+ ],
+ "why": "The records matter most, and the engine should be cold. Kilometres matter less, rain hides scratches, and the friend does not need to know about cars.",
+ "t": [
+  [
+   0.4,
+   6.25
+  ],
+  [
+   6.69,
+   9.55
+  ],
+  [
+   9.86,
+   14.47
+  ],
+  [
+   14.83,
+   17.9
+  ],
+  [
+   18.38,
+   26.36
+  ],
+  [
+   26.62,
+   32.8
+  ],
+  [
+   33.11,
+   41.26
+  ],
+  [
+   41.73,
+   46.13
+  ],
+  [
+   46.61,
+   50.9
+  ],
+  [
+   51.2,
+   53.44
+  ],
+  [
+   53.86,
+   61.14
+  ]
+ ],
+ "dur": 61.5
+}

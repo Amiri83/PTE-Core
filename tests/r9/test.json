@@ -1,0 +1,15 @@
+{
+ "id": "r9",
+ "type": "r",
+ "title": "Sentence 9",
+ "lines": [
+  "The training session will be held in the main conference room."
+ ],
+ "t": [
+  [
+   0.4,
+   3.64
+  ]
+ ],
+ "dur": 4.0
+}

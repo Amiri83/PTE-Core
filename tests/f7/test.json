@@ -1,0 +1,27 @@
+{
+ "id": "f7",
+ "type": "f",
+ "title": "Making bread",
+ "seg": [
+  "To make simple bread, ",
+  " flour, salt, yeast, and warm water in a large bowl. ",
+  " the bowl with a cloth and leave it overnight. In the morning, ",
+  " the dough into a ball and ",
+  " it in a very hot oven for forty minutes."
+ ],
+ "ans": [
+  "mix",
+  "Cover",
+  "shape",
+  "bake"
+ ],
+ "box": [
+  "boil",
+  "shape",
+  "cover",
+  "fry",
+  "mix",
+  "open",
+  "bake"
+ ]
+}

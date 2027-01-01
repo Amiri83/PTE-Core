@@ -1,0 +1,19 @@
+{
+ "id": "g2",
+ "type": "g",
+ "title": "The umbrella stand",
+ "lines": [
+  "A café owner in Bergen, one of the rainiest cities in Europe, put twenty umbrellas beside his door with a sign: Take one, bring it back when it is dry. Friends told him that they would be gone in a week. Six months later, there were thirty-one. Some people had returned a different umbrella by mistake, but many had simply added one that they did not need. The owner says that the umbrellas have cost him almost nothing and brought him more customers than any advertisement."
+ ],
+ "q": "What is the main point of the text?",
+ "o": [
+  "Advertising is too expensive for cafés.",
+  "It rains too much in Bergen.",
+  "Trusting people can have good results.",
+  "People often take things that are not theirs."
+ ],
+ "a": [
+  2
+ ],
+ "why": "Friends expected theft, but the number of umbrellas grew and so did the customers."
+}

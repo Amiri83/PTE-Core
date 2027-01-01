@@ -1,0 +1,68 @@
+{
+ "id": "l2",
+ "type": "l",
+ "title": "A message from the dentist",
+ "kind": "Voicemail",
+ "lines": [
+  "Hello, this is a message from Oakridge Dental for Daniel Brooks.",
+  "I'm calling about your appointment on Wednesday morning.",
+  "Unfortunately, the dentist is ill, and we have to move it to another day.",
+  "We have a free time next Thursday at half past eleven, or on Friday afternoon.",
+  "Could you please call us back to confirm which one you prefer?",
+  "If you are in pain, let us know, and we'll try to find another dentist who can see you sooner.",
+  "Our office is open until five o'clock.",
+  "We're sorry for the trouble, and thank you for your patience."
+ ],
+ "seg": [
+  "Hello, this is a message from Oakridge Dental for Daniel Brooks. I'm calling about your ",
+  " on Wednesday morning. ",
+  ", the dentist is ill, and we have to move it to another day. We have a free time next Thursday at half past ",
+  ", or on Friday afternoon. Could you please call us back to ",
+  " which one you prefer? If you are in pain, let us know, and we'll try to find another dentist who can see you sooner. Our office is open ",
+  " five o'clock. We're sorry for the trouble, and thank you for your ",
+  "."
+ ],
+ "ans": [
+  "appointment",
+  "Unfortunately",
+  "eleven",
+  "confirm",
+  "until",
+  "patience"
+ ],
+ "t": [
+  [
+   0.4,
+   4.2
+  ],
+  [
+   4.61,
+   7.36
+  ],
+  [
+   7.73,
+   11.91
+  ],
+  [
+   12.28,
+   16.84
+  ],
+  [
+   17.19,
+   20.2
+  ],
+  [
+   20.6,
+   25.85
+  ],
+  [
+   26.13,
+   28.5
+  ],
+  [
+   28.96,
+   31.79
+  ]
+ ],
+ "dur": 32.2
+}

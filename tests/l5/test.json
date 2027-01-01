@@ -1,0 +1,63 @@
+{
+ "id": "l5",
+ "type": "l",
+ "title": "Working from a small town",
+ "kind": "Radio talk",
+ "lines": [
+  "Five years ago, I would never have believed that I could do my job from a village with four hundred people.",
+  "My colleagues are all in Toronto, and I see them twice a month.",
+  "The house costs less than half of what I paid for my old apartment, and there's no traffic at all.",
+  "Of course, it isn't perfect.",
+  "The internet occasionally stops working when there's a storm, and the nearest hospital is an hour away.",
+  "But my neighbours knew my name after a week.",
+  "In the city, that took me eight years."
+ ],
+ "seg": [
+  "Five years ago, I would never have ",
+  " that I could do my job from a village with four hundred people. My ",
+  " are all in Toronto, and I see them twice a month. The house costs less than half of what I paid for my old ",
+  ", and there's no traffic at all. Of course, it isn't perfect. The internet ",
+  " stops working when there's a storm, and the nearest hospital is an hour away. But my ",
+  " knew my name after a week. In the city, that took me eight ",
+  "."
+ ],
+ "ans": [
+  "believed",
+  "colleagues",
+  "apartment",
+  "occasionally",
+  "neighbours",
+  "years"
+ ],
+ "t": [
+  [
+   0.4,
+   6.93
+  ],
+  [
+   7.29,
+   11.39
+  ],
+  [
+   11.81,
+   17.76
+  ],
+  [
+   18.02,
+   19.82
+  ],
+  [
+   20.19,
+   26.46
+  ],
+  [
+   26.91,
+   29.49
+  ],
+  [
+   29.8,
+   31.87
+  ]
+ ],
+ "dur": 32.2
+}

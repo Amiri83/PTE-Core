@@ -1,0 +1,59 @@
+{
+ "id": "b4",
+ "type": "b",
+ "title": "Why we forget names",
+ "seg": [
+  "Almost everyone has met a person at a party and forgotten the name a minute ",
+  ". This does not ",
+  " that you have a poor memory. A name is simply a sound with no ",
+  ", so the brain has nothing to connect it to. If you hear that someone is a baker, ",
+  ", you immediately think of bread, ovens, and early mornings. To remember a name, repeat it aloud and ",
+  " it to a picture or to another person you know."
+ ],
+ "o": [
+  [
+   "late",
+   "after",
+   "later",
+   "next"
+  ],
+  [
+   "say",
+   "mean",
+   "tell",
+   "intend"
+  ],
+  [
+   "purpose",
+   "opinion",
+   "reason",
+   "meaning"
+  ],
+  [
+   "in addition",
+   "for example",
+   "as a result",
+   "on the other hand"
+  ],
+  [
+   "mix",
+   "link",
+   "count",
+   "explain"
+  ]
+ ],
+ "ans": [
+  "later",
+  "mean",
+  "meaning",
+  "on the other hand",
+  "link"
+ ],
+ "why": [
+  "A minute later. After needs something behind it.",
+  "Something means that. People say or tell.",
+  "The brain cannot connect it because it means nothing.",
+  "Names and jobs are contrasted.",
+  "You link one thing to another."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "b9",
+ "type": "b",
+ "title": "A small theatre",
+ "seg": [
+  "The Harbour Theatre has only sixty seats, yet tickets are usually sold ",
+  " within hours. The building was once a fish market, and visitors say you can still smell the sea when it ",
+  ". Actors enjoy performing there because they can see every face in the ",
+  ". Last year, the owners were ",
+  " a large sum for the land, but they refused. They ",
+  " keep the theatre small than see it replaced by an office tower."
+ ],
+ "o": [
+  [
+   "off",
+   "out",
+   "up",
+   "away"
+  ],
+  [
+   "will rain",
+   "rains",
+   "raining",
+   "rain"
+  ],
+  [
+   "spectator",
+   "audience",
+   "crowded",
+   "viewers'"
+  ],
+  [
+   "offered",
+   "explained",
+   "suggested",
+   "recommended"
+  ],
+  [
+   "prefer",
+   "had better",
+   "would like",
+   "would rather"
+  ]
+ ],
+ "ans": [
+  "out",
+  "rains",
+  "audience",
+  "offered",
+  "would rather"
+ ],
+ "why": [
+  "Sold out: no tickets are left.",
+  "After when, use the present: when it rains.",
+  "The people watching a play are the audience.",
+  "Someone is offered money.",
+  "Would rather + verb… than."
+ ]
+}

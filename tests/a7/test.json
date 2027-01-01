@@ -1,0 +1,25 @@
+{
+ "id": "a7",
+ "type": "a",
+ "title": "Winter tires",
+ "lines": [
+  "Winter tires are made from a softer type of rubber that stays flexible in cold weather.",
+  "This helps a car stop more quickly on snow and ice.",
+  "Mechanics recommend changing your tires when the temperature regularly drops below seven degrees, even if there is no snow yet."
+ ],
+ "t": [
+  [
+   0.4,
+   5.88
+  ],
+  [
+   6.32,
+   9.5
+  ],
+  [
+   9.99,
+   18.42
+  ]
+ ],
+ "dur": 18.8
+}

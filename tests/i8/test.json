@@ -1,0 +1,57 @@
+{
+ "id": "i8",
+ "type": "i",
+ "title": "Plan of a community centre",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">Ground floor of the community centre</text><rect x=\"40\" y=\"60\" width=\"560\" height=\"320\" rx=\"0\" fill=\"#fff\" stroke=\"#1a2725\"/><rect x=\"40\" y=\"60\" width=\"190\" height=\"130\" rx=\"3\" fill=\"#dff1ec\" stroke=\"#536661\"/><text x=\"135\" y=\"130\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Library</text><rect x=\"230\" y=\"60\" width=\"160\" height=\"130\" rx=\"3\" fill=\"#dbe5f3\" stroke=\"#536661\"/><text x=\"310\" y=\"121\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Computer</text><text x=\"310\" y=\"139\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">room</text><rect x=\"390\" y=\"60\" width=\"210\" height=\"130\" rx=\"3\" fill=\"#fff3d1\" stroke=\"#536661\"/><text x=\"495\" y=\"130\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Café</text><rect x=\"40\" y=\"240\" width=\"260\" height=\"140\" rx=\"3\" fill=\"#cfe5c4\" stroke=\"#536661\"/><text x=\"170\" y=\"315\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Sports hall</text><rect x=\"400\" y=\"240\" width=\"200\" height=\"140\" rx=\"3\" fill=\"#9cc7e0\" stroke=\"#536661\"/><text x=\"500\" y=\"306\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Swimming</text><text x=\"500\" y=\"324\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">pool</text><text x=\"190\" y=\"220\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Corridor</text><text x=\"350\" y=\"330\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Reception</text><rect x=\"325\" y=\"374\" width=\"50\" height=\"12\" rx=\"0\" fill=\"#b4483c\" stroke=\"none\"/><text x=\"350\" y=\"406\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Entrance</text></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "plan",
+    "centre",
+    "center",
+    "floor"
+   ]
+  },
+  {
+   "t": "The entrance or reception",
+   "k": [
+    "entrance",
+    "reception"
+   ]
+  },
+  {
+   "t": "The sports rooms",
+   "k": [
+    "sport",
+    "pool",
+    "swim"
+   ]
+  },
+  {
+   "t": "The quiet rooms or the café",
+   "k": [
+    "library",
+    "computer",
+    "café",
+    "cafe"
+   ]
+  },
+  {
+   "t": "You say where things are",
+   "k": [
+    "left",
+    "right",
+    "north",
+    "south",
+    "next to",
+    "behind",
+    "top",
+    "opposite",
+    "between",
+    "corridor"
+   ]
+  }
+ ],
+ "model": "This plan shows the ground floor of a community centre. When you come in through the entrance, you reach the reception. The sports hall is on the left, and the swimming pool is on the right. Across the corridor, there is a library, a computer room, and a café. The sports hall is the largest room. Overall, the building offers something for both active and quiet visitors."
+}

@@ -1,0 +1,56 @@
+{
+ "id": "i6",
+ "type": "i",
+ "title": "Gym membership",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">Membership at the Riverside Gym</text><rect x=\"40\" y=\"60\" width=\"560\" height=\"50\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"110\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\"></text><text x=\"250\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">Basic</text><text x=\"390\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">Standard</text><text x=\"530\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">Premium</text><rect x=\"40\" y=\"110\" width=\"560\" height=\"54\" rx=\"0\" fill=\"#fff\" stroke=\"#bfcec9\"/><text x=\"110\" y=\"142\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1a2725\">Price per month</text><text x=\"250\" y=\"142\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">$25</text><text x=\"390\" y=\"142\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">$40</text><text x=\"530\" y=\"142\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">$65</text><rect x=\"40\" y=\"164\" width=\"560\" height=\"54\" rx=\"0\" fill=\"#f2f6f4\" stroke=\"#bfcec9\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1a2725\">Gym</text><text x=\"250\" y=\"196\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">Yes</text><text x=\"390\" y=\"196\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">Yes</text><text x=\"530\" y=\"196\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">Yes</text><rect x=\"40\" y=\"218\" width=\"560\" height=\"54\" rx=\"0\" fill=\"#fff\" stroke=\"#bfcec9\"/><text x=\"110\" y=\"250\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1a2725\">Classes</text><text x=\"250\" y=\"250\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">No</text><text x=\"390\" y=\"250\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">4 a month</text><text x=\"530\" y=\"250\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">Unlimited</text><rect x=\"40\" y=\"272\" width=\"560\" height=\"54\" rx=\"0\" fill=\"#f2f6f4\" stroke=\"#bfcec9\"/><text x=\"110\" y=\"304\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1a2725\">Swimming pool</text><text x=\"250\" y=\"304\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">No</text><text x=\"390\" y=\"304\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">Yes</text><text x=\"530\" y=\"304\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">Yes</text><rect x=\"40\" y=\"326\" width=\"560\" height=\"54\" rx=\"0\" fill=\"#fff\" stroke=\"#bfcec9\"/><text x=\"110\" y=\"358\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1a2725\">Personal trainer</text><text x=\"250\" y=\"358\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">No</text><text x=\"390\" y=\"358\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">No</text><text x=\"530\" y=\"358\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1a2725\">Once a month</text></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "gym",
+    "member"
+   ]
+  },
+  {
+   "t": "The cheapest option",
+   "k": [
+    "basic",
+    "twenty-five",
+    "25",
+    "cheap"
+   ]
+  },
+  {
+   "t": "The middle option",
+   "k": [
+    "standard",
+    "forty",
+    "40",
+    "pool",
+    "four"
+   ]
+  },
+  {
+   "t": "The most expensive option",
+   "k": [
+    "premium",
+    "sixty-five",
+    "65",
+    "trainer",
+    "unlimited"
+   ]
+  },
+  {
+   "t": "You compare or conclude",
+   "k": [
+    "overall",
+    "depend",
+    "conclusion",
+    "more you pay",
+    "expensive",
+    "difference"
+   ]
+  }
+ ],
+ "model": "This table compares three types of membership at the Riverside Gym. The basic membership costs twenty-five dollars a month and includes only the gym. The standard one costs forty dollars and adds the pool and four classes. The premium membership is the most expensive, at sixty-five dollars, but it includes unlimited classes and a personal trainer. Overall, the more you pay, the more services you get."
+}
