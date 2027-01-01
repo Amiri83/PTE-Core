@@ -18,6 +18,7 @@ import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
+import java.io.OutputStream;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import org.json.JSONObject;
@@ -54,6 +55,20 @@ public class Main extends Activity {
         });
         setContentView(web);
         web.loadUrl("file:///android_asset/index.html");
+    }
+
+    private String pending;
+
+    @Override
+    protected void onActivityResult(int request, int result, Intent data) {
+        super.onActivityResult(request, result, data);
+        if (request != 2) return;
+        boolean ok = false;
+        if (result == RESULT_OK && data != null && data.getData() != null && pending != null) {
+            try (OutputStream out = getContentResolver().openOutputStream(data.getData())) { out.write(pending.getBytes("UTF-8")); ok = true; } catch (Exception e) { /* told below */ }
+        }
+        pending = null;
+        tell("file", ok ? "done" : "failed", "");
     }
 
     private PermissionRequest waiting;
@@ -110,6 +125,29 @@ public class Main extends Activity {
         public void open(String url) {
             if (!url.startsWith("https://github.com/")) return;
             try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); } catch (Exception e) { /* no browser */ }
+        }
+
+        /** Sends the progress to pc.py on the user's computer and gives the page its answer. */
+        @JavascriptInterface
+        public void pc(final String address, final String code, final String body) {
+            worker.execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        String[] r = Packs.post(address, code, body);
+                        tell("pc", "done", new JSONObject().put("status", Integer.parseInt(r[0])).put("body", r[1]));
+                    } catch (Exception e) { tell("pc", "failed", e.getMessage()); }
+                }
+            });
+        }
+
+        /** Asks where to save a text file. */
+        @JavascriptInterface
+        public void saveText(String name, String text) {
+            pending = text;
+            try {
+                startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain").putExtra(Intent.EXTRA_TITLE, name), 2);
+            } catch (Exception e) { tell("file", "failed", ""); }
         }
 
         @JavascriptInterface

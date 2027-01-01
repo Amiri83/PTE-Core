@@ -101,6 +101,30 @@ class Packs {
         }
     }
 
+    /** Posts the progress to pc.py in the home network. Returns the status and the answer. */
+    static String[] post(String address, String code, String body) throws IOException {
+        if (!address.matches("[A-Za-z0-9_.-]{1,100}:[0-9]{2,5}") || !code.matches("[a-z0-9]{1,40}")) throw new IOException("bad address");
+        HttpURLConnection c = (HttpURLConnection) new URL("http://" + address + "/api/sync").openConnection();
+        c.setConnectTimeout(4000);
+        c.setReadTimeout(20000);
+        try {
+            byte[] b = body.getBytes("UTF-8");
+            c.setRequestMethod("POST");
+            c.setDoOutput(true);
+            c.setRequestProperty("X-Code", code);
+            c.setRequestProperty("Content-Type", "application/json");
+            c.setFixedLengthStreamingMode(b.length);
+            try (OutputStream out = c.getOutputStream()) { out.write(b); }
+            int status = c.getResponseCode();
+            if (status != 200) return new String[]{String.valueOf(status), ""};
+            ByteArrayOutputStream out = new ByteArrayOutputStream();
+            try (InputStream in = c.getInputStream()) { copy(in, out, null, null); }
+            return new String[]{"200", out.toString("UTF-8")};
+        } finally {
+            c.disconnect();
+        }
+    }
+
     private static void copy(InputStream in, OutputStream out, MessageDigest md, Progress p) throws IOException {
         byte[] b = new byte[65536];
         long done = 0, told = 0;

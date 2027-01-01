@@ -33,7 +33,7 @@ CASES = [  # sentence, typed, points, of
 import subprocess; subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-t', '6', '-i', 'tests/a1/a1_0.mp3', '-af', 'apad=pad_dur=6', '-ar', '48000', '-c:a', 'pcm_s16le', '/tmp/mic.wav'], check=True)
 with sync_playwright() as p:
     b = p.chromium.launch(channel='chrome', args=['--autoplay-policy=no-user-gesture-required', '--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream', '--use-file-for-fake-audio-capture=' + os.path.abspath('/tmp/mic.wav')]); c = b.new_context(viewport=dict(width=390, height=800)); c.add_init_script(SKIP); g = c.new_page()
-    errs = []; g.on('pageerror', lambda e: errs.append(str(e))); g.on('response', lambda r: r.status >= 400 and 'favicon' not in r.url and errs.append(r.url))
+    errs = []; g.on('pageerror', lambda e: errs.append(str(e))); g.on('response', lambda r: r.status >= 400 and 'favicon' not in r.url and 'api/info' not in r.url and errs.append(r.url))
     def shot(n):
         if out: os.makedirs(out, exist_ok=True); g.screenshot(path=f'{out}/{n}.png', full_page=True)
     g.goto(f'http://127.0.0.1:{srv.server_port}/'); shot('home')

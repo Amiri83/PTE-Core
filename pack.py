@@ -32,6 +32,6 @@ for t, name in KINDS.items():
 j = json.dumps(dict(v=int(time.time()), min=MIN_APP, sets=S, packs=packs), ensure_ascii=False, separators=(',', ':'))
 open('dist/data.json', 'w', encoding='utf-8').write(j); open('assets/data.js', 'w', encoding='utf-8').write('const BUNDLED=' + j + ';\n')
 open('assets/words.js', 'w').write('const WORDS=' + json.dumps(open('words.txt').read().strip()) + ';\n')
-shutil.copytree('assets', 'site', dirs_exist_ok=True); open('site/.nojekyll', 'w').close()
+shutil.copytree('assets', 'site', dirs_exist_ok=True); shutil.copy('pc.py', 'site/pc.py'); open('site/.nojekyll', 'w').close()
 q = '?' + hashlib.sha256(j.encode()).hexdigest()[:10]; h = open('site/index.html', encoding='utf-8').read(); open('site/index.html', 'w', encoding='utf-8').write(h.replace('src="data.js"', f'src="data.js{q}"').replace('src="tasks.js"', f'src="tasks.js?{hashlib.sha256(open("assets/tasks.js", "rb").read()).hexdigest()[:10]}"'))
 print(len(S), 'tests', round(sum(p['size'] for p in packs) / 1e6, 1), 'MB')

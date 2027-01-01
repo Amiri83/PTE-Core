@@ -3,7 +3,7 @@
 Practice for all 19 PTE Core tasks, a spelling trainer, and an exam mode: a website and an offline Android app. All texts, recordings and pictures are original.
 
 - **Web:** https://amiri83.github.io/PTE-Core/
-- **Android:** https://github.com/Amiri83/PTE-Core/raw/apk/core-practice.apk
+- **Android:** https://github.com/Amiri83/PTE-Core/raw/apk/core-practice-2.1.apk
 
 Not affiliated with Pearson. No official test material, name or logo is used in the app.
 
@@ -32,6 +32,17 @@ Not affiliated with Pearson. No official test material, name or logo is used in 
 
 Numbers, order and scoring follow Pearson's [2026 score guide](https://www.pearsonpte.com/content/dam/ELL/pte/pearsonpte/pdfs/PTE-Core-Score-Guide-2026.pdf) and test format pages ([Part 1](https://www.pearsonpte.com/pte-core/test-format/speaking-writing/), [Part 2](https://www.pearsonpte.com/pte-core/test-format/reading.html), [Part 3](https://www.pearsonpte.com/pte-core/test-format/listening/)).
 
+## On an Ubuntu computer
+Installs or updates it in `~/core-practice` and starts it. Only Python 3 is needed.
+```
+mkdir -p ~/core-practice && curl -fL https://github.com/Amiri83/PTE-Core/archive/refs/heads/gh-pages.tar.gz | tar xz --strip-components=1 -C ~/core-practice && python3 ~/core-practice/pc.py --install
+```
+Later, open "Core Practice" in the applications menu or run `python3 ~/core-practice/pc.py`. It opens http://localhost:8765 and works offline.
+
+- **Database:** `~/.local/share/core-practice/progress.db` (SQLite; table `answers`, one row per answer). Updates do not touch it.
+- **Phone:** with both on the same Wi-Fi, open Progress in the phone app and type the address and code that `pc.py` shows. After that it syncs when the app opens and after each session, while `pc.py` is running. If it cannot connect: `sudo ufw allow 8765/tcp`. The connection is not encrypted, so use it only in a network you trust. `--local` switches phone access off.
+- **Mistakes as text:** My dictation mistakes, "Save my mistakes as a text file".
+
 ## Exam mode
 The full test or one part. Questions are drawn at random, least practised first. Recordings play once, there is no way back, and feedback comes at the end.
 
@@ -54,6 +65,7 @@ Edit `tests/<id>/test.json` on GitHub and commit to `main`. The website and the 
 - `content/`: the texts. `tts.py`: checks and records them. `pack.py`: builds `assets/`, `dist/` and `site/`
 - `assets/index.html`: the shell, progress, and the s, e and d tasks. `assets/tasks.js`: all other tasks, spelling and exam mode. `words.txt`: spelling list, common words first (SCOWL, from the Debian wordlist packages)
 - `android/`: WebView shell and downloader. `build.sh`: builds the APK without Gradle
+- `pc.py`: the local server with the SQLite database. `check_pc.py`: tests it
 - `check.py`: tests the page in a browser
 - Branches: `main` source, `packs` updates for the app, `gh-pages` website, `apk` latest APK
 
