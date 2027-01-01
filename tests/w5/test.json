@@ -1,0 +1,42 @@
+{
+ "id": "w5",
+ "type": "w",
+ "title": "The value of boredom",
+ "lines": [
+  "Most of us reach for our phones as soon as we have nothing to do. We check messages in elevators, at bus stops, and even between two scenes of a film. Psychologists warn that by avoiding boredom completely, we may be losing something useful.",
+  "In one experiment, a group of people spent fifteen minutes copying numbers from a telephone book. Afterwards, they were asked to think of as many uses as possible for a paper cup. They produced more ideas, and more original ones, than people who had gone straight to the creative task. When the mind is not busy, it begins to wander, and it connects memories and thoughts in new ways.",
+  "This does not mean that people should be bored all day. Boredom that lasts for weeks, for example in a dull job, can lead to poor health. But short empty moments are valuable. Experts suggest leaving the phone at home during a walk, and letting children find their own games instead of filling every hour with activities."
+ ],
+ "points": [
+  {
+   "t": "People avoid boredom with phones",
+   "k": [
+    "phone",
+    "avoid",
+    "device",
+    "screen"
+   ]
+  },
+  {
+   "t": "Short boredom makes people more creative",
+   "k": [
+    "creativ",
+    "idea",
+    "original",
+    "imagin"
+   ]
+  },
+  {
+   "t": "Leave some empty time",
+   "k": [
+    "short",
+    "empty",
+    "walk",
+    "child",
+    "free",
+    "moment"
+   ]
+  }
+ ],
+ "model": "Although people avoid boredom by using their phones, psychologists have found that short periods with nothing to do let the mind wander and make us more creative, so we should leave some empty time in our day."
+}

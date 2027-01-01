@@ -1,0 +1,19 @@
+{
+ "id": "q21",
+ "type": "q",
+ "title": "Question 21",
+ "lines": [
+  "What machine do you use to wash dirty clothes?"
+ ],
+ "ans": [
+  "washing machine",
+  "washer"
+ ],
+ "t": [
+  [
+   0.4,
+   2.81
+  ]
+ ],
+ "dur": 3.3
+}

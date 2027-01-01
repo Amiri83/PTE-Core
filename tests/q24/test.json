@@ -1,0 +1,18 @@
+{
+ "id": "q24",
+ "type": "q",
+ "title": "Question 24",
+ "lines": [
+  "Which room in a house is used for cooking?"
+ ],
+ "ans": [
+  "kitchen"
+ ],
+ "t": [
+  [
+   0.4,
+   2.58
+  ]
+ ],
+ "dur": 2.8
+}

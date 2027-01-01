@@ -1,0 +1,58 @@
+{
+ "id": "t7",
+ "type": "t",
+ "title": "A lost bag",
+ "lines": [
+  "You left your backpack on a city bus this morning. It is dark green, and it has your laptop and a notebook inside. You call the lost and found office. What do you say?"
+ ],
+ "points": [
+  {
+   "t": "You say what you lost and where",
+   "k": [
+    "backpack",
+    "bag",
+    "lost",
+    "left"
+   ]
+  },
+  {
+   "t": "You give the time or the bus",
+   "k": [
+    "bus",
+    "morning",
+    "number",
+    "route",
+    "eight",
+    "nine"
+   ]
+  },
+  {
+   "t": "You describe the bag",
+   "k": [
+    "green",
+    "laptop",
+    "notebook",
+    "dark"
+   ]
+  },
+  {
+   "t": "You ask what to do next",
+   "k": [
+    "could you",
+    "can you",
+    "call me",
+    "check",
+    "found",
+    "pick"
+   ]
+  }
+ ],
+ "model": "Good afternoon. I left my backpack on a bus this morning, and I'm hoping someone has handed it in. It was the number twelve bus, at around half past eight, going downtown. The bag is dark green, and there's a laptop and a black notebook inside. Could you check whether you have it? If not, may I leave my phone number, so you can call me if it turns up?",
+ "t": [
+  [
+   0.4,
+   11.02
+  ]
+ ],
+ "dur": 11.5
+}

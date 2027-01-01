@@ -1,0 +1,20 @@
+{
+ "id": "o1",
+ "type": "o",
+ "title": "The sandwich",
+ "lines": [
+  "The sandwich is named after an English lord who lived in the eighteenth century.",
+  "According to the story, he loved playing cards and did not want to leave the table to eat.",
+  "One evening, he therefore asked his servant to bring him some meat between two slices of bread.",
+  "The other players liked the idea and began to order the same as Sandwich.",
+  "Within a few years, the new meal was being sold all over London."
+ ],
+ "mix": [
+  0,
+  3,
+  1,
+  4,
+  2
+ ],
+ "why": "He needs the lord before it. Therefore gives the result of not leaving the table. The same refers to the meat and bread. The new meal sums it up."
+}

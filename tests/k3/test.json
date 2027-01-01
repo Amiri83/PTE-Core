@@ -1,0 +1,62 @@
+{
+ "id": "k3",
+ "type": "k",
+ "title": "Birds in winter",
+ "kind": "Nature programme",
+ "lines": [
+  "Every autumn, listeners write to ask me whether they should feed the birds in their garden.",
+  "Some people worry that the birds will become lazy and forget how to find food.",
+  "There's really no sign of that.",
+  "Studies show that even birds with a full feeder nearby get most of their food from nature.",
+  "What can be a problem is a dirty feeder.",
+  "When many birds eat in the same place, diseases spread quickly.",
+  "So by all means, put out some seeds, especially when there's snow on the ground.",
+  "But wash the feeder with hot water every week, and if you can't do that, it's better not to have one at all."
+ ],
+ "q": "Choose the paragraph that best summarizes the recording.",
+ "o": [
+  "Feeding birds is dangerous because diseases spread, and people should stop doing it.",
+  "Birds need more food in autumn than in winter, and hot water helps them to drink.",
+  "Feeding birds does not make them dependent, but feeders must be cleaned regularly to prevent disease.",
+  "Birds that are fed in gardens stop looking for food in nature, so people should only feed them in the snow."
+ ],
+ "a": [
+  2
+ ],
+ "why": "Two points: birds do not become lazy, and a clean feeder is essential.",
+ "t": [
+  [
+   0.4,
+   4.65
+  ],
+  [
+   5.12,
+   9.41
+  ],
+  [
+   9.84,
+   11.59
+  ],
+  [
+   11.85,
+   16.84
+  ],
+  [
+   17.1,
+   19.23
+  ],
+  [
+   19.61,
+   22.86
+  ],
+  [
+   23.23,
+   27.48
+  ],
+  [
+   27.81,
+   33.21
+  ]
+ ],
+ "dur": 33.6
+}

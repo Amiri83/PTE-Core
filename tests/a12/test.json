@@ -1,0 +1,25 @@
+{
+ "id": "a12",
+ "type": "a",
+ "title": "First job interviews",
+ "lines": [
+  "Before a job interview, read about the company and think of two or three questions to ask.",
+  "Arrive ten minutes early, switch off your phone, and greet everyone politely.",
+  "Afterwards, send a short message to thank the interviewer for the time they spent with you."
+ ],
+ "t": [
+  [
+   0.4,
+   5.16
+  ],
+  [
+   5.53,
+   9.69
+  ],
+  [
+   9.97,
+   14.56
+  ]
+ ],
+ "dur": 14.9
+}

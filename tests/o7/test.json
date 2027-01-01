@@ -1,0 +1,20 @@
+{
+ "id": "o7",
+ "type": "o",
+ "title": "The meeting room",
+ "lines": [
+  "Several employees have complained that they can never find a free meeting room.",
+  "We looked at the booking system and discovered the reason.",
+  "Almost one third of the reserved rooms were empty, because people had forgotten to cancel.",
+  "From next week, a room will therefore be released if nobody arrives within ten minutes.",
+  "We hope that this small change will solve the problem."
+ ],
+ "mix": [
+  4,
+  2,
+  0,
+  3,
+  1
+ ],
+ "why": "The reason is the next sentence: empty rooms. Therefore introduces the new rule. This small change refers to it."
+}

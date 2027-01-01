@@ -1,0 +1,60 @@
+{
+ "id": "t8",
+ "type": "t",
+ "title": "Advice for a friend",
+ "lines": [
+  "Your friend wants to improve his English quickly because he has a job interview in two months. He only studies grammar books at home and never speaks to anyone. He asks you for advice. What do you say?"
+ ],
+ "points": [
+  {
+   "t": "You react to his situation",
+   "k": [
+    "interview",
+    "great",
+    "understand",
+    "two months",
+    "good"
+   ]
+  },
+  {
+   "t": "You say speaking matters",
+   "k": [
+    "speak",
+    "talk",
+    "conversation",
+    "practi"
+   ]
+  },
+  {
+   "t": "You suggest something concrete",
+   "k": [
+    "group",
+    "class",
+    "partner",
+    "podcast",
+    "library",
+    "record",
+    "volunteer"
+   ]
+  },
+  {
+   "t": "You encourage him or offer help",
+   "k": [
+    "help",
+    "can do",
+    "don't worry",
+    "together",
+    "confident",
+    "luck"
+   ]
+  }
+ ],
+ "model": "Two months is enough time to make real progress, but I think you should change the way you study. Grammar books are useful, but you need to speak every day. The library has a free conversation group on Tuesdays, so why don't you join it? You could also record yourself answering common interview questions. If you like, we can practise together on weekends. You can do it.",
+ "t": [
+  [
+   0.4,
+   12.65
+  ]
+ ],
+ "dur": 12.9
+}

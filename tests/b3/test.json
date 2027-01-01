@@ -1,0 +1,59 @@
+{
+ "id": "b3",
+ "type": "b",
+ "title": "A message to residents",
+ "seg": [
+  "Please be advised that the water will be ",
+  " off on Tuesday between 9 a.m. and 1 p.m. so that an old pipe can be ",
+  ". We recommend that you fill a few bottles ",
+  " advance. When the water returns, it may look brown for a short time. This is not ",
+  ", and it will disappear if you let the tap run for a few minutes. We ",
+  " for any inconvenience."
+ ],
+ "o": [
+  [
+   "put",
+   "turned",
+   "taken",
+   "made"
+  ],
+  [
+   "replaced",
+   "replaces",
+   "replacing",
+   "replace"
+  ],
+  [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  [
+   "harmless",
+   "harmful",
+   "harming",
+   "harmed"
+  ],
+  [
+   "sorry",
+   "apologize",
+   "regret",
+   "excuse"
+  ]
+ ],
+ "ans": [
+  "turned",
+  "replaced",
+  "in",
+  "harmful",
+  "apologize"
+ ],
+ "why": [
+  "Turn off is the phrase for water, lights, and machines.",
+  "Can be + third form: can be replaced.",
+  "The expression is in advance.",
+  "It disappears by itself, so it is not harmful.",
+  "Only apologize is followed by for here."
+ ]
+}

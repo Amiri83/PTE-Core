@@ -1,0 +1,45 @@
+{
+ "id": "w4",
+ "type": "w",
+ "title": "Cities without cars",
+ "lines": [
+  "A growing number of cities are closing parts of their centres to private cars. Shop owners are often the first to complain, because they fear that customers will stay away. In practice, the opposite usually happens. When streets are quieter and safer, people walk more slowly, stop more often, and spend more money in local stores and cafés.",
+  "The air also becomes cleaner. In one Spanish city that removed most traffic from its centre twenty years ago, pollution fell by more than half, and several thousand new residents moved in. Parents let their children walk to school alone.",
+  "The change is not simple, however. People with disabilities, delivery drivers, and emergency services still need access, and residents outside the centre need reliable buses or trains. Cities that closed streets without improving public transport first faced strong protests. Planners therefore suggest starting with one street on weekends, listening to residents, and expanding the area step by step."
+ ],
+ "points": [
+  {
+   "t": "Closing centres to cars helps shops",
+   "k": [
+    "shop",
+    "business",
+    "store",
+    "spend",
+    "customer"
+   ]
+  },
+  {
+   "t": "The air is cleaner or streets safer",
+   "k": [
+    "air",
+    "pollut",
+    "clean",
+    "safe",
+    "quiet"
+   ]
+  },
+  {
+   "t": "Public transport and gradual change are needed",
+   "k": [
+    "transport",
+    "transit",
+    "bus",
+    "step",
+    "gradual",
+    "access",
+    "slow"
+   ]
+  }
+ ],
+ "model": "Closing city centres to cars usually brings cleaner air, safer streets, and more business for local shops, but it works only if cities keep access for those who need it, improve public transport, and introduce changes gradually."
+}

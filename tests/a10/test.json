@@ -1,0 +1,25 @@
+{
+ "id": "a10",
+ "type": "a",
+ "title": "Repair cafés",
+ "lines": [
+  "At a repair café, neighbours bring broken lamps, bicycles, and toasters, and volunteers help to fix them.",
+  "Nobody pays for the work, although small donations are welcome.",
+  "Organizers say that the events save money, reduce waste, and give people a good reason to talk to one another."
+ ],
+ "t": [
+  [
+   0.4,
+   7.16
+  ],
+  [
+   7.42,
+   11.19
+  ],
+  [
+   11.69,
+   18.47
+  ]
+ ],
+ "dur": 18.8
+}

@@ -1,0 +1,27 @@
+{
+ "id": "f12",
+ "type": "f",
+ "title": "A healthy back",
+ "seg": [
+  "Sitting at a desk all day can ",
+  " back pain. Your feet should be ",
+  " on the floor, and the top of the screen should be at eye ",
+  ". Most importantly, stand up and move at least ",
+  " an hour."
+ ],
+ "ans": [
+  "cause",
+  "flat",
+  "level",
+  "once"
+ ],
+ "box": [
+  "result",
+  "once",
+  "one",
+  "flat",
+  "height",
+  "level",
+  "cause"
+ ]
+}

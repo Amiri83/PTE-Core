@@ -1,0 +1,15 @@
+{
+ "id": "r2",
+ "type": "r",
+ "title": "Sentence 2",
+ "lines": [
+  "Could you tell me where the nearest bus stop is?"
+ ],
+ "t": [
+  [
+   0.4,
+   2.58
+  ]
+ ],
+ "dur": 3.0
+}

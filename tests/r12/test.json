@@ -1,0 +1,15 @@
+{
+ "id": "r12",
+ "type": "r",
+ "title": "Sentence 12",
+ "lines": [
+  "The swimming pool will be closed for repairs until the end of March."
+ ],
+ "t": [
+  [
+   0.4,
+   3.96
+  ]
+ ],
+ "dur": 4.3
+}

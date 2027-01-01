@@ -1,0 +1,20 @@
+{
+ "id": "o6",
+ "type": "o",
+ "title": "Why leaves change colour",
+ "lines": [
+  "In summer, leaves are green because they contain a substance that turns sunlight into food.",
+  "As the days become shorter, the tree stops producing this substance.",
+  "The green then slowly fades, and other colours become visible.",
+  "These yellow and orange tones were actually there all the time, hidden under the green.",
+  "Finally, the tree closes the connection to each leaf, and it falls."
+ ],
+ "mix": [
+  0,
+  2,
+  4,
+  1,
+  3
+ ],
+ "why": "This substance needs the first sentence. The green then fades. These tones are the other colours. Finally ends the process."
+}

@@ -1,0 +1,30 @@
+{
+ "id": "a17",
+ "type": "a",
+ "title": "Returning a purchase",
+ "lines": [
+  "Items can be returned within thirty days if they have not been used.",
+  "Please bring the original receipt and the card you paid with.",
+  "Clothing must still have its labels attached.",
+  "Refunds usually appear in your account within five working days, depending on your bank."
+ ],
+ "t": [
+  [
+   0.4,
+   5.01
+  ],
+  [
+   5.34,
+   9.16
+  ],
+  [
+   9.54,
+   12.46
+  ],
+  [
+   12.79,
+   18.46
+  ]
+ ],
+ "dur": 18.8
+}

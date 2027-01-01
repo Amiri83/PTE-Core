@@ -1,0 +1,57 @@
+{
+ "id": "k6",
+ "type": "k",
+ "title": "The repair bill",
+ "kind": "Customer call",
+ "lines": [
+  "Hello, my name's Robert Ellis, and I'm calling about the bill for my washing machine.",
+  "Your technician came on Monday, and I have to say he was excellent, very polite, and the machine works perfectly again.",
+  "Before he came, I was told on the phone that the visit would cost ninety dollars, including the first hour.",
+  "He was only here for forty minutes.",
+  "But the bill I received this morning says a hundred and sixty-five.",
+  "I'm sure it's just a misunderstanding, and I'm happy to pay what we agreed.",
+  "Could somebody please look into it and send me a new one?"
+ ],
+ "q": "Choose the paragraph that best summarizes the recording.",
+ "o": [
+  "The caller refuses to pay because the technician stayed for only forty minutes.",
+  "The caller wants to thank the company and book another visit for ninety dollars.",
+  "The caller was charged more than the price he was given and asks for a corrected bill.",
+  "The caller is unhappy with the technician and wants the machine to be repaired again."
+ ],
+ "a": [
+  2
+ ],
+ "why": "The work was excellent. Only the amount is wrong, and he asks for a new bill.",
+ "t": [
+  [
+   0.4,
+   5.73
+  ],
+  [
+   6.01,
+   13.45
+  ],
+  [
+   13.76,
+   20.67
+  ],
+  [
+   21.1,
+   23.6
+  ],
+  [
+   23.87,
+   28.32
+  ],
+  [
+   28.63,
+   33.3
+  ],
+  [
+   33.69,
+   37.11
+  ]
+ ],
+ "dur": 37.5
+}

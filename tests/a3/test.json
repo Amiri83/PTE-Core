@@ -1,0 +1,25 @@
+{
+ "id": "a3",
+ "type": "a",
+ "title": "Moving day",
+ "lines": [
+  "Moving to a new apartment is easier when you plan ahead.",
+  "Start packing the things you rarely use about three weeks before the move.",
+  "Label every box with the room it belongs to, and keep important documents, medicine, and a change of clothes in a separate bag."
+ ],
+ "t": [
+  [
+   0.4,
+   3.77
+  ],
+  [
+   4.06,
+   8.11
+  ],
+  [
+   8.52,
+   16.5
+  ]
+ ],
+ "dur": 16.9
+}

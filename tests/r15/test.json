@@ -1,0 +1,15 @@
+{
+ "id": "r15",
+ "type": "r",
+ "title": "Sentence 15",
+ "lines": [
+  "The manager asked everyone to arrive fifteen minutes early tomorrow."
+ ],
+ "t": [
+  [
+   0.4,
+   4.07
+  ]
+ ],
+ "dur": 4.5
+}

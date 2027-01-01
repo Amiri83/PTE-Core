@@ -1,0 +1,27 @@
+{
+ "id": "f2",
+ "type": "f",
+ "title": "Carpooling",
+ "seg": [
+  "Three of my colleagues live in the same ",
+  " as I do, so we now ",
+  " a car. Each of us drives one week a month. We ",
+  " a lot of money on fuel, and the trip feels much ",
+  " because we talk all the way."
+ ],
+ "ans": [
+  "area",
+  "share",
+  "save",
+  "shorter"
+ ],
+ "box": [
+  "share",
+  "save",
+  "taller",
+  "shorter",
+  "spend",
+  "area",
+  "divided"
+ ]
+}

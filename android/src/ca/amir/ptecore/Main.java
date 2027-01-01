@@ -1,7 +1,9 @@
 package ca.amir.ptecore;
 
+import android.Manifest;
 import android.app.Activity;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.media.AudioManager;
 import android.net.Uri;
 import android.os.Bundle;
@@ -11,7 +13,9 @@ import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.content.Context;
 import android.webkit.JavascriptInterface;
+import android.webkit.PermissionRequest;
 import android.webkit.ValueCallback;
+import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import java.util.concurrent.ExecutorService;
@@ -39,8 +43,38 @@ public class Main extends Activity {
         s.setMediaPlaybackRequiresUserGesture(false);
         s.setTextZoom(100);
         web.addJavascriptInterface(new Bridge(), "Native");
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public void onPermissionRequest(final PermissionRequest r) {
+                runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() { askMicrophone(r); }
+                });
+            }
+        });
         setContentView(web);
         web.loadUrl("file:///android_asset/index.html");
+    }
+
+    private PermissionRequest waiting;
+    private static final String[] MIC = {PermissionRequest.RESOURCE_AUDIO_CAPTURE};
+
+    /** The page asks for the microphone when a speaking task starts. Nothing else is ever allowed. */
+    private void askMicrophone(PermissionRequest r) {
+        boolean audio = false;
+        for (String x : r.getResources()) if (MIC[0].equals(x)) audio = true;
+        if (!audio) { r.deny(); return; }
+        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) { r.grant(MIC); return; }
+        if (waiting != null) waiting.deny();
+        waiting = r;
+        requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, 1);
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int code, String[] names, int[] results) {
+        if (waiting == null) return;
+        if (results.length > 0 && results[0] == PackageManager.PERMISSION_GRANTED) waiting.grant(MIC); else waiting.deny();
+        waiting = null;
     }
 
     /** The exam has no autocorrect and no word suggestions, so the keyboard is asked not to use them here either. */

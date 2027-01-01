@@ -48,11 +48,29 @@ label{display:block;font-weight:700;margin:0 0 6px}a{color:var(--blue)}
 .inst{padding-left:22px;margin:0 0 12px}.inst li{margin-bottom:8px}
 #dlg{position:fixed;inset:0;background:#000a;display:grid;place-items:center;padding:20px;z-index:9}#dlg>div{background:var(--bg);padding:20px;border-radius:6px;width:100%;max-width:360px}
 @media(prefers-color-scheme:dark){:root{--top:#1c332e;--topink:#e8f3f0;--bg:#131e1b;--page:#0c1412;--ink:#e6efec;--mut:#a0b3ad;--line:#365049;--sel:#174438;--ok:#5fd6a6;--okb:#12382c;--no:#ff9b92;--nob:#46201e;--trap:#40350f;--blue:#1f7f6c}a{color:#7ad0bd}}
+.ck0{font-size:18px;flex:none}.ck0.low{color:var(--no)}
+main.wide{max-width:980px}main.menu{max-width:980px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px}.grid .card,.grid .big{margin:0}
+.opt.sq::before{border-radius:3px}.opt.sq.on::before{background:var(--blue);border:2px solid var(--blue);box-shadow:inset 0 0 0 3px var(--bg)}
+.pass{font-size:18px;line-height:1.65}.pass.gap{line-height:2.5}.pass p{margin:0 0 14px}
+select,.gp{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--mut);border-radius:4px;min-height:40px;padding:4px 8px;max-width:100%}
+.gp{display:inline-block;min-width:112px;text-align:center;line-height:1.4}.gp.on{outline:3px solid var(--blue)}.pass input[type=text]{display:inline-block;width:150px;margin:0;padding:5px 8px;line-height:1.4}
+.bank{display:flex;flex-wrap:wrap;gap:8px;border:1px solid var(--line);background:var(--page);padding:12px;min-height:74px;margin:0 0 16px}.bank button{min-height:44px}
+.good{color:var(--ok)}.fix{white-space:nowrap}.fix s{color:var(--no)}.fix b{color:var(--ok)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.col{border:1px solid var(--line);background:var(--page);padding:10px;min-height:120px}.col button{display:block;width:100%;text-align:left;padding:10px 12px;margin:0 0 8px;line-height:1.4}.col button.on{border-color:var(--blue);background:var(--sel)}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+.hw{line-height:2.2}.hw span{padding:4px 3px;border-radius:3px;cursor:pointer}.hw span.on{background:var(--trap);outline:1px solid #c78a00}
+.rec{border:1px solid var(--line);background:var(--page);padding:16px;text-align:center;margin:0 0 16px}.rec .track i{background:var(--no)}.lvl{height:6px;background:var(--line);max-width:240px;margin:10px auto 0}.lvl i{display:block;height:100%;width:0;background:var(--ok)}
+.pic{background:#fff;border:1px solid var(--line);margin:0 0 16px}.pic svg{display:block;width:100%;height:auto}
+.tool{display:flex;gap:8px;margin:0 0 8px}.tool button{min-height:40px;font-size:15px}
+.tick{display:flex;gap:12px;width:100%;text-align:left;align-items:center;padding:10px 12px;margin:0 0 6px}.tick::before{content:"";width:22px;height:22px;flex:none;border:2px solid var(--mut);border-radius:3px}.tick.on{background:var(--okb);border-color:var(--ok)}.tick.on::before{background:var(--ok);border-color:var(--ok);box-shadow:inset 0 0 0 3px var(--bg)}
+.bad mark{background:var(--nob);color:var(--no);font-weight:700;text-decoration:line-through}
+.cmn{border:1px solid var(--line);background:var(--bg);border-radius:4px}.cw{font-size:20px}.cw mark{background:var(--trap);color:inherit;border-bottom:2px solid #c78a00}
+.sent{font-size:20px;line-height:1.5}input.sp{font-size:26px;letter-spacing:.04em}.lett{font-size:30px;letter-spacing:.05em;font-weight:700;margin:6px 0 10px;overflow-wrap:anywhere}.lett mark{background:var(--trap);color:inherit;border-bottom:3px solid #c78a00}
 </style></head><body><div id="app"></div>
 <script src="data.js"></script><script src="words.js"></script>
 <script>
-{
-const VER='1.0',APP=1,N=window.Native,app=document.getElementById('app'),au=new Audio(),KEY='pc1';
+/* The shell, the progress, and the summary, ending and dictation tasks. Everything else is in tasks.js. */
+const VER='2.0',APP=2,N=window.Native,app=document.getElementById('app'),au=new Audio(),KEY='pc1';
 const $=i=>document.getElementById(i),on=(sel,f)=>app.querySelectorAll(sel).forEach(b=>b.onclick=()=>f(b));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'),plural=(n,w)=>n+' '+w+(n==1?'':'s');
@@ -80,7 +98,7 @@ const NAME={s:'Summarize Spoken Text',e:'Select Missing Word',d:'Write from Dict
 const ONES='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '),TENS='_ _ twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
 const ORD='zeroth first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth'.split(' ');
 const num={},ord={};ONES.forEach((w,i)=>num[w]=i);TENS.forEach((w,i)=>{if(i>1){num[w]=i*10;ord[w.replace(/y$/,'ieth')]=i*10}});ORD.forEach((w,i)=>{if(i)ord[w]=i});
-const SAME={center:'centre',centers:'centres',neighbor:'neighbour',neighbors:'neighbours',neighborhood:'neighbourhood',harbor:'harbour',color:'colour',canceled:'cancelled',apologised:'apologized',program:'programme',recognise:'recognize',dr:'doctor',mister:'mr',cafe:'café'};
+const SAME={favorite:'favourite',licence:'license',apologise:'apologize',apologize:'apologize',practise:'practice',theater:'theatre',skilful:'skillful',center:'centre',centers:'centres',neighbor:'neighbour',neighbors:'neighbours',neighborhood:'neighbourhood',harbor:'harbour',color:'colour',canceled:'cancelled',apologised:'apologized',program:'programme',recognise:'recognize',dr:'doctor',mister:'mr',cafe:'café'};
 function tokens(t){const raw=t.replace(/[’‘`]/g,"'").replace(/\$ ?(\d+)/g,'$1 dollars').replace(/%/g,' percent').replace(/\bcan not\b/gi,'cannot').replace(/\b([1-9])00\b/g,'$1 hundred').replace(/(\d)[:.](\d)/g,'$1 $2').replace(/[-–—\/]/g,' ').split(/\s+/),out=[];
   for(const r of raw){const show=r.replace(/^[^\wÀ-ɏ]+|[^\wÀ-ɏ]+$/g,'');if(!show)continue;let k=show.toLowerCase();k=SAME[k]||k;let v=null;
     if(k in num)v=[num[k],''];else if(k in ord)v=[ord[k],'th'];else{const m=/^(\d+)(st|nd|rd|th)?$/.exec(k);if(m)v=[+m[1],m[2]?'th':'']}
@@ -106,35 +124,25 @@ const covers=(text,keys)=>{const t=' '+text.toLowerCase().replace(/[^a-z0-9$']+/
 function misspelt(text,s){const own=new Set(s.lines.join(' ').toLowerCase().match(/[a-z']+/g)),bad=new Map();
   text.replace(/[’‘]/g,"'").split(/(?<=[.!?])\s+/).forEach(x=>(x.match(/[A-Za-z']+/g)||[]).forEach((w,i)=>{w=w.replace(/^'+|'+$/g,'');const l=w.toLowerCase();if(!l||i&&/^[A-Z]/.test(w)&&w!=w.toUpperCase()||DICT.has(l)||own.has(l)||DICT.has(l.replace(/'s$/,'')))return;
     let best='',d0=3;for(const c of[...own,...COMMON]){if(Math.abs(c.length-l.length)>2||c.length<2)continue;const d=dist(l,c)+(c[0]!=l[0]?.5:0);if(d<d0){d0=d;best=c}}bad.set(w,best)}));return[...bad]}
-function judge(s,text){const n=words(text).length,bad=misspelt(text,s),pts=s.points.map(p=>({t:p.t,ok:covers(text,p.k)})),c=pts.filter(p=>p.ok).length,caps=n>0&&text==text.toUpperCase(),punct=/[.,;!?]/.test(text);
-  const form=n<5||n>40||caps||!punct?0:n>=20&&n<=30?2:1,content=c==pts.length?2:c?1:0,spell=bad.length<2?2:bad.length<4?1:0;
-  const tips=[];if(n&&!punct)tips.push('No punctuation. The exam gives 0 for the whole answer.');else if(n&&!/[.!?]\s*$/.test(text))tips.push('End with a full stop.');if(n&&!/^\s*["(]?[A-Z0-9$]/.test(text))tips.push('Start with a capital letter.');if(/(^|\s)i(\s|')/.test(text))tips.push('Write “I” as a capital.');const dbl=/\b(\w+)\s+\1\b/i.exec(text);if(dbl&&!/^(had|that)$/i.test(dbl[1]))tips.push(`“${dbl[1]}” is there twice.`);
-  return{n,bad,pts,form,content,spell,tips,s:form&&content?form+content+spell:0,m:6}}
+const RULE={s:{lo:20,hi:30,min:5,max:40,sp:[1,3]},w:{lo:25,hi:50,min:5,max:60},m:{lo:50,hi:120,min:30,max:140,sp:[2,4]}};
+function judge(s,text){const R=RULE[s.type],mail=s.type=='m',n=words(text).length,bad=misspelt(text,s),pts=s.points.map(p=>({t:p.t,ok:covers(text,p.k)})),c=pts.filter(p=>p.ok).length,caps=n>0&&text==text.toUpperCase(),punct=/[.,;!?]/.test(text);
+  const form=n<R.min||n>R.max||caps||!punct?0:n>=R.lo&&n<=R.hi?2:1,content=mail?c:c==pts.length?2:c?1:0,spell=!R.sp?0:bad.length<=R.sp[0]?2:bad.length<=R.sp[1]?1:0;
+  const hi=/^\s*(dear|hi|hello|good (morning|afternoon|evening)|to whom)\b/i.test(text),bye=/(regards|sincerely|faithfully|truly|wishes|thanks|thank you|cheers|love|see you)[^\n]{0,40}(\n+[^\n]{1,40})?\s*$/i.test(text),conv=mail?hi+bye:0;
+  const tips=[];if(n&&!punct)tips.push('No punctuation. The exam gives 0 for the whole answer.');else if(n&&!mail&&!/[.!?]\s*$/.test(text))tips.push('End with a full stop.');if(n&&!/^\s*["(]?[A-Z0-9$]/.test(text))tips.push('Start with a capital letter.');if(/(^|\s)i(\s|')/.test(text))tips.push('Write “I” as a capital.');const dbl=/\b(\w+)\s+\1\b/i.exec(text);if(dbl&&!/^(had|that)$/i.test(dbl[1]))tips.push(`“${dbl[1]}” is there twice.`);
+  if(mail&&n){if(!hi)tips.push('Begin with a greeting, such as “Dear Mr. Peters,”.');if(!bye)tips.push('End with a closing line and your name, such as “Kind regards,”.')}
+  return{n,bad,pts,form,content,spell,conv,hi,bye,tips,s:form&&content?form+content+spell+conv:0,m:{s:6,w:4,m:9}[s.type]}}
 
 /* screens */
 let run=null,back=null,tick=null,speed=1,held=false;
-function quiet(){au.pause();au.onended=au.ontimeupdate=au.onerror=au.onloadedmetadata=null;au.playbackRate=1;clearInterval(tick);tick=null;held=false}
+function quiet(){au.pause();au.onended=au.ontimeupdate=au.onerror=au.onloadedmetadata=null;au.playbackRate=1;clearInterval(tick);tick=null;held=false;micStop()}
 function show(html,b){back=b||null;app.innerHTML=html;scrollTo(0,0)}
 const menuTop=(t,l='Menu')=>`<div class="top"><b>${esc(t)}</b><button id="hm">${l}</button></div>`;
 const today=()=>{const d=new Date().toDateString();return Object.keys(db.hist).filter(k=>k[0]=='d').reduce((a,k)=>a+hist(k).filter(x=>new Date(x.t).toDateString()==d).length,0)};
 const missed=()=>sents().filter(id=>last(id)&&last(id).s<last(id).m);
-function home(){quiet();run=null;const d=t=>of(t).filter(s=>last(s.id)).length,ds=sents(),dd=ds.filter(last).length,n=today(),w=missed().length;
-  show(`<main class="menu" id="home"><h1>Core Listening</h1><p class="mut" style="margin:0 0 18px">Version ${VER}${N?'. Works offline.':''}</p>
-  <button class="big next" id="daily">Daily dictation<small>20 sentences, about 15 minutes. Sentences you missed come first.${n?` ${n} done today.`:''}</small></button>
-  <button class="card" data-g="s"><span><b>Write a summary</b><small>60-second recordings, 20 to 30 words. ${d('s')} of ${of('s').length} done</small></span></button>
-  <button class="card" data-g="e"><span><b>Guess the ending</b><small>The last words are a beep. ${d('e')} of ${of('e').length} done</small></span></button>
-  <button class="card" data-g="d"><span><b>Dictation by topic</b><small>Names, numbers, spelling and more. ${dd} of ${ds.length} sentences done</small></span></button>
-  <button class="card" id="exam"><span><b>Mini exam</b><small>2 summaries, 2 endings, 4 dictations. No help until the end, 12 to 20 minutes</small></span></button>
-  <button class="card" id="miss"><span><b>My mistakes</b><small>${w?plural(w,'sentence')+' to fix':'Nothing here yet'}</small></span></button>
-  <button class="card" id="pg"><span><b>Progress</b><small id="ss">${syncText()}</small></span></button>
-  ${update?`<button class="card" id="get"><span><b>New tests are ready</b><small id="up">Tap to download ${(update.reduce((a,p)=>a+p.size,0)/1e6).toFixed(1)} MB</small></span></button>`:''}<p class="warn">${esc(upMsg)}</p></main>`);
-  $('daily').onclick=daily;$('exam').onclick=exam;$('miss').onclick=mistakes;$('pg').onclick=progress;on('[data-g]',b=>list(b.dataset.g));
-  if($('get'))$('get').onclick=()=>{const u=update;$('get').disabled=true;$('up').textContent='Downloading';u.forEach(p=>N.install(p.f,p.sha))}}
 const few=(ids,n)=>{const r=new Map(ids.map(x=>[x,Math.random()]));return[...ids].sort((a,b)=>hist(a).length-hist(b).length||r.get(a)-r.get(b)).slice(0,n)};
 function daily(){const m=missed().sort((a,b)=>last(a).t-last(b).t).slice(0,10);begin([...m,...few(sents().filter(x=>!m.includes(x)),20-m.length)],{back:home,label:'Daily dictation'})}
-function exam(){begin([...few(of('s').map(s=>s.id),2),...few(of('e').map(s=>s.id),2),...few(sents(),4)],{exam:true,back:home,label:'Mini exam'})}
 const HOW={s:'You hear the recording once. Note 4 or 5 keywords, then write 20 to 30 words in 8 minutes.',e:'You hear the recording once. The last word or words are replaced by a beep. Choose what the speaker says there.',d:'Each sentence plays once. Type every word. Each correctly spelled word is one point.'};
-function list(t){quiet();run=null;const bk=()=>list(t);
+function listOld(t){quiet();run=null;const bk=()=>list(t);
   const rows=t=='d'?of('d').map((s,i)=>{const ids=s.lines.map((_,k)=>s.id+'_'+k),d=ids.filter(last),p=d.length?Math.round(100*d.reduce((a,x)=>a+last(x).s,0)/d.reduce((a,x)=>a+last(x).m,0)):0;return`<button class="card" data-i="${s.id}"><span><b>${i+1}. ${esc(s.title)}</b><small>${d.length?d.length+' of 10 sentences done':'10 sentences'}</small></span>${d.length?`<b class="sc">${p}%</b>`:''}</button>`})
     :of(t).map((s,i)=>{const l=last(s.id);return`<button class="card" data-i="${s.id}"><span><b>${i+1}. ${esc(s.title)}</b><small>${esc(s.kind)}, ${t=='e'?Math.round(s.beep):Math.round(s.dur)} seconds${l?', tried '+plural(hist(s.id).length,'time'):''}</small></span>${l?`<b class="sc">${t=='s'?l.s+'/6':l.s?'Right':'Wrong'}</b>`:''}</button>`});
   show(menuTop(NAME[t])+`<main class="menu"><p>${HOW[t]}</p>${t=='e'?`<label class="chk"><input type="checkbox" id="live" ${db.live?'checked':''}><span>Show the choices from the start, like the exam. Off: guess first, then see them.</span></label>`:''}${rows.join('')}</main>`,home);
@@ -144,15 +152,15 @@ function list(t){quiet();run=null;const bk=()=>list(t);
 /* a session: one item after another */
 function begin(ids,o){run={ids,k:0,res:[],...o};item()}
 const cur=()=>run.ids[run.k];
-const top=(b)=>`<div class="top"><b>${run.exam||run.ids.length>1?`${run.k+1} of ${run.ids.length}. `:''}${NAME[cur()[0]]}</b>${b||''}<button id="quit">Exit</button></div>`;
-function item(){const t=cur()[0];(t=='s'?doSummary:t=='e'?doEnding:doDictation)()}
+const head=(b)=>`<div class="top"><b>${run.exam||run.ids.length>1?`${run.k+1} of ${run.ids.length}. `:''}${NAME[cur()[0]]}</b>${b||''}${run.clock?`<strong id="ck0" class="ck0">${mmss(run.clock.left)}</strong>`:''}<button id="quit">Exit</button></div>`;
+function item(){run.grab=null;const t=cur()[0];(t=='s'?doSummary:t=='e'?doEnding:t=='d'?doDictation:doTask)()}
 function screen(h){show(h,leave);$('quit').onclick=leave}
-function advance(){if(run.k+1<run.ids.length){run.k++;item()}else finish()}
+function advance(){if(!run.over&&run.k+1<run.ids.length){run.k++;item()}else finish()}
 /** Stores the answer, then shows the review (practice) or the next item (exam). */
-function answer(r){const id=cur();quiet();add(id,r);run.res.push({id,r:last(id)});if(run.exam)return advance();review(id,last(id),{next:advance,label:run.k+1<run.ids.length?'Next':run.ids.length>1?'Finish':'Done'})}
+function answer(r){const id=cur();quiet();add(id,r);run.res.push({id,r:last(id)});harvest(id,last(id));if(run.exam)return advance();review(id,last(id),{next:advance,label:run.k+1<run.ids.length?'Next':run.ids.length>1?'Finish':'Done'})}
 function leave(){if($('dlg')){$('stay').click();return}const was=!au.paused&&!au.ended;if(was)au.pause();held=true;const d=document.createElement('div');d.id='dlg';
   d.innerHTML=`<div><p>Leave now?${run.res.length&&!run.exam?' Finished items are saved.':''}</p><div class="row"><button id="stay">Keep going</button><button id="out">Leave</button></div></div>`;document.body.append(d);
-  $('stay').onclick=()=>{d.remove();held=false;if(was)au.play().catch(()=>{})};$('out').onclick=()=>{d.remove();const b=run.back;if(run.res.length)sync();run=null;b()}}
+  $('stay').onclick=()=>{d.remove();held=false;if(was)au.play().catch(()=>{})};$('out').onclick=()=>{d.remove();const b=run.back;if(run.res.length)sync();stopClock();run=null;b()}}
 /** Countdown, then the recording once. */
 function once(name,wait,end){let n=wait;const b=$('pb');const go=()=>{b.innerHTML='<b id="pl">Playing</b><div class="track"><i id="bar"></i></div><span id="tm" class="mut"></span>';
     au.src=src(name);au.playbackRate=1;au.onerror=()=>{b.innerHTML='<b>This recording could not be played.</b>'};
@@ -163,21 +171,22 @@ function stopped(){const p=$('pl');if(!p||$('cont'))return;p.innerHTML='<button 
 const box='<div class="play" id="pb" aria-live="polite"></div>',PLAIN='spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"';
 
 function doSummary(){quiet();const s=byId[cur()];let left=480;
-  screen(top()+`<div class="time" id="tb" hidden><span>Time to write</span><strong id="tl">8:00</strong></div><main>${box}<label for="no">Notes</label><textarea id="no" rows="3" placeholder="4 or 5 keywords" ${PLAIN}></textarea><div id="wr" hidden><label for="su">Summary, 20 to 30 words</label><textarea id="su" rows="5" ${PLAIN}></textarea><p class="wc" id="wc">0 words</p><button class="next" id="ck" style="width:100%">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></div></main>`);
+  screen(head()+`<div class="time" id="tb" hidden><span>Time to write</span><strong id="tl">8:00</strong></div><main>${box}<label for="no">Notes</label><textarea id="no" rows="3" placeholder="4 or 5 keywords" ${PLAIN}></textarea><div id="wr" hidden><label for="su">Summary, 20 to 30 words</label><textarea id="su" rows="5" ${PLAIN}></textarea>${TOOLS}<p class="wc" id="wc">0 words</p><button class="next" id="ck" style="width:100%">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></div></main>`);
   let asked=false;const send=()=>{const x=$('su').value.trim(),j=judge(s,x);answer({s:j.s,m:6,x:x.slice(0,600)})};
   once(s.id+'_0',3,()=>{$('wr').hidden=$('tb').hidden=false;$('su').focus();tick=setInterval(()=>{if(held)return;left--;$('tl').textContent=mmss(left);if(left<=60)$('tl').className='low';if(left<=0)send()},1000)});
-  $('su').oninput=()=>{const n=words($('su').value).length;$('wc').textContent=plural(n,'word');$('wc').className='wc '+(n>=20&&n<=30?'good':n>30?'bad':'')};
+  run.grab=send;tools('su');$('su').oninput=()=>{const n=words($('su').value).length;$('wc').textContent=plural(n,'word');$('wc').className='wc '+(n>=20&&n<=30?'good':n>30?'bad':'')};
   $('ck').onclick=()=>{const n=words($('su').value).length;if((n<20||n>30)&&!asked){asked=true;$('er').textContent=`${plural(n,'word')}. Aim for 20 to 30, or tap again to go on.`;return}send()}}
 function doEnding(){quiet();const s=byId[cur()],live=run.exam||db.live;let pick=null,asked=false;
-  screen(top()+`<main>${box}<div id="gu" hidden><label for="gs">How does it end?</label><input type="text" id="gs" placeholder="Your guess" ${PLAIN}><button class="next" id="sh" style="width:100%">Show the choices</button></div><div id="op" ${live?'':'hidden'}><p>Choose the ending that fits.</p>${s.o.map((o,i)=>`<button class="opt" data-o="${i}">${esc(o)}</button>`).join('')}<button class="next" id="ck" style="width:100%;margin-top:8px">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></div></main>`);
+  screen(head()+`<main>${box}<div id="gu" hidden><label for="gs">How does it end?</label><input type="text" id="gs" placeholder="Your guess" ${PLAIN}><button class="next" id="sh" style="width:100%">Show the choices</button></div><div id="op" ${live?'':'hidden'}><p>Choose the ending that fits.</p>${s.o.map((o,i)=>`<button class="opt" data-o="${i}">${esc(o)}</button>`).join('')}<button class="next" id="ck" style="width:100%;margin-top:8px">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></div></main>`);
   once(s.id+'_0',live?7:3,()=>{if(!live){$('gu').hidden=false;$('gs').focus()}});
   $('sh').onclick=()=>{$('op').hidden=false;$('sh').hidden=true;$('gs').readOnly=true;$('gs').blur()};$('gs').onkeydown=e=>{if(e.key=='Enter'&&!$('sh').hidden)$('sh').click()};
   on('.opt',b=>{pick=+b.dataset.o;$('er').textContent='';app.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x==b))});
-  $('ck').onclick=()=>{if(pick==null&&!asked){asked=true;$('er').textContent='Choose one. A wrong answer costs nothing.';return}answer({s:pick===s.a?1:0,m:1,a:pick,x:$('gs').value.trim().slice(0,100)})}}
+  run.grab=()=>answer({s:pick===s.a?1:0,m:1,a:pick,x:''});$('ck').onclick=()=>{if(pick==null&&!asked){asked=true;$('er').textContent='Choose one. A wrong answer costs nothing.';return}answer({s:pick===s.a?1:0,m:1,a:pick,x:$('gs').value.trim().slice(0,100)})}}
 function doDictation(){quiet();const id=cur();let asked=false;
-  screen(top()+`<main>${box}<label for="dt">Type the sentence</label><textarea id="dt" rows="3" ${PLAIN}></textarea><button class="next" id="ck" style="width:100%">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></main>`);
+  screen(head()+`<main>${box}<label for="dt">Type the sentence</label><textarea id="dt" rows="3" ${PLAIN}></textarea><button class="next" id="ck" style="width:100%">${run.exam?'Next':'Check'}</button><p class="warn" id="er"></p></main>`);
   $('dt').focus();let done=false;once(id,2,()=>{done=true;$('er').textContent=''});
-  const go=()=>{const x=$('dt').value.trim();if(!done&&!au.error){$('er').textContent='Wait for the end of the sentence.';return}if(!x&&!asked){asked=true;$('er').textContent='Type what you heard, even one word. Tap again to skip.';return}const r=compare(line(id),x);answer({s:r.s,m:r.m,x:x.slice(0,300)})};
+  const go=()=>{const x=$('dt').value.trim();if(!done&&!au.error){$('er').textContent='Wait for the end of the sentence.';return}if(!x&&!asked){asked=true;$('er').textContent='Type what you heard, even one word. Tap again to skip.';return}end()};
+  const end=()=>{const x=$('dt').value.trim(),r=compare(line(id),x);answer({s:r.s,m:r.m,x:x.slice(0,300)})};run.grab=end;
   $('ck').onclick=go;$('dt').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();go()}}}
 
 /* reviews */
@@ -186,7 +195,7 @@ function from(name,a,b,rate=speed){quiet();au.src=src(name);const st=()=>{au.cur
 const text=(s,n)=>`<h2>Text</h2><p class="mut">Tap a sentence to hear it again from there.</p>${s.lines.map((l,i)=>{let h=esc(l);if(s.end&&i==s.lines.length-1){const k=h.lastIndexOf(esc(s.end));h=h.slice(0,k)+'<mark>'+esc(s.end)+'</mark>'+h.slice(k+esc(s.end).length)}return`<button class="ln" data-a="${s.t[i][0]}" data-b="${s.t[i][1]+.25}">${h}</button>`}).join('')}`;
 const bar=(o,n)=>`<div class="stick row"><button id="sp">Speed ${speed}×</button><button id="st">Stop</button><button class="next" id="nx">${o.label}</button></div>`;
 function wire(o,name){$('nx').onclick=o.next;$('st').onclick=()=>au.pause();$('sp').onclick=()=>{speed=speed==1?.8:speed==.8?1.2:1;au.playbackRate=speed;$('sp').textContent='Speed '+speed+'×'};on('.ln',b=>from(name,Math.max(0,+b.dataset.a-.05)))}
-function review(id,r,o){quiet();const t=id[0];(t=='s'?revSummary:t=='e'?revEnding:revDictation)(id,r,o)}
+function review(id,r,o){quiet();const t=id[0];(t=='s'?revSummary:t=='e'?revEnding:t=='d'?revDictation:revTask)(id,r,o)}
 function revSummary(id,r,o){const s=byId[id],x=r.x||'',j=judge(s,x),row=(n,p,d)=>`<tr><td><b>${n}</b><br><span class="mut">${d}</span></td><td><b>${p}/2</b></td></tr>`;
   show(menuTop(s.title,o.label)+`<main><p class="score">${j.s}/6</p><p class="mut">An estimate of three of the five exam scores. Grammar and vocabulary are not checked here.</p>
   <table class="pt">${row('Content',j.content,`${j.pts.filter(p=>p.ok).length} of ${j.pts.length} main points found`)}${row('Length',j.form,plural(j.n,'word')+(j.form==2?', good':j.form?'. 20 to 30 is best':'. This gives 0 for the whole answer'))}${row('Spelling',j.spell,j.bad.length?plural(j.bad.length,'word')+' to check':'No mistakes found')}</table>
@@ -201,19 +210,15 @@ function revEnding(id,r,o){const s=byId[id],ok=r.a===s.a;
   ${s.o.map((x,i)=>`<div class="a ${i==s.a?'r':i===r.a?'w':''}">${i==s.a?`<em>${ok?'Your answer':'Correct'}</em>`:i===r.a?'<em>Your answer</em>':''}${esc(x)}${s.w[i]?`<div class="fa trap">${esc(s.w[i])}</div>`:''}</div>`).join('')}
   <h2>How to predict it</h2><div class="fa">${esc(s.why)}</div>${text(s)}${bar(o)}</main>`,o.back||o.next);$('hm').onclick=o.next;wire(o,id+'_1')}
 function revDictation(id,r,o){const c=compare(line(id),r.x||''),bad=c.w.filter(x=>x.k!='ok');
-  show((run?top():menuTop(byId[id.split('_')[0]].title,o.label))+`<main><p class="score">${c.s}/${c.m}</p>${diffHtml(c)}${bad.length?`<p class="mut">Yellow: missed. Red: typed differently. Crossed out in grey: not in the sentence.</p>`:'<p>Every word is right.</p>'}
+  show((run?head():menuTop(byId[id.split('_')[0]].title,o.label))+`<main><p class="score">${c.s}/${c.m}</p>${diffHtml(c)}${bad.length?`<p class="mut">Yellow: missed. Red: typed differently. Crossed out in grey: not in the sentence.</p>`:'<p>Every word is right.</p>'}
   <div class="row"><button id="ha">Hear it again</button><button id="hs">Slowly</button></div>
   ${bad.length?`<label for="re" style="margin-top:14px">Now type it correctly</label><textarea id="re" rows="2" ${PLAIN}></textarea><p id="rr" class="mut">Practice only. It does not change the score.</p>`:''}
   <div class="stick"><button class="next" id="nx" style="width:100%">${o.label}</button></div></main>`,run?leave:o.next);
   if(run)$('quit').onclick=leave;else $('hm').onclick=o.next;$('nx').onclick=o.next;$('ha').onclick=()=>from(id,0,0,1);$('hs').onclick=()=>from(id,0,0,.75);
   if($('re'))$('re').oninput=()=>{const q=compare(line(id),$('re').value);$('rr').textContent=q.s==q.m&&!q.w.some(x=>x.k=='extra')?'Correct.':`${q.s} of ${q.m} words`};
   if(!bad.length)$('nx').focus()}
-const nameOf=id=>id[0]=='d'?line(id):byId[id].title;
-function finish(){quiet();const r=run;run=null;sync();if(r.ids.length==1)return r.back();results(r)}
-function results(r){quiet();const g=t=>r.res.filter(x=>x.id[0]==t),pc=t=>{const a=g(t);return Math.round(100*a.reduce((n,x)=>n+x.r.s,0)/a.reduce((n,x)=>n+x.r.m,0))+'%'},ts=['s','e','d'].filter(t=>g(t).length);
-  show(menuTop(r.label)+`<main>${ts.length==1?`<p class="score">${pc(ts[0])}</p><p>${g('d').filter(x=>x.r.s==x.r.m).length} of ${plural(g('d').length,'sentence')} without a mistake.</p>`:`<table class="pt">${ts.map(t=>`<tr><td>${NAME[t]}</td><td><b>${pc(t)}</b></td></tr>`).join('')}</table><p class="mut">These are practice percentages, not exam scores.</p>`}
-  ${g('d').length?kinds(g('d').map(x=>x.id)):''}<h2>Your answers</h2>${r.res.map((x,i)=>`<button class="card" data-r="${i}"><span>${esc(nameOf(x.id))}<small>${NAME[x.id[0]]}</small></span><b class="sc">${x.id[0]=='e'?(x.r.s?'Right':'Wrong'):x.r.s+'/'+x.r.m}</b></button>`).join('')}</main>`,r.back);
-  $('hm').onclick=home;on('[data-r]',b=>{const x=r.res[+b.dataset.r];review(x.id,x.r,{next:()=>results(r),label:'Back'})})}
+const nameOf=id=>id[0]=='d'?line(id):'rq'.includes(id[0])?byId[id].lines[0]:byId[id].title;
+function finish(){quiet();stopClock();const r=run;run=null;if(r.after)return r.after(r);sync();if(r.ids.length==1)return r.back();results(r)}
 /** What the mistakes in these sentences are about. */
 function kinds(ids){const n={};ids.forEach(id=>{const l=last(id);if(l)compare(line(id),l.x||'').w.forEach(x=>{if(x.c&&x.k!='ok')n[x.c]=(n[x.c]||0)+1})});const e=Object.entries(n).sort((a,b)=>b[1]-a[1]);return e.length?`<h2>What you missed</h2><table class="pt">${e.map(([k,v])=>`<tr><td>${k}</td><td>${plural(v,'word')}</td></tr>`).join('')}</table>`:''}
 function mistakes(){quiet();run=null;const ids=missed().sort((a,b)=>last(b).t-last(a).t);
@@ -224,8 +229,8 @@ function mistakes(){quiet();run=null;const ids=missed().sort((a,b)=>last(b).t-la
 const FILE='pte-core-progress.json',GH='https://api.github.com/gists',tok=()=>localStorage.pc1tok||'';let syncing=null,sErr='';
 const count=h=>Object.values(h).reduce((a,x)=>a+x.length,0);
 function syncText(){const n=count(db.hist);return!tok()?`${plural(n,'answer')} on this device. Not shared yet.`:syncing?'Syncing…':sErr||(localStorage.pc1at?'Synced '+new Date(+localStorage.pc1at).toLocaleString('en-CA',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'Not synced yet')}
-function merge(o){let n=0;if(!o||typeof o.hist!='object'||!o.hist)return 0;for(const id in o.hist){if(!/^([se]\d{1,3}|d\d{1,3}_\d)$/.test(id)||!Array.isArray(o.hist[id]))continue;const h=db.hist[id]=db.hist[id]||[];
-  for(const x of o.hist[id]){if(!x||!Number.isFinite(x.t)||!Number.isFinite(x.s)||!Number.isFinite(x.m)||h.some(y=>y.t==x.t))continue;const y={t:x.t,s:x.s,m:x.m};if(typeof x.x=='string')y.x=x.x.slice(0,600);if(id[0]=='e')y.a=Number.isInteger(x.a)?x.a:null;h.push(y);n++}
+function merge(o){let n=0;if(!o||typeof o.hist!='object'||!o.hist)return 0;for(const id in o.hist){if(!/^([abce-moqrstw]\d{1,3}|d\d{1,3}_\d|z\d{1,2}_\d{1,2}|y-[a-z][a-z'-]{1,29}|x[123])$/.test(id)||!Array.isArray(o.hist[id]))continue;const h=db.hist[id]=db.hist[id]||[];
+  for(const x of o.hist[id]){if(!x||!Number.isFinite(x.t)||!Number.isFinite(x.s)||!Number.isFinite(x.m)||h.some(y=>y.t==x.t))continue;const y={t:x.t,s:x.s,m:x.m};if(typeof x.x=='string')y.x=x.x.slice(0,1500);for(const k of['d','p','w'])if(Number.isFinite(x[k]))y[k]=x[k];if(typeof x.k=='string')y.k=x.k.slice(0,9);if(/^d\d{1,3}_\d$/.test(x.q||''))y.q=x.q;if(id[0]=='e')y.a=Number.isInteger(x.a)?x.a:null;h.push(y);n++}
   h.sort((a,b)=>a.t-b.t);if(!h.length)delete db.hist[id]}if(n)save();return n}
 async function api(path,o={}){const r=await fetch(GH+path,{...o,cache:'no-store',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+tok()}});if(!r.ok)throw Error(r.status==401?'GitHub did not accept the token. Make a new one.':r.status==403||r.status==404?'The token needs the gist permission.':'GitHub answered '+r.status+'.');return r.json()}
 const body=()=>({files:{[FILE]:{content:JSON.stringify({hist:db.hist})}}});
@@ -235,9 +240,7 @@ function sync(){if(!tok())return Promise.resolve(0);if(syncing)return syncing.th
     const had=o&&o.hist?count(o.hist):-1;n=merge(o);if(count(db.hist)!=had)await api('/'+id,{method:'PATCH',body:JSON.stringify(body())});localStorage.pc1at=Date.now()
   }catch(e){sErr=e instanceof TypeError?'Offline. It will sync next time.':e.message;if(/permission/.test(sErr))delete localStorage.pc1gist}syncing=null;if($('ss')){if(n&&$('home')&&!run)home();else if(n&&$('st0'))progress();else $('ss').textContent=syncText()}return n})();if($('ss'))$('ss').textContent=syncText();return syncing}
 function progress(){quiet();run=null;const url='https://github.com/settings/tokens/new?scopes=gist&description=Core%20practice%20progress';
-  const pc=(ids,f)=>{const d=ids.filter(last);return d.length?Math.round(100*d.reduce((a,x)=>a+f(x).s,0)/d.reduce((a,x)=>a+f(x).m,0))+'%':'–'};
-  const rows=[['s',of('s').map(s=>s.id)],['e',of('e').map(s=>s.id)],['d',sents()]].map(([t,ids])=>`<tr><td>${NAME[t]}</td><td>${ids.filter(last).length} of ${ids.length}</td><td>${pc(ids,x=>hist(x)[0])}</td><td>${pc(ids,last)}</td></tr>`).join('');
-  show(menuTop('Progress')+`<main><table class="pt" id="st0"><tr><th>Task</th><th>Done</th><th>First</th><th>Last</th></tr>${rows}</table>${kinds(sents())}
+  show(menuTop('Progress')+`<main>${progressTables()}${kinds(sents())}
   <h2>Same progress on phone and computer</h2><p id="ss" style="font-weight:700">${syncText()}</p>
   ${tok()?'<div class="row"><button class="next" id="sn">Sync now</button><button id="un">Disconnect</button></div><p class="mut">It syncs by itself when you open the app and after each session.</p>':`<p>Your answers are kept in a secret gist in your own GitHub account. It is not listed publicly, but anyone who has its link can open it. The token from the CELPIP app works here too. Do this once on each device:</p><ol class="inst"><li>${N?'<button id="gt">Open GitHub to make a token</button>':`<a href="${url}" target="_blank" rel="noopener">Open GitHub to make a token</a>`}. Only “gist” is ticked. Choose an expiry date and tap Generate token.</li><li>Copy the token and paste it here. It stays on this device.</li></ol><label for="tk">Token</label><input id="tk" type="password" autocomplete="off"><button class="next" id="cn" style="width:100%">Connect</button>`}
   <details style="margin-top:20px"><summary>Without GitHub: copy it by hand</summary><p>Copy this text, send it to your other device, paste it there and tap Add.</p><label for="cp">Progress text</label><textarea id="cp" rows="4" ${PLAIN}></textarea><div class="row"><button id="cy">Copy mine</button><button id="ad">Add</button></div></details><p class="warn" id="pm"></p></main>`,home);
@@ -249,6 +252,4 @@ function progress(){quiet();run=null;const url='https://github.com/settings/toke
 window.appBack=()=>{if(back){back();return true}return false};
 window.appPause=()=>{if(!au.paused&&!au.ended){au.pause();if(run)stopped()}};
 window.T={tokens,compare,judge};
-home();sync();if(N)N.refresh();
-}
-</script></body></html>
+</script><script src="tasks.js"></script></body></html>

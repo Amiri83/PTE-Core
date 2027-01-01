@@ -1,0 +1,54 @@
+{
+ "id": "i2",
+ "type": "i",
+ "title": "Library visitors",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">Use of the city library, in thousands</text><line x1=\"70\" y1=\"350\" x2=\"610\" y2=\"350\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"355\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">0</text><line x1=\"70\" y1=\"298\" x2=\"610\" y2=\"298\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"303\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">20</text><line x1=\"70\" y1=\"246\" x2=\"610\" y2=\"246\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"251\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">40</text><line x1=\"70\" y1=\"194\" x2=\"610\" y2=\"194\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"199\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">60</text><line x1=\"70\" y1=\"142\" x2=\"610\" y2=\"142\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"147\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">80</text><line x1=\"70\" y1=\"90\" x2=\"610\" y2=\"90\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">100</text><text x=\"90\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">2020</text><text x=\"176\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">2021</text><text x=\"262\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">2022</text><text x=\"348\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">2023</text><text x=\"434\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">2024</text><text x=\"520\" y=\"372\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">2025</text><polyline fill=\"none\" stroke=\"#14695a\" stroke-width=\"3\" points=\"90,142 176,158 262,178 348,194 434,207 520,215\"/><circle cx=\"90\" cy=\"142\" r=\"5\" fill=\"#14695a\"/><circle cx=\"176\" cy=\"158\" r=\"5\" fill=\"#14695a\"/><circle cx=\"262\" cy=\"178\" r=\"5\" fill=\"#14695a\"/><circle cx=\"348\" cy=\"194\" r=\"5\" fill=\"#14695a\"/><circle cx=\"434\" cy=\"207\" r=\"5\" fill=\"#14695a\"/><circle cx=\"520\" cy=\"215\" r=\"5\" fill=\"#14695a\"/><text x=\"530\" y=\"220\" text-anchor=\"start\" font-size=\"14\" font-weight=\"bold\" fill=\"#14695a\">Visits</text><polyline fill=\"none\" stroke=\"#d98a29\" stroke-width=\"3\" points=\"90,319 176,298 262,269 348,241 434,212 520,184\"/><circle cx=\"90\" cy=\"319\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"176\" cy=\"298\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"262\" cy=\"269\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"348\" cy=\"241\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"434\" cy=\"212\" r=\"5\" fill=\"#d98a29\"/><circle cx=\"520\" cy=\"184\" r=\"5\" fill=\"#d98a29\"/><text x=\"530\" y=\"189\" text-anchor=\"start\" font-size=\"14\" font-weight=\"bold\" fill=\"#d98a29\">E-books</text></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "library"
+   ]
+  },
+  {
+   "t": "Visits fell",
+   "k": [
+    "visit"
+   ]
+  },
+  {
+   "t": "E-books rose",
+   "k": [
+    "e-book",
+    "ebook",
+    "electronic",
+    "digital"
+   ]
+  },
+  {
+   "t": "You give numbers",
+   "k": [
+    "eighty",
+    "80",
+    "sixty",
+    "64",
+    "fifty",
+    "52",
+    "twelve",
+    "12"
+   ]
+  },
+  {
+   "t": "The lines cross or you conclude",
+   "k": [
+    "overall",
+    "cross",
+    "more than",
+    "overtook",
+    "higher",
+    "conclusion"
+   ]
+  }
+ ],
+ "model": "This line graph shows how the city library was used between 2020 and 2025. Visits fell steadily from eighty thousand to fifty-two thousand. In contrast, the number of e-books borrowed rose sharply from twelve thousand to sixty-four thousand. The two lines crossed after 2024. Overall, people still use the library, but more and more of them do so from home."
+}

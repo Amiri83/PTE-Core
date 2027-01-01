@@ -1,0 +1,15 @@
+{
+ "id": "r6",
+ "type": "r",
+ "title": "Sentence 6",
+ "lines": [
+  "I would like to speak to someone about my electricity bill."
+ ],
+ "t": [
+  [
+   0.4,
+   3.39
+  ]
+ ],
+ "dur": 3.8
+}

@@ -1,0 +1,19 @@
+{
+ "id": "q4",
+ "type": "q",
+ "title": "Question 4",
+ "lines": [
+  "How many days are there in two weeks?"
+ ],
+ "ans": [
+  "fourteen",
+  "14"
+ ],
+ "t": [
+  [
+   0.4,
+   2.23
+  ]
+ ],
+ "dur": 2.7
+}

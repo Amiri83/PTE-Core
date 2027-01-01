@@ -1,0 +1,56 @@
+{
+ "id": "t6",
+ "type": "t",
+ "title": "A new colleague",
+ "lines": [
+  "A new colleague is starting today in your department. He looks nervous and does not know anyone. Your manager has asked you to help him on his first day. What do you say to him?"
+ ],
+ "points": [
+  {
+   "t": "You welcome him and introduce yourself",
+   "k": [
+    "welcome",
+    "my name",
+    "i'm",
+    "nice to meet",
+    "hello",
+    "hi"
+   ]
+  },
+  {
+   "t": "You offer to show him around",
+   "k": [
+    "show",
+    "around",
+    "tour",
+    "introduce",
+    "kitchen",
+    "desk"
+   ]
+  },
+  {
+   "t": "You offer help with questions",
+   "k": [
+    "question",
+    "ask",
+    "help"
+   ]
+  },
+  {
+   "t": "You invite him to lunch or coffee",
+   "k": [
+    "lunch",
+    "coffee",
+    "join"
+   ]
+  }
+ ],
+ "model": "Hi, you must be Karim. Welcome to the team! My name is Lena, and I work at the desk beside yours. Don't worry, everyone feels a bit lost on the first day. I'll show you around the office this morning and introduce you to the others. If you have any questions, just ask me. And some of us have lunch together at noon, so please join us.",
+ "t": [
+  [
+   0.4,
+   10.23
+  ]
+ ],
+ "dur": 10.7
+}

@@ -1,0 +1,43 @@
+{
+ "id": "m2",
+ "type": "m",
+ "title": "Time off for a wedding",
+ "lines": [
+  "Your sister is getting married in another city next month, and you need three days off work. Write an email to your manager, Ms. Collins. In your email, you should:"
+ ],
+ "points": [
+  {
+   "t": "say which days you need",
+   "k": [
+    "day",
+    "june",
+    "may",
+    "from",
+    "monday",
+    "friday",
+    "thursday"
+   ]
+  },
+  {
+   "t": "explain the reason",
+   "k": [
+    "sister",
+    "wedding",
+    "marri"
+   ]
+  },
+  {
+   "t": "suggest how your work will be covered",
+   "k": [
+    "cover",
+    "colleague",
+    "finish",
+    "before i leave",
+    "replace",
+    "hand over",
+    "while i am"
+   ]
+  }
+ ],
+ "model": "Dear Ms. Collins,\n\nI would like to request three days off next month, from Wednesday, June 10 to Friday, June 12.\n\nMy sister is getting married in Montreal that weekend, and I have promised to help my parents with the preparations.\n\nI will finish the monthly report before I leave, and David has kindly agreed to answer my customers' calls while I am away. I will also prepare a list of open tasks for him, so nothing should be delayed.\n\nPlease let me know if these dates are suitable. I would be happy to discuss any concerns.\n\nThank you for considering my request.\n\nKind regards,\nAmin Rahimi"
+}

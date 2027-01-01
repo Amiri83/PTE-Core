@@ -1,0 +1,68 @@
+{
+ "id": "l3",
+ "type": "l",
+ "title": "Baking with a professional",
+ "kind": "Cooking show",
+ "lines": [
+  "Today I'm going to show you how to make a simple apple cake.",
+  "You'll need two hundred grams of flour, three eggs, some butter, and four large apples.",
+  "Make sure that the butter is soft before you start, or it'll be difficult to mix.",
+  "Separate the eggs and beat the whites until they're light.",
+  "Now, please be careful with the sugar, because the apples are already sweet.",
+  "Cut the apples into thin slices and place them on top in a circle.",
+  "Bake it for forty minutes, and let it cool completely.",
+  "It tastes even better the next day, if there's any left."
+ ],
+ "seg": [
+  "Today I'm going to show you how to make a simple apple cake. You'll need two hundred grams of ",
+  ", three eggs, some butter, and four large apples. Make sure that the butter is soft ",
+  " you start, or it'll be difficult to mix. ",
+  " the eggs and beat the whites until they're light. Now, please be ",
+  " with the sugar, because the apples are already sweet. Cut the apples into thin slices and place them on top in a circle. Bake it for forty minutes, and let it cool ",
+  ". It tastes even better the next day, if there's any ",
+  "."
+ ],
+ "ans": [
+  "flour",
+  "before",
+  "Separate",
+  "careful",
+  "completely",
+  "left"
+ ],
+ "t": [
+  [
+   0.4,
+   3.56
+  ],
+  [
+   3.87,
+   8.24
+  ],
+  [
+   8.67,
+   12.92
+  ],
+  [
+   13.41,
+   16.05
+  ],
+  [
+   16.33,
+   20.26
+  ],
+  [
+   20.69,
+   24.38
+  ],
+  [
+   24.81,
+   27.55
+  ],
+  [
+   27.87,
+   30.69
+  ]
+ ],
+ "dur": 31.0
+}

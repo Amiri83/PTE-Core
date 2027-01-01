@@ -1,0 +1,59 @@
+{
+ "id": "b8",
+ "type": "b",
+ "title": "Learning to say no",
+ "seg": [
+  "Saying yes to every request may seem polite, but it ",
+  " leads to stress and poor work. If you cannot help, say so clearly and ",
+  ". A long explanation usually ",
+  " like an excuse. It can be useful to suggest ",
+  ", such as another day or another person. Most colleagues will respect an honest answer far more ",
+  " a promise you cannot keep."
+ ],
+ "o": [
+  [
+   "hardly",
+   "ever",
+   "yet",
+   "often"
+  ],
+  [
+   "briefer",
+   "brief",
+   "briefing",
+   "briefly"
+  ],
+  [
+   "listens",
+   "speaks",
+   "hears",
+   "sounds"
+  ],
+  [
+   "an opposite",
+   "an exception",
+   "an alternative",
+   "a difference"
+  ],
+  [
+   "as",
+   "that",
+   "then",
+   "than"
+  ]
+ ],
+ "ans": [
+  "often",
+  "briefly",
+  "sounds",
+  "an alternative",
+  "than"
+ ],
+ "why": [
+  "Often fits a general habit.",
+  "Say so clearly and briefly: two adverbs.",
+  "Something sounds like an excuse.",
+  "Another possibility is an alternative.",
+  "More… than."
+ ]
+}

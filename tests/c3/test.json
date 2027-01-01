@@ -1,0 +1,25 @@
+{
+ "id": "c3",
+ "type": "c",
+ "title": "A letter to the editor",
+ "lines": [
+  "I read with interest your article about the plan to replace the old swimming pool on Grant Street with a modern sports centre. I have used the pool twice a week for thirty years, so you may expect me to be against the idea. I am not.",
+  "The roof leaks, the changing rooms are cold, and last winter the pool was closed for eleven weeks. Repairing it again would cost almost half the price of a new building. I agree with the council that this would be money badly spent.",
+  "What worries me is something your article mentioned only in the last paragraph. The new centre will be built first, on the land beside the highway, and the old pool will be closed two years before the new one is ready. Where are the swimming clubs supposed to train? Where will several hundred children learn to swim? The nearest public pool is forty minutes away by bus, and it is already full.",
+  "The location is a problem, too. Most people walk to Grant Street. Nobody will walk along a highway in the dark.",
+  "I would like to suggest that the council keep the old pool open, even with shorter hours, until the new one opens its doors, and that it arrange a direct bus. With these two changes, I would be the first to buy a ticket."
+ ],
+ "q": "What does the writer want the council to do?",
+ "o": [
+  "Make tickets cheaper for children.",
+  "Cancel the new sports centre.",
+  "Keep the old pool open until the new one is ready.",
+  "Provide a bus to the new centre.",
+  "Repair the old pool completely."
+ ],
+ "a": [
+  2,
+  3
+ ],
+ "why": "The last paragraph has two requests: keep the old pool open and arrange a direct bus. The writer agrees that repairing it would be badly spent money."
+}

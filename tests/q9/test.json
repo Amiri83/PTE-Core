@@ -1,0 +1,18 @@
+{
+ "id": "q9",
+ "type": "q",
+ "title": "Question 9",
+ "lines": [
+  "What do you need to hold over your head when it rains?"
+ ],
+ "ans": [
+  "umbrella"
+ ],
+ "t": [
+  [
+   0.4,
+   2.85
+  ]
+ ],
+ "dur": 3.3
+}

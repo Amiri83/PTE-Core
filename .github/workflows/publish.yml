@@ -3,7 +3,7 @@ name: Publish
 on:
   push:
     branches: [main]
-    paths: ['tests/**', 'assets/index.html', 'words.txt', 'pack.py', '.github/workflows/publish.yml']
+    paths: ['tests/**', 'assets/index.html', 'assets/tasks.js', 'words.txt', 'pack.py', '.github/workflows/publish.yml']
   workflow_dispatch:
 permissions:
   contents: write

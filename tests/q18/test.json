@@ -1,0 +1,19 @@
+{
+ "id": "q18",
+ "type": "q",
+ "title": "Question 18",
+ "lines": [
+  "Where do airplanes take off and land?"
+ ],
+ "ans": [
+  "airport",
+  "runway"
+ ],
+ "t": [
+  [
+   0.4,
+   2.32
+  ]
+ ],
+ "dur": 2.6
+}

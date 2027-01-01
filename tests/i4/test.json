@@ -1,0 +1,51 @@
+{
+ "id": "i4",
+ "type": "i",
+ "title": "Coffee and tea",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">Drinks sold per day at the Station Café</text><line x1=\"70\" y1=\"350\" x2=\"610\" y2=\"350\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"355\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">0</text><line x1=\"70\" y1=\"307\" x2=\"610\" y2=\"307\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"312\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">50</text><line x1=\"70\" y1=\"263\" x2=\"610\" y2=\"263\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"268\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">100</text><line x1=\"70\" y1=\"220\" x2=\"610\" y2=\"220\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"225\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">150</text><line x1=\"70\" y1=\"177\" x2=\"610\" y2=\"177\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"182\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">200</text><line x1=\"70\" y1=\"133\" x2=\"610\" y2=\"133\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"138\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">250</text><line x1=\"70\" y1=\"90\" x2=\"610\" y2=\"90\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">300</text><rect x=\"93\" y=\"194\" width=\"42\" height=\"156\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"114\" y=\"188\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">180</text><rect x=\"138\" y=\"272\" width=\"42\" height=\"78\" rx=\"0\" fill=\"#d98a29\" stroke=\"none\"/><text x=\"159\" y=\"266\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">90</text><text x=\"138\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Spring</text><rect x=\"228\" y=\"246\" width=\"42\" height=\"104\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"249\" y=\"240\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">120</text><rect x=\"272\" y=\"151\" width=\"42\" height=\"199\" rx=\"0\" fill=\"#d98a29\" stroke=\"none\"/><text x=\"294\" y=\"145\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">230</text><text x=\"272\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Summer</text><rect x=\"363\" y=\"168\" width=\"42\" height=\"182\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"384\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">210</text><rect x=\"408\" y=\"281\" width=\"42\" height=\"69\" rx=\"0\" fill=\"#d98a29\" stroke=\"none\"/><text x=\"429\" y=\"275\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">80</text><text x=\"408\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Autumn</text><rect x=\"498\" y=\"125\" width=\"42\" height=\"225\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"519\" y=\"119\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">260</text><rect x=\"542\" y=\"324\" width=\"42\" height=\"26\" rx=\"0\" fill=\"#d98a29\" stroke=\"none\"/><text x=\"564\" y=\"318\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">30</text><text x=\"542\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Winter</text><rect x=\"200\" y=\"390\" width=\"14\" height=\"14\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"220\" y=\"402\" text-anchor=\"start\" font-size=\"14\" fill=\"#1a2725\">Coffee</text><rect x=\"350\" y=\"390\" width=\"14\" height=\"14\" rx=\"0\" fill=\"#d98a29\" stroke=\"none\"/><text x=\"370\" y=\"402\" text-anchor=\"start\" font-size=\"14\" fill=\"#1a2725\">Iced tea</text></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "drink",
+    "café",
+    "cafe",
+    "sold",
+    "sale"
+   ]
+  },
+  {
+   "t": "Coffee is highest in winter",
+   "k": [
+    "winter"
+   ]
+  },
+  {
+   "t": "Iced tea is highest in summer",
+   "k": [
+    "summer"
+   ]
+  },
+  {
+   "t": "You give numbers",
+   "k": [
+    "hundred",
+    "260",
+    "230",
+    "sixty",
+    "thirty"
+   ]
+  },
+  {
+   "t": "You give a conclusion",
+   "k": [
+    "overall",
+    "weather",
+    "season",
+    "opposite",
+    "conclusion"
+   ]
+  }
+ ],
+ "model": "This bar chart compares the sales of coffee and iced tea at the Station Café in four seasons. Coffee is most popular in winter, with two hundred and sixty cups a day, and least popular in summer. Iced tea shows the opposite pattern. It reaches two hundred and thirty in summer but only thirty in winter. Overall, sales clearly depend on the weather."
+}

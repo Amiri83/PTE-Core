@@ -1,0 +1,59 @@
+{
+ "id": "b11",
+ "type": "b",
+ "title": "Starting a small business",
+ "seg": [
+  "Before you open a shop or a café, find ",
+  " whether people in the area really need it. Talk to possible customers and ",
+  " your prices with those of your competitors. Many new owners ",
+  " how much money they will need in the first year, when there is often no ",
+  ". It is wise to keep your job ",
+  " the business can support you."
+ ],
+ "o": [
+  [
+   "off",
+   "up",
+   "on",
+   "out"
+  ],
+  [
+   "to compare",
+   "comparing",
+   "compared",
+   "compare"
+  ],
+  [
+   "undertake",
+   "underestimate",
+   "understand",
+   "undergo"
+  ],
+  [
+   "win",
+   "benefits",
+   "advantage",
+   "profit"
+  ],
+  [
+   "by",
+   "until",
+   "during",
+   "since"
+  ]
+ ],
+ "ans": [
+  "out",
+  "compare",
+  "underestimate",
+  "profit",
+  "until"
+ ],
+ "why": [
+  "Find out means to discover.",
+  "Talk… and compare: two instructions.",
+  "They think it is less than it is.",
+  "Money left after costs is profit.",
+  "Keep it up to that moment: until."
+ ]
+}

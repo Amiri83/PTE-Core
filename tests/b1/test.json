@@ -1,0 +1,59 @@
+{
+ "id": "b1",
+ "type": "b",
+ "title": "Sharing tools",
+ "seg": [
+  "In most homes, an electric drill is used for only a few minutes a year. It ",
+  " makes little sense for every family to own one. Tool libraries offer a simple solution: members pay a small yearly ",
+  " and can borrow anything from a ladder to a sewing machine. The idea is not new, but it has ",
+  " popular again as prices rise and apartments get smaller. Volunteers check each item when it is ",
+  ", and many libraries also run evening classes, so that people learn how to use the tools ",
+  "."
+ ],
+ "o": [
+  [
+   "however",
+   "therefore",
+   "meanwhile",
+   "otherwise"
+  ],
+  [
+   "fine",
+   "fee",
+   "debt",
+   "salary"
+  ],
+  [
+   "becomes",
+   "becoming",
+   "became",
+   "become"
+  ],
+  [
+   "arrived",
+   "returned",
+   "turned",
+   "replied"
+  ],
+  [
+   "safely",
+   "safer",
+   "safety",
+   "safe"
+  ]
+ ],
+ "ans": [
+  "therefore",
+  "fee",
+  "become",
+  "returned",
+  "safely"
+ ],
+ "why": [
+  "The second sentence is a result of the first.",
+  "You pay a fee to be a member. A salary is paid to you.",
+  "After has, use the third form: has become.",
+  "You return something you borrowed.",
+  "How do they use the tools? An adverb: safely."
+ ]
+}

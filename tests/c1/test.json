@@ -1,0 +1,24 @@
+{
+ "id": "c1",
+ "type": "c",
+ "title": "The corner store",
+ "lines": [
+  "When a large supermarket opened two blocks away, everyone expected Mr. Lam's corner store to close within a year. That was in 2011. Today, the small shop is still there, and on weekday mornings there is usually a line at the counter.",
+  "Mr. Lam says he understood quickly that he could not win on price. A chain that buys ten thousand cartons of milk will always sell them for less. So he looked for things the supermarket did not do. He started opening at six, when nurses from the nearby hospital finish their night shift. He learned the names of his customers and ordered products that only a few of them wanted, such as a certain kind of Polish mustard. When older neighbours were unable to leave home during a cold winter, his son delivered their groceries on foot.",
+  "He also made mistakes. For a while, he sold hot meals, but the kitchen was expensive, and most of the food was thrown away. He gave up the idea after four months.",
+  "His daughter, who studies business, has suggested that he open a second store. Mr. Lam is not convinced. \"I would have to hire people I don't know, to serve people I don't know,\" he says. \"That is exactly what the supermarket does.\""
+ ],
+ "q": "According to the text, how did Mr. Lam keep his customers?",
+ "o": [
+  "He ordered products for individual customers.",
+  "He offered hot meals.",
+  "He opened a second store.",
+  "He opened early in the morning.",
+  "He lowered his prices."
+ ],
+ "a": [
+  0,
+  3
+ ],
+ "why": "He opens at six and orders things only a few customers want. He could not win on price, the meals failed, and the second store is only his daughter's idea."
+}

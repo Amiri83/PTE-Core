@@ -1,0 +1,18 @@
+{
+ "id": "q8",
+ "type": "q",
+ "title": "Question 8",
+ "lines": [
+  "What do we call a doctor who takes care of your teeth?"
+ ],
+ "ans": [
+  "dentist"
+ ],
+ "t": [
+  [
+   0.4,
+   2.92
+  ]
+ ],
+ "dur": 3.3
+}

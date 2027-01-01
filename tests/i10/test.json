@@ -1,0 +1,63 @@
+{
+ "id": "i10",
+ "type": "i",
+ "title": "A street then and now",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">Harbour Street in 2005 and 2025</text><rect x=\"20\" y=\"60\" width=\"290\" height=\"320\" rx=\"0\" fill=\"#f2f6f4\" stroke=\"#bfcec9\"/><text x=\"165\" y=\"88\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1a2725\">2005</text><rect x=\"35\" y=\"110\" width=\"75\" height=\"90\" rx=\"3\" fill=\"#fff3d1\" stroke=\"#536661\"/><text x=\"72\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Shop</text><rect x=\"125\" y=\"110\" width=\"75\" height=\"90\" rx=\"3\" fill=\"#fff3d1\" stroke=\"#536661\"/><text x=\"162\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Bank</text><rect x=\"215\" y=\"110\" width=\"80\" height=\"90\" rx=\"3\" fill=\"#d9d0cb\" stroke=\"#536661\"/><text x=\"255\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Factory</text><rect x=\"20\" y=\"220\" width=\"290\" height=\"90\" rx=\"0\" fill=\"#9a9a96\" stroke=\"none\"/><text x=\"165\" y=\"245\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\">Four-lane road</text><rect x=\"40\" y=\"262\" width=\"42\" height=\"20\" rx=\"6\" fill=\"#b4483c\" stroke=\"none\"/><rect x=\"110\" y=\"262\" width=\"42\" height=\"20\" rx=\"6\" fill=\"#4a6fa5\" stroke=\"none\"/><rect x=\"180\" y=\"262\" width=\"42\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"none\"/><rect x=\"250\" y=\"262\" width=\"42\" height=\"20\" rx=\"6\" fill=\"#d98a29\" stroke=\"none\"/><rect x=\"20\" y=\"320\" width=\"290\" height=\"45\" rx=\"0\" fill=\"#c9c9c5\" stroke=\"none\"/><text x=\"165\" y=\"347\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Parking</text><rect x=\"330\" y=\"60\" width=\"290\" height=\"320\" rx=\"0\" fill=\"#f2f6f4\" stroke=\"#bfcec9\"/><text x=\"475\" y=\"88\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1a2725\">2025</text><rect x=\"345\" y=\"110\" width=\"75\" height=\"90\" rx=\"3\" fill=\"#fff3d1\" stroke=\"#536661\"/><text x=\"382\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Shop</text><rect x=\"435\" y=\"110\" width=\"75\" height=\"90\" rx=\"3\" fill=\"#fff3d1\" stroke=\"#536661\"/><text x=\"472\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Café</text><rect x=\"525\" y=\"110\" width=\"80\" height=\"90\" rx=\"3\" fill=\"#dbe5f3\" stroke=\"#536661\"/><text x=\"565\" y=\"151\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Apart-</text><text x=\"565\" y=\"169\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">ments</text><rect x=\"330\" y=\"220\" width=\"290\" height=\"110\" rx=\"0\" fill=\"#e6d9bd\" stroke=\"none\"/><text x=\"475\" y=\"318\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Pedestrian zone</text><rect x=\"367\" y=\"262\" width=\"6\" height=\"14\" rx=\"0\" fill=\"#8a6242\" stroke=\"none\"/><circle cx=\"370\" cy=\"254\" r=\"14\" fill=\"#4f9a5f\"/><rect x=\"437\" y=\"262\" width=\"6\" height=\"14\" rx=\"0\" fill=\"#8a6242\" stroke=\"none\"/><circle cx=\"440\" cy=\"254\" r=\"14\" fill=\"#4f9a5f\"/><rect x=\"507\" y=\"262\" width=\"6\" height=\"14\" rx=\"0\" fill=\"#8a6242\" stroke=\"none\"/><circle cx=\"510\" cy=\"254\" r=\"14\" fill=\"#4f9a5f\"/><rect x=\"577\" y=\"262\" width=\"6\" height=\"14\" rx=\"0\" fill=\"#8a6242\" stroke=\"none\"/><circle cx=\"580\" cy=\"254\" r=\"14\" fill=\"#4f9a5f\"/><rect x=\"330\" y=\"335\" width=\"290\" height=\"30\" rx=\"0\" fill=\"#a9cdb0\" stroke=\"none\"/><text x=\"475\" y=\"355\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1a2725\">Cycle path</text></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "street",
+    "harbour",
+    "harbor",
+    "picture",
+    "compare"
+   ]
+  },
+  {
+   "t": "How it was in 2005",
+   "k": [
+    "2005",
+    "road",
+    "four",
+    "traffic",
+    "parking",
+    "cars",
+    "factory"
+   ]
+  },
+  {
+   "t": "How it is in 2025",
+   "k": [
+    "2025",
+    "pedestrian",
+    "tree",
+    "cycle",
+    "bike",
+    "now"
+   ]
+  },
+  {
+   "t": "One building changed",
+   "k": [
+    "bank",
+    "café",
+    "cafe",
+    "apartment",
+    "factory"
+   ]
+  },
+  {
+   "t": "You give a conclusion",
+   "k": [
+    "overall",
+    "greener",
+    "quieter",
+    "conclusion",
+    "pleasant",
+    "better"
+   ]
+  }
+ ],
+ "model": "These pictures compare Harbour Street in 2005 and 2025. In 2005, there was a busy road with four lanes and a parking area. There was also a bank and a factory. By 2025, the road had been replaced by a pedestrian zone with trees and a cycle path. The bank has become a café, and the factory has been turned into apartments. Overall, the street is now greener and quieter."
+}

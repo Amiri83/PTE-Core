@@ -1,0 +1,94 @@
+{
+ "id": "j3",
+ "type": "j",
+ "title": "A year without buying clothes",
+ "kind": "Radio interview",
+ "lines": [
+  "Well, it started as a bit of a joke, to be honest.",
+  "I was moving house, and I counted forty-one T-shirts.",
+  "Forty-one!",
+  "So I told my sister I wouldn't buy a single piece of clothing for a year, and she bet me fifty pounds I couldn't do it.",
+  "The first two months were awful.",
+  "I used to go shopping when I was bored, you see, so suddenly I had these empty Saturday afternoons.",
+  "In the end, I joined a choir, which I still go to, and I absolutely love it.",
+  "The other thing I learned was how to repair things.",
+  "I'd never sewn on a button in my life, and now I can shorten a pair of trousers.",
+  "People always ask how much I saved, and I'm afraid I didn't keep a record.",
+  "Probably a few hundred pounds, but I spent quite a lot of it on going out with my new friends.",
+  "Would I do it again?",
+  "Not for a whole year, no.",
+  "But these days I wait a week before I buy anything, and usually I find I don't want it any more."
+ ],
+ "q": "What did the speaker gain from the experience?",
+ "o": [
+  "A job in a clothes shop.",
+  "A better relationship with her sister.",
+  "A large amount of savings.",
+  "A new hobby.",
+  "A practical skill."
+ ],
+ "a": [
+  3,
+  4
+ ],
+ "why": "She joined a choir and learned to repair clothes. She did not keep a record of the money and spent much of it.",
+ "t": [
+  [
+   0.4,
+   3.0
+  ],
+  [
+   3.35,
+   6.33
+  ],
+  [
+   6.66,
+   7.98
+  ],
+  [
+   8.45,
+   14.72
+  ],
+  [
+   15.04,
+   16.77
+  ],
+  [
+   17.1,
+   22.37
+  ],
+  [
+   22.69,
+   26.98
+  ],
+  [
+   27.47,
+   30.05
+  ],
+  [
+   30.44,
+   34.88
+  ],
+  [
+   35.16,
+   39.36
+  ],
+  [
+   39.68,
+   44.52
+  ],
+  [
+   45.0,
+   46.3
+  ],
+  [
+   46.73,
+   48.29
+  ],
+  [
+   48.74,
+   53.84
+  ]
+ ],
+ "dur": 54.3
+}

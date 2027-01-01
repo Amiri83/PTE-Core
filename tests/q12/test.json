@@ -1,0 +1,18 @@
+{
+ "id": "q12",
+ "type": "q",
+ "title": "Question 12",
+ "lines": [
+  "Which piece of paper proves that you paid for something in a store?"
+ ],
+ "ans": [
+  "receipt"
+ ],
+ "t": [
+  [
+   0.4,
+   3.83
+  ]
+ ],
+ "dur": 4.1
+}

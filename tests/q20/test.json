@@ -1,0 +1,19 @@
+{
+ "id": "q20",
+ "type": "q",
+ "title": "Question 20",
+ "lines": [
+  "Which is heavier, a kilogram or a gram?"
+ ],
+ "ans": [
+  "kilogram",
+  "kilo"
+ ],
+ "t": [
+  [
+   0.4,
+   2.58
+  ]
+ ],
+ "dur": 2.9
+}

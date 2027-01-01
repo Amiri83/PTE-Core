@@ -1,0 +1,46 @@
+{
+ "id": "m5",
+ "type": "m",
+ "title": "Helping a friend move to your city",
+ "lines": [
+  "Your friend Julia has found a job in your city and will move there in September. She has asked you for advice. Write an email to Julia. In your email, you should:"
+ ],
+ "points": [
+  {
+   "t": "recommend an area to live in",
+   "k": [
+    "area",
+    "neighbourhood",
+    "neighborhood",
+    "street",
+    "live",
+    "downtown",
+    "apartment"
+   ]
+  },
+  {
+   "t": "give information about transport",
+   "k": [
+    "bus",
+    "train",
+    "bike",
+    "transport",
+    "transit",
+    "car",
+    "walk"
+   ]
+  },
+  {
+   "t": "offer to help her",
+   "k": [
+    "help",
+    "stay with",
+    "pick you up",
+    "show you",
+    "visit",
+    "carry"
+   ]
+  }
+ ],
+ "model": "Hi Julia,\n\nCongratulations on your new job! I'm so happy that we'll finally live in the same city.\n\nI'd recommend looking for an apartment in Riverside. It's quiet, the rents are reasonable, and there are plenty of cafés and parks. Try to start searching in July, because good places disappear quickly.\n\nYou won't need a car here. The number 9 bus goes directly downtown every ten minutes, and a monthly pass costs about a hundred dollars.\n\nYou're welcome to stay with me until you find something, and of course I'll help you carry the boxes!\n\nLet me know when you arrive.\n\nBest wishes,\nMina"
+}

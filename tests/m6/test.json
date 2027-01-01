@@ -1,0 +1,41 @@
+{
+ "id": "m6",
+ "type": "m",
+ "title": "A course you could not finish",
+ "lines": [
+  "You registered for an evening computer course, but your working hours have changed and you can no longer attend. Write an email to the school. In your email, you should:"
+ ],
+ "points": [
+  {
+   "t": "say which course you registered for",
+   "k": [
+    "course",
+    "class",
+    "register"
+   ]
+  },
+  {
+   "t": "explain why you cannot attend",
+   "k": [
+    "work",
+    "shift",
+    "hour",
+    "schedule",
+    "job"
+   ]
+  },
+  {
+   "t": "ask about a refund or another date",
+   "k": [
+    "refund",
+    "money",
+    "another",
+    "transfer",
+    "later",
+    "weekend",
+    "online"
+   ]
+  }
+ ],
+ "model": "Dear Sir or Madam,\n\nI registered for the evening course Introduction to Spreadsheets, which began on January 11. I have attended the first two classes and enjoyed them very much.\n\nUnfortunately, my employer has changed my schedule, and I now work until nine o'clock from Monday to Friday. For this reason, I can no longer come to the lessons.\n\nWould it be possible to transfer to a weekend or online course? If not, I would like to ask for a refund for the eight remaining classes.\n\nMy student number is 30418. Thank you in advance for your help.\n\nKind regards,\nLeila Karimi"
+}

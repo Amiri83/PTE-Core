@@ -1,0 +1,25 @@
+{
+ "id": "a6",
+ "type": "a",
+ "title": "Volunteer drivers",
+ "lines": [
+  "The community centre is looking for volunteer drivers to take older residents to medical appointments.",
+  "Drivers need a valid licence, a reliable car, and a few free hours each week.",
+  "The centre pays for fuel and offers a short training session on the first Tuesday of every month."
+ ],
+ "t": [
+  [
+   0.4,
+   6.35
+  ],
+  [
+   6.84,
+   11.79
+  ],
+  [
+   12.05,
+   17.19
+  ]
+ ],
+ "dur": 17.6
+}

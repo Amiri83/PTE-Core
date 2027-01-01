@@ -1,0 +1,59 @@
+{
+ "id": "b2",
+ "type": "b",
+ "title": "Working with your hands",
+ "seg": [
+  "For many years, parents encouraged their children to go to university ",
+  " than learn a trade. Today, there are not enough electricians, plumbers, and carpenters, and those who do this work can ",
+  " more than some office workers. Training usually takes four years, ",
+  " which students are paid as they learn. The job can be physically ",
+  ", but surveys show that people in the trades are often more ",
+  " with their work than people who sit at a desk."
+ ],
+ "o": [
+  [
+   "other",
+   "rather",
+   "better",
+   "instead"
+  ],
+  [
+   "gain",
+   "earn",
+   "win",
+   "reach"
+  ],
+  [
+   "since",
+   "until",
+   "during",
+   "while"
+  ],
+  [
+   "demands",
+   "demanded",
+   "demanding",
+   "demand"
+  ],
+  [
+   "satisfaction",
+   "satisfy",
+   "satisfied",
+   "satisfying"
+  ]
+ ],
+ "ans": [
+  "rather",
+  "earn",
+  "during",
+  "demanding",
+  "satisfied"
+ ],
+ "why": [
+  "The expression is rather than. Instead needs of.",
+  "You earn money for work.",
+  "During which: in this time. While cannot go before which.",
+  "The job demands a lot, so it is demanding.",
+  "People are satisfied; a job is satisfying."
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "q1",
+ "type": "q",
+ "title": "Question 1",
+ "lines": [
+  "What do you call the person who flies an airplane?"
+ ],
+ "ans": [
+  "pilot",
+  "captain"
+ ],
+ "t": [
+  [
+   0.4,
+   3.11
+  ]
+ ],
+ "dur": 3.6
+}

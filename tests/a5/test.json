@@ -1,0 +1,25 @@
+{
+ "id": "a5",
+ "type": "a",
+ "title": "Learning to cook",
+ "lines": [
+  "You do not need expensive equipment to become a good cook.",
+  "A sharp knife, a heavy pan, and a little patience are enough to begin.",
+  "Choose three simple recipes, prepare them every week, and change one ingredient each time until you feel confident."
+ ],
+ "t": [
+  [
+   0.4,
+   4.26
+  ],
+  [
+   4.69,
+   9.26
+  ],
+  [
+   9.67,
+   17.46
+  ]
+ ],
+ "dur": 18.0
+}

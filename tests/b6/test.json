@@ -1,0 +1,59 @@
+{
+ "id": "b6",
+ "type": "b",
+ "title": "Bringing a dog to work",
+ "seg": [
+  "More and more companies ",
+  " their employees to bring their dogs to the office. Supporters say that animals ",
+  " stress and help colleagues from different departments start a conversation. But the idea can cause problems ",
+  " there are clear rules. Some people are afraid of dogs, and ",
+  " are allergic to them. Before changing its policy, a company should ask all its staff and, if ",
+  ", keep certain rooms free of animals."
+ ],
+ "o": [
+  [
+   "let",
+   "allow",
+   "make",
+   "agree"
+  ],
+  [
+   "shorten",
+   "decline",
+   "reduce",
+   "fall"
+  ],
+  [
+   "because",
+   "when",
+   "unless",
+   "if"
+  ],
+  [
+   "other",
+   "the other",
+   "others",
+   "another"
+  ],
+  [
+   "necessity",
+   "necessarily",
+   "need",
+   "necessary"
+  ]
+ ],
+ "ans": [
+  "allow",
+  "reduce",
+  "unless",
+  "others",
+  "necessary"
+ ],
+ "why": [
+  "Allow someone to do something. Let has no to.",
+  "Stress is reduced by something. Decline and fall take no object.",
+  "Problems happen if there are no rules: unless.",
+  "Some people… others.",
+  "If necessary is a fixed expression."
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "t1",
+ "type": "t",
+ "title": "A noisy neighbour",
+ "lines": [
+  "You live in an apartment building. Your upstairs neighbour has been playing loud music late at night, and you have to get up early for work. You meet the neighbour in the hallway. What do you say?"
+ ],
+ "points": [
+  {
+   "t": "You are friendly and introduce the topic",
+   "k": [
+    "hi",
+    "hello",
+    "excuse",
+    "sorry to",
+    "neighbour",
+    "neighbor",
+    "live below",
+    "downstairs"
+   ]
+  },
+  {
+   "t": "You explain the noise problem",
+   "k": [
+    "music",
+    "noise",
+    "loud",
+    "hear"
+   ]
+  },
+  {
+   "t": "You say why it matters",
+   "k": [
+    "work",
+    "sleep",
+    "early",
+    "wake",
+    "tired"
+   ]
+  },
+  {
+   "t": "You ask for a solution",
+   "k": [
+    "could you",
+    "would you",
+    "turn it down",
+    "lower",
+    "quiet",
+    "headphone",
+    "after ten"
+   ]
+  }
+ ],
+ "model": "Hi there, I'm Sam from the apartment below yours. I hope you don't mind me mentioning this, but I can hear your music quite clearly late at night. I have to get up at five for work, so I haven't been sleeping well. Would you mind turning it down after ten, or maybe using headphones? I'd really appreciate it. Thanks for understanding.",
+ "t": [
+  [
+   0.4,
+   10.58
+  ]
+ ],
+ "dur": 10.9
+}

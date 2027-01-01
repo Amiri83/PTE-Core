@@ -1,0 +1,15 @@
+{
+ "id": "r3",
+ "type": "r",
+ "title": "Sentence 3",
+ "lines": [
+  "Your appointment has been moved to next Wednesday."
+ ],
+ "t": [
+  [
+   0.4,
+   2.98
+  ]
+ ],
+ "dur": 3.4
+}

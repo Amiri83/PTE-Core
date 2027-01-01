@@ -1,0 +1,52 @@
+{
+ "id": "i3",
+ "type": "i",
+ "title": "Where the money goes",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">Monthly spending of an average family</text><path d=\"M230 225L230.0 65.0A160 160 0 0 1 339.5 341.6Z\" fill=\"#14695a\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"328\" y=\"192\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">38%</text><rect x=\"430\" y=\"110\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"458\" y=\"125\" text-anchor=\"start\" font-size=\"16\" fill=\"#1a2725\">Housing</text><path d=\"M230 225L339.5 341.6A160 160 0 0 1 136.0 354.4Z\" fill=\"#d98a29\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"237\" y=\"336\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">22%</text><rect x=\"430\" y=\"152\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#d98a29\" stroke=\"none\"/><text x=\"458\" y=\"167\" text-anchor=\"start\" font-size=\"16\" fill=\"#1a2725\">Food</text><path d=\"M230 225L136.0 354.4A160 160 0 0 1 71.3 204.9Z\" fill=\"#4a6fa5\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"134\" y=\"273\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">17%</text><rect x=\"430\" y=\"194\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#4a6fa5\" stroke=\"none\"/><text x=\"458\" y=\"209\" text-anchor=\"start\" font-size=\"16\" fill=\"#1a2725\">Transport</text><path d=\"M230 225L71.3 204.9A160 160 0 0 1 136.0 95.6Z\" fill=\"#b4483c\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">13%</text><rect x=\"430\" y=\"236\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#b4483c\" stroke=\"none\"/><text x=\"458\" y=\"251\" text-anchor=\"start\" font-size=\"16\" fill=\"#1a2725\">Free time</text><path d=\"M230 225L136.0 95.6A160 160 0 0 1 230.0 65.0Z\" fill=\"#7a6a9b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"198\" y=\"131\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">10%</text><rect x=\"430\" y=\"278\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#7a6a9b\" stroke=\"none\"/><text x=\"458\" y=\"293\" text-anchor=\"start\" font-size=\"16\" fill=\"#1a2725\">Other</text></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "spend",
+    "money",
+    "family",
+    "budget"
+   ]
+  },
+  {
+   "t": "Housing is the largest",
+   "k": [
+    "housing",
+    "rent",
+    "home"
+   ]
+  },
+  {
+   "t": "Food is second",
+   "k": [
+    "food"
+   ]
+  },
+  {
+   "t": "You mention a smaller part",
+   "k": [
+    "transport",
+    "free time",
+    "leisure",
+    "other"
+   ]
+  },
+  {
+   "t": "You give a conclusion",
+   "k": [
+    "overall",
+    "conclusion",
+    "together",
+    "more than half",
+    "sixty",
+    "in short"
+   ]
+  }
+ ],
+ "model": "This pie chart shows how an average family spends its money each month. Housing is the largest part, at thirty-eight percent. Food is second, at twenty-two percent, and transport takes seventeen percent. Free time accounts for thirteen percent, and the remaining ten percent goes to other things. Overall, housing and food together make up more than half of the budget."
+}

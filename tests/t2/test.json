@@ -1,0 +1,58 @@
+{
+ "id": "t2",
+ "type": "t",
+ "title": "Late for a deadline",
+ "lines": [
+  "You promised your manager a report by this afternoon. One of your colleagues is sick, and you are still missing some important numbers. You need more time. You call your manager. What do you say?"
+ ],
+ "points": [
+  {
+   "t": "You say what you are calling about",
+   "k": [
+    "report"
+   ]
+  },
+  {
+   "t": "You apologize or admit the delay",
+   "k": [
+    "sorry",
+    "apologi",
+    "late",
+    "delay",
+    "not ready",
+    "won't be"
+   ]
+  },
+  {
+   "t": "You give the reason",
+   "k": [
+    "sick",
+    "ill",
+    "number",
+    "figure",
+    "missing",
+    "colleague"
+   ]
+  },
+  {
+   "t": "You suggest a new time",
+   "k": [
+    "tomorrow",
+    "morning",
+    "noon",
+    "more time",
+    "extra",
+    "end of the day",
+    "monday"
+   ]
+  }
+ ],
+ "model": "Hello Maria, I'm calling about the report that's due this afternoon. I'm sorry, but it won't be ready in time. Daniel is sick today, and he has the sales numbers that I still need. I've finished everything else. Would it be all right if I sent it tomorrow by noon? If you need something today, I can send you the draft right now.",
+ "t": [
+  [
+   0.4,
+   12.41
+  ]
+ ],
+ "dur": 12.8
+}

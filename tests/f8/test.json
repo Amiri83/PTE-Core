@@ -1,0 +1,27 @@
+{
+ "id": "f8",
+ "type": "f",
+ "title": "A delayed train",
+ "seg": [
+  "We are sorry to ",
+  " that the 8:15 train to Kingston will ",
+  " approximately forty minutes late. This is ",
+  " to a problem with the signals. Passengers with an urgent ",
+  " should speak to a member of staff."
+ ],
+ "ans": [
+  "announce",
+  "depart",
+  "due",
+  "connection"
+ ],
+ "box": [
+  "tell",
+  "because",
+  "due",
+  "depart",
+  "connection",
+  "announce",
+  "leaving"
+ ]
+}

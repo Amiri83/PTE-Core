@@ -1,0 +1,89 @@
+{
+ "id": "j4",
+ "type": "j",
+ "title": "Advice for new cyclists",
+ "kind": "Community talk",
+ "lines": [
+  "So, you've bought a bicycle, and you'd like to ride it to work.",
+  "Great decision.",
+  "Let me save you from a few mistakes that almost everybody makes.",
+  "Number one: don't try the route for the first time on a Monday morning.",
+  "Go on a Sunday, when the streets are empty, and take your time.",
+  "You'll often find that the fastest way by car is the worst way by bike, and that there's a quiet street running right beside it.",
+  "Number two: people spend hundreds of dollars on special clothes, and honestly, you don't need them.",
+  "If it's under half an hour, ride in whatever you wear to work.",
+  "What you do need is a good lock, and I mean a really good one.",
+  "I'd say spend at least ten percent of the price of the bike on it.",
+  "And finally, don't worry about being fit enough.",
+  "Start with two days a week.",
+  "After a month, those two days will be the ones you look forward to."
+ ],
+ "q": "What does the speaker recommend?",
+ "o": [
+  "Cycling every day from the start.",
+  "Following the same route as by car.",
+  "Spending money on a strong lock.",
+  "Buying special cycling clothes.",
+  "Testing the route on a quiet day."
+ ],
+ "a": [
+  2,
+  4
+ ],
+ "why": "Try the route on a Sunday and buy a really good lock. He says special clothes are unnecessary, the car route is often worst, and two days a week are enough.",
+ "t": [
+  [
+   0.4,
+   3.62
+  ],
+  [
+   4.07,
+   5.1
+  ],
+  [
+   5.55,
+   9.31
+  ],
+  [
+   9.73,
+   13.48
+  ],
+  [
+   13.82,
+   17.23
+  ],
+  [
+   17.69,
+   25.63
+  ],
+  [
+   26.05,
+   31.86
+  ],
+  [
+   32.2,
+   35.61
+  ],
+  [
+   35.89,
+   39.47
+  ],
+  [
+   39.76,
+   43.17
+  ],
+  [
+   43.53,
+   46.06
+  ],
+  [
+   46.38,
+   47.79
+  ],
+  [
+   48.1,
+   51.85
+  ]
+ ],
+ "dur": 52.3
+}

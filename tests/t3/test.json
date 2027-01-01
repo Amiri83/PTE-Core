@@ -1,0 +1,56 @@
+{
+ "id": "t3",
+ "type": "t",
+ "title": "The wrong order",
+ "lines": [
+  "You ordered a blue winter jacket online, size medium. When the package arrives, you find a red jacket in size small. You are leaving on a trip next week and need the jacket. You call the store. What do you say?"
+ ],
+ "points": [
+  {
+   "t": "You say what you ordered",
+   "k": [
+    "order",
+    "jacket",
+    "blue",
+    "medium"
+   ]
+  },
+  {
+   "t": "You explain what is wrong",
+   "k": [
+    "wrong",
+    "red",
+    "small",
+    "instead"
+   ]
+  },
+  {
+   "t": "You mention the trip",
+   "k": [
+    "trip",
+    "travel",
+    "leav",
+    "next week"
+   ]
+  },
+  {
+   "t": "You ask for an exchange or a refund",
+   "k": [
+    "exchange",
+    "send",
+    "replace",
+    "refund",
+    "deliver",
+    "right one"
+   ]
+  }
+ ],
+ "model": "Hello, I'm calling about an order I received today. I ordered a blue winter jacket in size medium, but you sent me a red one in size small. I'm leaving on a trip next week, so I need the right jacket quickly. Could you please send the correct one by express delivery? I can return the other one today. My order number is four two seven one.",
+ "t": [
+  [
+   0.4,
+   11.6
+  ]
+ ],
+ "dur": 12.0
+}

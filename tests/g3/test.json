@@ -1,0 +1,19 @@
+{
+ "id": "g3",
+ "type": "g",
+ "title": "A review",
+ "lines": [
+  "I wanted to love this book. The first chapter, in which a young doctor arrives on a small island in the middle of a storm, is one of the best I have read this year. Unfortunately, the author then seems to lose interest in her. New characters appear on every second page, and by the end I could no longer remember who was married to whom. Readers who enjoy long family histories may be more patient than I was."
+ ],
+ "q": "How does the writer feel about the book?",
+ "o": [
+  "It started well but became confusing.",
+  "It was too short.",
+  "It is perfect for all readers.",
+  "It was boring from the beginning."
+ ],
+ "a": [
+  0
+ ],
+ "why": "The first chapter is praised; later there are too many characters."
+}

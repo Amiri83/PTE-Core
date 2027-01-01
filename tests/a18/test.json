@@ -1,0 +1,25 @@
+{
+ "id": "a18",
+ "type": "a",
+ "title": "Learning a language",
+ "lines": [
+  "Adults often believe they are too old to learn a new language, but research does not support this idea.",
+  "Although children may pick up an accent more easily, adults understand grammar faster and study with greater purpose.",
+  "Regular practice is more important than age."
+ ],
+ "t": [
+  [
+   0.4,
+   6.25
+  ],
+  [
+   6.72,
+   13.49
+  ],
+  [
+   13.89,
+   16.48
+  ]
+ ],
+ "dur": 16.8
+}

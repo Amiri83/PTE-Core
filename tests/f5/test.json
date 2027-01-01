@@ -1,0 +1,27 @@
+{
+ "id": "f5",
+ "type": "f",
+ "title": "Old photographs",
+ "seg": [
+  "If you have old family photographs, keep them in a cool, dark ",
+  ". Sunlight makes the colours ",
+  " over time. It is also a good idea to ",
+  " them, so that you have a digital ",
+  " if the originals are damaged."
+ ],
+ "ans": [
+  "place",
+  "fade",
+  "scan",
+  "copy"
+ ],
+ "box": [
+  "place",
+  "grow",
+  "forget",
+  "sample",
+  "copy",
+  "fade",
+  "scan"
+ ]
+}

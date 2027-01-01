@@ -1,0 +1,19 @@
+{
+ "id": "q7",
+ "type": "q",
+ "title": "Question 7",
+ "lines": [
+  "Which season comes after summer?"
+ ],
+ "ans": [
+  "fall",
+  "autumn"
+ ],
+ "t": [
+  [
+   0.4,
+   2.47
+  ]
+ ],
+ "dur": 2.9
+}

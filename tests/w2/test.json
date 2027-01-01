@@ -1,0 +1,44 @@
+{
+ "id": "w2",
+ "type": "w",
+ "title": "Why we waste food",
+ "lines": [
+  "Around one third of the food produced in the world is never eaten. In poorer countries, most of it is lost before it reaches the shops, because farmers lack good roads and cold storage. In richer countries, the problem is mainly at home. People buy more than they need, forget what is in the fridge, or throw food away because they misunderstand the date on the package.",
+  "Many labels say \"best before\", which refers to quality, not safety. Yogurt or bread is often perfectly fine several days after that date. Food experts say that looking, smelling, and tasting are usually enough to decide.",
+  "Wasting food also wastes the water, energy, and land that were used to grow it. Families can save hundreds of dollars a year with a few simple habits: planning meals, writing a shopping list, and cooking leftovers once a week. Some supermarkets help by selling oddly shaped vegetables at a lower price, and several apps now connect shoppers with restaurants that have unsold meals at the end of the day."
+ ],
+ "points": [
+  {
+   "t": "A large part of food is wasted",
+   "k": [
+    "third",
+    "waste",
+    "thrown",
+    "never eaten"
+   ]
+  },
+  {
+   "t": "People at home buy too much or misread dates",
+   "k": [
+    "buy",
+    "label",
+    "date",
+    "best before",
+    "home",
+    "household",
+    "misunderst"
+   ]
+  },
+  {
+   "t": "Simple habits such as planning save money",
+   "k": [
+    "plan",
+    "list",
+    "leftover",
+    "habit",
+    "save"
+   ]
+  }
+ ],
+ "model": "About one third of all food is wasted, and in richer countries this happens mainly at home because people buy too much and misunderstand date labels, but planning meals and using leftovers can save money and resources."
+}

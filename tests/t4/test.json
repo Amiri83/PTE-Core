@@ -1,0 +1,58 @@
+{
+ "id": "t4",
+ "type": "t",
+ "title": "A classmate's invitation",
+ "lines": [
+  "A classmate has invited you to her birthday dinner on Saturday evening. You would like to go, but your parents are visiting from another city that day. You want to keep a good relationship. What do you say to your classmate?"
+ ],
+ "points": [
+  {
+   "t": "You thank her for the invitation",
+   "k": [
+    "thank",
+    "invit",
+    "kind",
+    "lovely"
+   ]
+  },
+  {
+   "t": "You say you can't come",
+   "k": [
+    "can't",
+    "cannot",
+    "unfortunately",
+    "sorry",
+    "not be able",
+    "won't"
+   ]
+  },
+  {
+   "t": "You give the reason",
+   "k": [
+    "parent",
+    "visit",
+    "family"
+   ]
+  },
+  {
+   "t": "You offer something else",
+   "k": [
+    "another",
+    "instead",
+    "coffee",
+    "lunch",
+    "next week",
+    "celebrate",
+    "sunday"
+   ]
+  }
+ ],
+ "model": "Thank you so much for inviting me to your birthday dinner. It sounds wonderful, and I'd love to be there. Unfortunately, my parents are visiting from Calgary on Saturday, and I haven't seen them since summer. I'm really sorry to miss it. Could I take you out for lunch next week to celebrate instead? I hope you have a fantastic evening.",
+ "t": [
+  [
+   0.4,
+   12.94
+  ]
+ ],
+ "dur": 13.3
+}

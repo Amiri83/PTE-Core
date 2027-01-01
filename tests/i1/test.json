@@ -1,0 +1,50 @@
+{
+ "id": "i1",
+ "type": "i",
+ "title": "How people travel to work",
+ "svg": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial,Roboto,sans-serif\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"420\" rx=\"0\" fill=\"#fff\" stroke=\"none\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1a2725\">How people in Brookdale travel to work</text><line x1=\"70\" y1=\"350\" x2=\"610\" y2=\"350\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"355\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">0%</text><line x1=\"70\" y1=\"298\" x2=\"610\" y2=\"298\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"303\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">10%</text><line x1=\"70\" y1=\"246\" x2=\"610\" y2=\"246\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"251\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">20%</text><line x1=\"70\" y1=\"194\" x2=\"610\" y2=\"194\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"199\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">30%</text><line x1=\"70\" y1=\"142\" x2=\"610\" y2=\"142\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"147\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">40%</text><line x1=\"70\" y1=\"90\" x2=\"610\" y2=\"90\" stroke=\"#bfcec9\" stroke-width=\"1\"/><text x=\"62\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"#536661\">50%</text><rect x=\"88\" y=\"111\" width=\"68\" height=\"239\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"123\" y=\"105\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">46%</text><text x=\"124\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Car</text><rect x=\"196\" y=\"225\" width=\"68\" height=\"125\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"231\" y=\"219\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">24%</text><text x=\"232\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Bus</text><rect x=\"304\" y=\"277\" width=\"68\" height=\"73\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"339\" y=\"271\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">14%</text><text x=\"340\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Train</text><rect x=\"412\" y=\"298\" width=\"68\" height=\"52\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"447\" y=\"292\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">10%</text><text x=\"448\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">Bicycle</text><rect x=\"520\" y=\"319\" width=\"68\" height=\"31\" rx=\"0\" fill=\"#14695a\" stroke=\"none\"/><text x=\"555\" y=\"313\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1a2725\">6%</text><text x=\"556\" y=\"372\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1a2725\">On foot</text></svg>",
+ "points": [
+  {
+   "t": "You say what it shows",
+   "k": [
+    "work",
+    "travel",
+    "transport",
+    "commut"
+   ]
+  },
+  {
+   "t": "The car is the most common",
+   "k": [
+    "car",
+    "drive"
+   ]
+  },
+  {
+   "t": "The bus comes second",
+   "k": [
+    "bus"
+   ]
+  },
+  {
+   "t": "The smallest group",
+   "k": [
+    "foot",
+    "walk",
+    "six"
+   ]
+  },
+  {
+   "t": "You give a conclusion",
+   "k": [
+    "overall",
+    "conclusion",
+    "in general",
+    "in short",
+    "half",
+    "most people"
+   ]
+  }
+ ],
+ "model": "This bar chart shows how people in Brookdale travel to work. The most common way is by car, at forty-six percent. The bus is second, at twenty-four percent, followed by the train at fourteen percent. Cycling and walking are less popular, and only six percent go on foot. Overall, almost half of the people drive, while few choose an active way of travelling."
+}

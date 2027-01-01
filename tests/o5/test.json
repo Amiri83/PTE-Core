@@ -1,0 +1,20 @@
+{
+ "id": "o5",
+ "type": "o",
+ "title": "Learning to drive",
+ "lines": [
+  "My grandmother learned to drive when she was sixty-eight.",
+  "Until then, my grandfather had always taken her wherever she needed to go.",
+  "After he became ill, she realized that she would have to do it herself.",
+  "She failed the test twice, but she refused to give up.",
+  "On her third attempt, she passed, and she drove herself to the hospital to tell him."
+ ],
+ "mix": [
+  3,
+  1,
+  4,
+  0,
+  2
+ ],
+ "why": "Until then refers to the age of sixty-eight. He is the grandfather. Twice comes before the third attempt."
+}

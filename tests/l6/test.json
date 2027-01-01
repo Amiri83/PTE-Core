@@ -1,0 +1,63 @@
+{
+ "id": "l6",
+ "type": "l",
+ "title": "Changes to the bus",
+ "kind": "Announcement",
+ "lines": [
+  "Attention, all passengers.",
+  "Because of construction on Main Street, the number seven bus will take a different route from Monday.",
+  "It won't stop at the library or at the post office.",
+  "The nearest stop will be on Park Avenue, opposite the bank.",
+  "Passengers who need help getting to the new stop can speak to the driver or call our customer service team.",
+  "We expect the work to take about three weeks, depending on the weather.",
+  "Please allow extra time for your journey, and check our website for the latest information."
+ ],
+ "seg": [
+  "Attention, all ",
+  ". Because of ",
+  " on Main Street, the number seven bus will take a different route from Monday. It won't stop at the ",
+  " or at the post office. The nearest stop will be on Park Avenue, ",
+  " the bank. Passengers who need help getting to the new stop can speak to the driver or call our customer service team. We expect the work to take about three weeks, depending on the ",
+  ". Please allow extra time for your ",
+  ", and check our website for the latest information."
+ ],
+ "ans": [
+  "passengers",
+  "construction",
+  "library",
+  "opposite",
+  "weather",
+  "journey"
+ ],
+ "t": [
+  [
+   0.4,
+   2.04
+  ],
+  [
+   2.34,
+   7.89
+  ],
+  [
+   8.27,
+   11.11
+  ],
+  [
+   11.51,
+   14.84
+  ],
+  [
+   15.28,
+   21.66
+  ],
+  [
+   22.08,
+   26.0
+  ],
+  [
+   26.27,
+   31.61
+  ]
+ ],
+ "dur": 32.1
+}

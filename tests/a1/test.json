@@ -1,0 +1,25 @@
+{
+ "id": "a1",
+ "type": "a",
+ "title": "The farmers' market",
+ "lines": [
+  "The farmers' market opens every Saturday morning from May until October.",
+  "Visitors can buy fresh vegetables, homemade bread, and local honey directly from the people who produce them.",
+  "Parking is free, but the lot fills up quickly, so many regular customers prefer to walk or cycle."
+ ],
+ "t": [
+  [
+   0.4,
+   5.29
+  ],
+  [
+   5.7,
+   12.61
+  ],
+  [
+   13.05,
+   19.69
+  ]
+ ],
+ "dur": 20.0
+}

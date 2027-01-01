@@ -1,0 +1,41 @@
+{
+ "id": "w3",
+ "type": "w",
+ "title": "Learning music as an adult",
+ "lines": [
+  "Many adults say they would love to play an instrument but believe they should have started as children. Recent studies suggest that this belief is wrong. Although children's fingers may adapt faster, adults learn to read music more quickly and understand why they are practising.",
+  "Researchers in Spain followed a group of people between sixty and eighty-five who took piano lessons for four months. At the end, the group performed better on tests of attention and memory than a similar group who had done other leisure activities. They also described themselves as happier.",
+  "The biggest difficulty for adults is not ability but time. Jobs and children leave few free hours, and many learners give up after several weeks because they expect fast results. Teachers advise practising for fifteen minutes every day rather than two hours on the weekend. They also recommend joining a beginners' group, since people who play with others are much more likely to continue. The goal, they say, should be enjoyment rather than perfection."
+ ],
+ "points": [
+  {
+   "t": "Adults can learn an instrument well",
+   "k": [
+    "adult",
+    "older",
+    "never too late"
+   ]
+  },
+  {
+   "t": "It helps the brain or mood",
+   "k": [
+    "memory",
+    "attention",
+    "brain",
+    "happi"
+   ]
+  },
+  {
+   "t": "Short daily practice or a group helps them continue",
+   "k": [
+    "every day",
+    "daily",
+    "fifteen",
+    "short",
+    "regular",
+    "group"
+   ]
+  }
+ ],
+ "model": "Adults can successfully learn an instrument, and lessons may even improve memory and happiness, but because lack of time makes many give up, teachers recommend short daily practice, joining a group, and playing for enjoyment."
+}

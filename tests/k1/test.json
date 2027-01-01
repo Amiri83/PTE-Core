@@ -1,0 +1,67 @@
+{
+ "id": "k1",
+ "type": "k",
+ "title": "Learning from mistakes",
+ "kind": "Talk",
+ "lines": [
+  "At our company, we used to do what most companies do when something goes wrong.",
+  "We looked for the person who was responsible.",
+  "And do you know what happened?",
+  "People became very good at hiding their mistakes.",
+  "So a few years ago, we tried something different.",
+  "Once a month, somebody stands up, usually one of the managers, and talks for five minutes about something they got wrong.",
+  "Nobody is punished.",
+  "We just ask what we could change so that it doesn't happen again.",
+  "The number of serious problems has gone down by half, and I think that's because we now hear about the small ones early."
+ ],
+ "q": "Choose the paragraph that best summarizes the recording.",
+ "o": [
+  "A company asked its managers to find the people responsible for mistakes, so that fewer of them are hidden.",
+  "A company now punishes managers once a month when they make mistakes, and the number of problems has fallen.",
+  "A company found that small mistakes are not important and only discusses the serious ones.",
+  "A company reduced serious problems by letting people speak openly about their mistakes instead of punishing them."
+ ],
+ "a": [
+  3
+ ],
+ "why": "The change was from blaming to talking openly. Nobody is punished, and hearing about small problems early is the reason for the success.",
+ "t": [
+  [
+   0.4,
+   5.07
+  ],
+  [
+   5.51,
+   7.9
+  ],
+  [
+   8.18,
+   9.84
+  ],
+  [
+   10.18,
+   13.28
+  ],
+  [
+   13.74,
+   16.66
+  ],
+  [
+   17.15,
+   24.53
+  ],
+  [
+   25.0,
+   26.34
+  ],
+  [
+   26.63,
+   30.32
+  ],
+  [
+   30.59,
+   38.14
+  ]
+ ],
+ "dur": 38.4
+}

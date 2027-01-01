@@ -1,0 +1,18 @@
+{
+ "id": "q15",
+ "type": "q",
+ "title": "Question 15",
+ "lines": [
+  "What vehicle takes sick people to the hospital in an emergency?"
+ ],
+ "ans": [
+  "ambulance"
+ ],
+ "t": [
+  [
+   0.4,
+   3.86
+  ]
+ ],
+ "dur": 4.4
+}
