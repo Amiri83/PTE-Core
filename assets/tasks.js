@@ -59,8 +59,8 @@ function list(t) {
 function results(r) {
   quiet(); micRelease(); if (r.spell) return spellResults(r);
   const ts = [...new Set(r.res.map(x => x.id[0]))], d = r.res.filter(x => x.id[0] == 'd');
-  show(menuTop(r.label) + `<main>${scoreTable(r.res, ts)}<p class="mut">These are practice percentages, not exam scores.</p>${d.length ? kinds(d.map(x => x.id)) : ''}<h2>Your answers</h2>${answerList(r.res)}</main>`, r.back);
-  $('hm').onclick = home; wireAnswers(r.res, () => results(r));
+  show(menuTop(r.label) + `<main>${scoreTable(r.res, ts)}<p class="mut">These are practice percentages, not exam scores.</p>${d.length ? kinds(d.map(x => x.id)) + (missed().length ? saveBtn : '') : ''}<h2>Your answers</h2>${answerList(r.res)}</main>`, r.back);
+  $('hm').onclick = home; wireAnswers(r.res, () => results(r)); if ($('xs')) $('xs').onclick = saveMistakes;
 }
 const sum = L => L.reduce((a, x) => [a[0] + x.r.s, a[1] + x.r.m], [0, 0]);
 const scoreTable = (res, ts) => `<table class="pt">${ts.map(t => { const L = res.filter(x => x.id[0] == t), [s, m] = sum(L), open = L.filter(x => !x.r.m && !x.r.skip).length; return `<tr><td>${NAME[t]}<br><span class="mut">${plural(L.length, 'question')}${open ? `, ${open} to check yourself` : ''}</span></td><td><b>${pct(s, m)}</b></td></tr>`; }).join('')}</table>`;
@@ -356,4 +356,4 @@ function progressTables() {
 addEventListener('beforeunload', e => { if (run && run.exam) e.preventDefault(); });
 Object.assign(window.T, { speechScore, letters, same, clockFor, PARTS, RANGE, maxOf, slips, startExam, begin });
 Object.defineProperty(window.T, 'run', { get: () => run });
-setupWords(); home(); sync(); if (N) N.refresh();
+setupWords(); home(); sync(); findPC(); if (N) N.refresh();
