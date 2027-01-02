@@ -35,18 +35,19 @@ function maxOf(id) { const t = id[0], s = byId[id.split('_')[0]]; return t == 'd
 
 /* ---------- home and lists ---------- */
 function home() {
-  quiet(); run = null; micRelease(); setupWords(); const due = dueWords().length, n = today(), w = missed().length, ds = sents();
+  quiet(); run = null; micRelease(); setupWords(); const due = dueWords().length, n = today(), ds = sents(), w = problems().length;
   const card = t => { const a = t == 'd' ? ds : of(t).map(s => s.id), d = a.filter(last).length; return `<button class="card" data-g="${t}"><span><b>${NAME[t]}</b><small>${d} of ${a.length} done</small></span></button>`; };
   show(`<main class="menu" id="home"><h1>Core Practice</h1><p class="mut" style="margin:0 0 18px">Version ${VER}${N ? '. Works offline.' : ''}</p>
   <div class="grid"><button class="big next" id="exam">Exam mode<small>The full test or one part, with the exam's questions, order and timing</small></button>
   <button class="big" id="spell">Spelling<small>${due ? plural(due, 'word') + ' you got wrong or should see again' : '20 words, about 5 minutes'}</small></button>
   <button class="big" id="common">Commonly misspelled words<small>${COMMONS().length} words, with the usual mistake in each</small></button>
-  <button class="big" id="daily">Daily dictation<small>20 sentences, missed ones first.${n ? ` ${n} done today.` : ''}</small></button></div>
+  <button class="big" id="daily">Daily dictation<small>20 sentences, missed ones first.${n ? ` ${n} done today.` : ''}</small></button>
+  <button class="big" id="miss">My mistakes<small>${w ? plural(w, 'question') + ' to try again, in all tasks. See them or save them as text' : 'Questions you get wrong, in all tasks, come here'}</small></button></div>
   ${PARTS.map(p => `<h2>${p.t}</h2><div class="grid">${[...p.k].map(card).join('')}</div>`).join('')}
-  <h2>You</h2><div class="grid"><button class="card" id="miss"><span><b>My dictation mistakes</b><small>${w ? plural(w, 'sentence') + ' to fix' : 'Nothing here yet'}</small></span></button>
+  <h2>You</h2><div class="grid">
   <button class="card" id="pg"><span><b>Progress</b><small id="ss">${syncText()}</small></span></button>
   ${update ? `<button class="card" id="get"><span><b>New tests are ready</b><small id="up">Tap to download ${(update.reduce((a, p) => a + p.size, 0) / 1e6).toFixed(1)} MB</small></span></button>` : ''}</div><p class="warn">${esc(upMsg)}</p></main>`);
-  $('exam').onclick = examMenu; $('spell').onclick = spellMenu; $('common').onclick = commonMenu; $('daily').onclick = daily; $('miss').onclick = mistakes; $('pg').onclick = progress; on('[data-g]', b => list(b.dataset.g));
+  $('exam').onclick = examMenu; $('spell').onclick = spellMenu; $('common').onclick = commonMenu; $('daily').onclick = daily; $('miss').onclick = problemMenu; $('pg').onclick = progress; on('[data-g]', b => list(b.dataset.g));
   if ($('get')) $('get').onclick = () => { const u = update; $('get').disabled = true; $('up').textContent = 'Downloading'; u.forEach(p => N.install(p.f, p.sha)); };
 }
 function list(t) {
@@ -66,6 +67,39 @@ const sum = L => L.reduce((a, x) => [a[0] + x.r.s, a[1] + x.r.m], [0, 0]);
 const scoreTable = (res, ts) => `<table class="pt">${ts.map(t => { const L = res.filter(x => x.id[0] == t), [s, m] = sum(L), open = L.filter(x => !x.r.m && !x.r.skip).length; return `<tr><td>${NAME[t]}<br><span class="mut">${plural(L.length, 'question')}${open ? `, ${open} to check yourself` : ''}</span></td><td><b>${pct(s, m)}</b></td></tr>`; }).join('')}</table>`;
 const answerList = res => res.map((x, i) => `<button class="card" data-r="${i}"><span>${esc(nameOf(x.id))}<small>${NAME[x.id[0]]}</small></span><b class="sc">${shown(x.r)}</b></button>`).join('');
 const wireAnswers = (res, again) => on('[data-r]', b => { const x = res[+b.dataset.r]; review(x.id, x.r, { next: again, label: 'Back' }); });
+
+/* ---------- mistakes in all tasks ---------- */
+const TYPES = PARTS.flatMap(p => [...p.k]), idsOf = t => t == 'd' ? sents() : of(t).map(s => s.id);
+/** Questions whose last try did not get all points, newest first. */
+const problems = t => (t ? [t] : TYPES).flatMap(k => idsOf(k).filter(id => last(id) && last(id).s < last(id).m)).sort((a, b) => last(b).t - last(a).t);
+function problemMenu() {
+  quiet(); run = null; micRelease(); const P = problems(), W = mine().filter(k => streak(k) < 3).length, worst = [...P].sort((a, b) => last(a).s / last(a).m - last(b).s / last(b).m).slice(0, 15);
+  show(menuTop('My mistakes') + `<main class="menu"><p>Every question where your last try did not get all the points. It leaves the list when you get it right.</p>
+  ${P.length ? `<button class="big next" id="go">Try ${worst.length == 1 ? 'it' : worst.length} again<small>${P.length > 15 ? 'The 15 with the lowest scores' : 'All of them'}, mixed tasks</small></button>` : '<p><b>Nothing here yet.</b> Do some practice or an exam first.</p>'}
+  ${P.length || W ? saveBtn : ''}${W ? `<button class="card" id="sw"><span><b>Spelling words</b><small>${plural(W, 'word')} you misspelled</small></span></button>` : ''}
+  ${PARTS.map(p => { const T = [...p.k].filter(t => problems(t).length); return T.length ? `<h2>${p.t}</h2>${T.map(t => { const L = problems(t); return `<details class="pm"><summary>${NAME[t]} (${L.length})</summary><div class="row"><button class="next" data-t="${t}">Try ${L.length > 10 ? '10 of these' : L.length == 1 ? 'it' : 'these'} again</button>${t == 'd' ? '<button id="dm">See all corrections</button>' : ''}</div>${L.map(id => `<button class="card" data-v="${id}"><span>${esc(nameOf(id))}<small>See your answer and the right one</small></span><b class="sc">${shown(last(id))}</b></button>`).join('')}</details>`; }).join('')}` : ''; }).join('')}</main>`, home);
+  $('hm').onclick = home; const go = ids => begin(ids, { back: problemMenu, label: 'My mistakes' });
+  if ($('go')) $('go').onclick = () => go(worst); if ($('xs')) $('xs').onclick = saveMistakes; if ($('sw')) $('sw').onclick = spellMenu; if ($('dm')) $('dm').onclick = mistakes;
+  on('[data-t]', b => go(problems(b.dataset.t).slice(-10))); on('[data-v]', b => review(b.dataset.v, last(b.dataset.v), { next: problemMenu, label: 'Back' }));
+}
+/** One question for the text file: the task, the user's answer and the right one. */
+function problemText(id) {
+  const t = id[0], s = byId[id], r = last(id), x = r.x || '', full = s.lines ? s.lines.join(' ') : '', none = '(nothing)', L = [];
+  if ('bfl'.includes(t)) { const A = unpack(r, []); L.push(s.seg.map((g, i) => g + (i < s.ans.length ? `[${s.ans[i]}]` : '')).join('')); s.ans.forEach((w, i) => { if (!A[i] || !same(A[i], w)) L.push(`You wrote: ${A[i] || none}   Right: ${w}${s.why ? '   Why: ' + s.why[i] : ''}`); }); }
+  else if ('cgjke'.includes(t)) { const P = t == 'e' ? r.a == null ? [] : [r.a] : unpack(r, []), R = [].concat(s.a); L.push('Text: ' + full); if (s.q) L.push('Question: ' + s.q); L.push('You chose: ' + (P.map(i => s.o[i]).join(' | ') || none), 'Right: ' + R.map(i => s.o[i]).join(' | ')); if (typeof s.why == 'string') L.push('Why: ' + s.why); }
+  else if (t == 'o') { L.push('Right order:', ...s.lines.map((l, i) => `  ${i + 1}) ${l}`), 'Your order: ' + (unpack(r, []).map(i => i + 1).join(', ') || none), 'Why: ' + s.why); }
+  else if (t == 'h') { const P = unpack(r, []).map(String), word = i => s.shown[i].replace(/[.,:;]$/, ''); L.push('Text: ' + full); for (const i in s.bad) if (!P.includes(i)) L.push(`You missed: "${word(i)}" was printed, the speaker said "${s.bad[i]}"`); P.filter(i => !s.bad[i]).forEach(i => L.push(`You selected "${word(i)}", but it was right`)); }
+  else if ('ar'.includes(t)) L.push('Text: ' + full, 'The computer understood: ' + (x || '(you scored it yourself)'));
+  else if (t == 'q') L.push('Question: ' + full, 'Right: ' + s.ans.join(' / '), 'You said: ' + (x || '(you scored it yourself)'));
+  else if ('it'.includes(t)) { if (full) L.push('Situation: ' + full); const k = r.k ? [...r.k].map(Number) : autoTicks(s, x); L.push('You said: ' + (x || '(you scored it yourself)'), 'Not mentioned: ' + (s.points.filter((p, i) => !k[i]).map(p => p.t).join('; ') || 'nothing'), 'Sample: ' + s.model); }
+  else { const j = judge(s, x); L.push('Your answer: ' + (x || none), 'Not found: ' + (j.pts.filter(p => !p.ok).map(p => p.t).join('; ') || 'nothing')); if (j.bad.length) L.push('Check the spelling: ' + j.bad.map(([w, b]) => w + (b ? ' > ' + b : '')).join(', ')); L.push(...j.tips, 'Sample: ' + s.model); }
+  return `${s.title}   ${r.s}/${r.m}, ${new Date(r.t).toLocaleDateString('en-CA')}\n   ${L.join('\n   ').replace(/\n{2,}/g, '\n')}`;
+}
+/** All mistakes: the other tasks first, then the dictations and the spelling words. */
+function allText() {
+  const P = TYPES.filter(t => t != 'd').map(t => [t, problems(t)]).filter(x => x[1].length);
+  return `CORE PRACTICE: MY MISTAKES\n${new Date().toLocaleDateString('en-CA')}\nFrom your last try of each question.\n\n${P.map(([t, L]) => `\n=== ${PARTS.find(p => p.k.includes(t)).t.toUpperCase()}: ${NAME[t].toUpperCase()} (${L.length}) ===\n\n${L.map((id, i) => `${i + 1}. ${problemText(id)}`).join('\n\n')}\n`).join('')}\n\n${mistakeText()}`;
+}
 
 /* ---------- writing helpers ---------- */
 const TOOLS = '<div class="tool"><button type="button" data-c="cut">Cut</button><button type="button" data-c="copy">Copy</button><button type="button" data-c="paste">Paste</button></div>';
