@@ -3,7 +3,7 @@
 Practice for all 19 PTE Core tasks, a spelling trainer, and an exam mode: a website and an offline Android app. All texts, recordings and pictures are original.
 
 - **Web:** https://amiri83.github.io/PTE-Core/
-- **Android:** https://github.com/Amiri83/PTE-Core/raw/apk/core-practice-2.1.apk
+- **Android:** https://github.com/Amiri83/PTE-Core/raw/apk/core-practice-2.2.apk
 
 Not affiliated with Pearson. No official test material, name or logo is used in the app.
 
@@ -41,7 +41,7 @@ Later, open "Core Practice" in the applications menu or run `python3 ~/core-prac
 
 - **Database:** `~/.local/share/core-practice/progress.db` (SQLite; table `answers`, one row per answer). Updates do not touch it.
 - **Phone:** with both on the same Wi-Fi, open Progress in the phone app and type the address and code that `pc.py` shows. After that it syncs when the app opens and after each session, while `pc.py` is running. If it cannot connect: `sudo ufw allow 8765/tcp`. The connection is not encrypted, so use it only in a network you trust. `--local` switches phone access off.
-- **Mistakes as text:** My dictation mistakes, "Save my mistakes as a text file".
+- **Mistakes as text:** "My mistakes" on the first screen lists every question without full points, in all tasks. It can be seen, tried again, or saved as a text file.
 
 ## Exam mode
 The full test or one part. Questions are drawn at random, least practised first. Recordings play once, there is no way back, and feedback comes at the end.
